@@ -1,4 +1,13 @@
-### Engine (Hi performance one only):
+### Engine (Hi performance only) JM1 FE 17364 0 XXXXXX:
+- VIN: ```JM1 FE 364 0 XXXXXX```
+  - **JM1** - Japan, Mazda, Passenger Car.
+  - **FE** - Mazda, Rx8
+  - **1** - Restraining System: Driver & Passenger.
+  - **7** - Body Style: Coupe.
+  - **3** - 13B High Performance.
+  - **6** - 
+  - **4** - Model year: 2004.
+  - **0** - Heroshima Plant.
 - Links:
   - [Mazda 13B-MSP 1.3L Renesis Engine Review](https://www.motorreviewer.com/engine.php?engine_id=102)
   - README: 
