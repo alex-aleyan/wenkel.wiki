@@ -21,6 +21,6 @@ Winning Blue     27B 94
 2004-2004 Lightning Yellow (A4J)         0000-88-0154-93 
 ```
 [Nordic Green Mica (27C)](https://www.ebay.com/itm/For-Mazda-27C-Nordic-Green-Mica-Automotive-Touch-Up-Spray-Paint-/252897839021) \
-[AutomotiveTouchUp - this one seems good based on !](https://www.automotivetouchup.com/choosecolor/buypaint.aspx)
-[ColorRite - this seems sketchy](https://www.amazon.com/dp/B00GVPREPM/ref=twister_B07CDCTZWF)
+[AutomotiveTouchUp - this one seems good based on !](https://www.automotivetouchup.com/choosecolor/buypaint.aspx) \
+[ColorRite - this seems sketchy](https://www.amazon.com/dp/B00GVPREPM/ref=twister_B07CDCTZWF) \
 [mazdapartspeople](http://mazdapartspeople.com/product/Miata/2006/Body%20Style/Touch%20Up%20Paint)
