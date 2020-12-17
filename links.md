@@ -1,6 +1,13 @@
-- https://www.rx8club.com/new-member-forum-197/new-potential-owners-start-here-202454/
-- https://www.rotaryheads.com/PDF/RX8/
-- https://www.mazdarx8.org/service-manual/
-- http://foxed.ca/index.php?page=rx7manual
-  - [Google Drive](https://drive.google.com/drive/folders/0B4M7Prx-O2zcNWMzOTc4MDYtZDk5Ni00YjYwLWJhYjctODU0ZWRlY2I0OTJm?hl=en_US)
+- Intro Material and Manuals:
+  - https://www.rx8club.com/new-member-forum-197/new-potential-owners-start-here-202454/
+  - https://www.rx8club.com/series-i-tech-garage-22/renesis-i-training-material-pdf-256895/
+  - https://www.rotaryheads.com/PDF/RX8/
+  - https://www.mazdarx8.org/service-manual/
+  - http://foxed.ca/index.php?page=rx7manual
+    - [Google Drive](https://drive.google.com/drive/folders/0B4M7Prx-O2zcNWMzOTc4MDYtZDk5Ni00YjYwLWJhYjctODU0ZWRlY2I0OTJm?hl=en_US)
+    - [Rx7 Manual](http://foxed.ca/rx7manual/2003mazdarx8/)
+
+- Engine Rebuild:
+  - https://www.rx8club.com/series-i-tech-garage-22/there-recommended-full-rebuild-kit-260182/
   - [Rx7 Manual](http://foxed.ca/rx7manual/2003mazdarx8/)
+  - http://foxed.ca/index.php?page=rx7manual
