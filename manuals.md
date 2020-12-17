@@ -1,3 +1,6 @@
+On-Line Manuals:
+- http://foxed.ca/index.php?page=rx7manual
+
 PDFs:
 - [Intro](https://github.com/alex-aleyan/wenkel/blob/master/docs/01Info.pdf)
 - [service highlights](https://github.com/alex-aleyan/wenkel/blob/master/docs/04rx8-service_highlights.pdf)
