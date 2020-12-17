@@ -10,7 +10,7 @@
 - Ignition:
   -  Leading and trailing spark plugs had different lengths
 - Intake - three intake ports per chamber (**primary**, **secondary** and **auxiliary**):
-  - Sequential Dynamic Intake System (S-DAIS) for controlling the secondary and auxiliary ports.
+  - Sequential Dynamic Intake System (**S-DAIS**) for controlling the secondary and auxiliary ports.
   - **Variable Intake Valve**.
   - primary intake is used at low rpm only.
   - at 3750 rpm, the **shutter valve** opens up the secondary port.
