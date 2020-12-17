@@ -5,6 +5,7 @@ Work to do list:
 - fix paint on the roof.
 - Clean it!
 - buy and fix the front bumper **mounts** and **front turn lights**.
+- replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
 
 Car:
 - Engine: RENESIS (**R**otary **E**ngine ge**NESIS**) **13B-MSP**
