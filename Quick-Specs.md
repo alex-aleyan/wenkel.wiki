@@ -24,8 +24,8 @@
 - Ignition:
   - Leading and trailing spark plugs had different lengths
   - Spark Plugs:
-    - Leading: RE7A-L, RE6A-L (hot type for engines that operate at low RPM).
-    - Trailing: RE9B-T.
+    - Leading:  **NGK RE7A-L**, **NGK RE6A-L** (hot type for engines that operate at low RPM).
+    - Trailing: **NGK RE9B-T**.
 - Intake - three intake ports per chamber (**primary**, **secondary** and **auxiliary**):
 ![alt text](https://github.com/alex-aleyan/wenkel/blob/master/images/intake_00.PNG "Logo Title Text 1")
   - Sequential Dynamic Intake System (**S-DAIS**) for controlling the secondary and auxiliary ports.
