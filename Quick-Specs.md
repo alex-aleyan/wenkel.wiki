@@ -10,6 +10,7 @@
 - Ignition:
   -  Leading and trailing spark plugs had different lengths
 - Intake - three intake ports per chamber (**primary**, **secondary** and **auxiliary**):
+![alt text](https://github.com/alex-aleyan/wenkel/blob/master/images/intake_00.PNG "Logo Title Text 1")
   - Sequential Dynamic Intake System (**S-DAIS**) for controlling the secondary and auxiliary ports.
   - **Variable Intake Valve**.
   - primary intake is used at low rpm only.
