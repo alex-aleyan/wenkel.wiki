@@ -4,10 +4,10 @@
   - README: 
   - README: 
 - Fuel System
-  - Fuel Pressure: 392 KPa or 56.85 PSI
-  - Total of 3 injectors per rotor .
-  - Primary Intake Port utilize 12-hole injectors
-  - Secondary and Auxiliary Ports utilize 4-hole injectors
+  - Total of 3 injectors per rotor.
+  - Fuel Pressure: 392 KPa or 56.85 PSI.
+  - Primary Intake Port utilize 12-hole injectors.
+  - Secondary and Auxiliary Ports utilize 4-hole injectors.
 - Ignition:
   -  Leading and trailing spark plugs had different lengths
 - Intake - three intake ports per chamber (**primary**, **secondary** and **auxiliary**):
