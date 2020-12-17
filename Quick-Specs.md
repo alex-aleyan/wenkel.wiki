@@ -34,7 +34,7 @@
   - at **3750** rpm, the **Secondary Shutter Valve** opens up the secondary port.
   - at **5500** rpm, the **Variable Fresh Air Duct (FAD)** opens a special valve to shorten the air intake manifold.
   - at **6250** rpm, the **Auxiliary Port Valve** opens up.
-  - at **7250** rpm, the ***Variable Dynamic Effect Intake Valve** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it).
+  - at **7250** rpm, the **Variable Dynamic Effect Intake Valve** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it).
 - Exhaust - two exhaust ports per rotor in a side housing:
     - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
     - eliminates intake/exhaust overlap.
