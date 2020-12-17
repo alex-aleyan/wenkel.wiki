@@ -2,3 +2,4 @@
 - https://www.rotaryheads.com/PDF/RX8/
 - https://www.mazdarx8.org/service-manual/
 - http://foxed.ca/index.php?page=rx7manual
+  - https://drive.google.com/drive/folders/0B4M7Prx-O2zcNWMzOTc4MDYtZDk5Ni00YjYwLWJhYjctODU0ZWRlY2I0OTJm?hl=en_US
