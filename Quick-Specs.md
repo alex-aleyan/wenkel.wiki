@@ -31,9 +31,9 @@
   - Sequential Dynamic Intake System (**S-DAIS**) for controlling the secondary and auxiliary ports.
   - **Variable Intake Valve**.
   - primary intake is used at low rpm only.
-  - at **3750** rpm, the **shutter valve** opens up the secondary port.
-  - at **5500** rpm , the Variable fresh air duct (FAD) opens a special valve to shorten the air intake manifold.
-  - at **6250** rpm, the **auxiliary port** opens up.
+  - at **3750** rpm, the **Secondary Shutter Valve** opens up the secondary port.
+  - at **5500** rpm , the Variable Fresh Air Duct (FAD) (a.k.a. **Variable Dynamic Effect Intake Valve**) opens a special valve to shorten the air intake manifold.
+  - at **6250** rpm, the **Auxiliary Port Valve** opens up.
   - at **7250** rpm (for high-output engines), **Variable Intake Valve** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it).
 - Exhaust - two exhaust ports per rotor in a side housing:
     - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
