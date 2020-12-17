@@ -5,7 +5,7 @@
   - **1** - Restraining System: Driver & Passenger.
   - **7** - Body Style: Coupe.
   - **3** - 13B High Performance.
-  - **6** - 
+  - **6** - Check Digit.
   - **4** - Model year: 2004.
   - **0** - Heroshima Plant.
 - Links:
