@@ -12,13 +12,20 @@
   - [Mazda 13B-MSP 1.3L Renesis Engine Review](https://www.motorreviewer.com/engine.php?engine_id=102)
   - README: 
   - README: 
+- Mechanical:
+  - Compression Ration: 10.0
+  - Compression Pressure: 120psi @ 250rpm
 - Fuel System
+  - Fuel Type: Unleaded Premium (unleaded high-octane).
   - Total of 3 injectors per rotor.
-  - Fuel Pressure: 392 KPa or 56.85 PSI.
+  - Fuel Pressure: 390 KPa or **56.6 PSI**.
   - Primary Intake Port utilize 12-hole injectors.
   - Secondary and Auxiliary Ports utilize 4-hole injectors.
 - Ignition:
-  -  Leading and trailing spark plugs had different lengths
+  - Leading and trailing spark plugs had different lengths
+  - Spark Plugs:
+    - Leading: RE7A-L, RE6A-L (hot type for engines that operate at low RPM).
+    - Trailing: RE9B-T.
 - Intake - three intake ports per chamber (**primary**, **secondary** and **auxiliary**):
 ![alt text](https://github.com/alex-aleyan/wenkel/blob/master/images/intake_00.PNG "Logo Title Text 1")
   - Sequential Dynamic Intake System (**S-DAIS**) for controlling the secondary and auxiliary ports.
