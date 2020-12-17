@@ -7,7 +7,7 @@ Work to do list:
 - buy and fix the front bumper **mounts** and **front turn lights**.
 
 Car:
-- Engine: RENESIS (**R**otary **E**ngine Ge**nesis**) 13B-MSP
+- Engine: RENESIS (**R**otary **E**ngine Ge**nesis**) **13B-MSP**
   -  238 hp and 159 lb⋅ft
 - Transmission: 6 speed manual
-- Color: Nordic Green 27C 97 (0000-88-0153-97)
+- Color: Nordic Green **27C 97** (**0000-88-0153-97**)
