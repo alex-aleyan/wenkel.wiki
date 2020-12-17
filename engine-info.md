@@ -10,10 +10,12 @@
   - **6** - Check Digit.
   - **4** - Model year: 2004.
   - **0** - Heroshima Plant.
-- Links:
+- Learning Links:
   - [Mazda 13B-MSP 1.3L Renesis Engine Review](https://www.motorreviewer.com/engine.php?engine_id=102)
   - README: 
   - README: 
+- Rebuild Kits Links:
+  - [atkinsrotary](https://www.atkinsrotary.com/store/Rebuild-Kit-Chart.html)
 - Mechanical:
   - Compression Ration: 10.0
   - Compression Pressure: 120psi @ 250rpm
