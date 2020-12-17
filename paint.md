@@ -20,4 +20,5 @@ Winning Blue     27B 94
 2004-2005 Titanium Gray Metallic (29Y)   0000-88-0154-66
 2004-2004 Lightning Yellow (A4J)         0000-88-0154-93 
 ```
-[Nordic Green Mica (27C)](https://www.ebay.com/itm/For-Mazda-27C-Nordic-Green-Mica-Automotive-Touch-Up-Spray-Paint-/252897839021)
+[Nordic Green Mica (27C)](https://www.ebay.com/itm/For-Mazda-27C-Nordic-Green-Mica-Automotive-Touch-Up-Spray-Paint-/252897839021) \
+[AutomotiveTouchUp](https://www.automotivetouchup.com/choosecolor/buypaint.aspx)
