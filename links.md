@@ -1,3 +1,4 @@
+- https://www.rx8club.com/new-member-forum-197/new-potential-owners-start-here-202454/
 - https://www.rotaryheads.com/PDF/RX8/
 - https://www.mazdarx8.org/service-manual/
 - http://foxed.ca/index.php?page=rx7manual
