@@ -13,6 +13,7 @@ To do list:
     - [NOCO Boost HD GB70 ($179.94 @ walmart)](https://www.walmart.com/ip/NOCO-Boost-HD-GB70-2000-Amp-12-Volt-UltraSafe-Lithium-Jump-Starter-For-Up-To-8-Liter-Gasoline-And-6-Liter-Diesel-Engines/46605768).
 - clean it inside!
 - charge the battery.
+- Check if starter has been upgraded (2KW or 2.2KW ones are the upgraded versions).
 - clean the rust and paint.
 - Clean ESPS (Eccentric Shaft Position Sensor) and [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM).
 - test coils.
@@ -20,6 +21,8 @@ To do list:
 - replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
 - Replace Engine Oil, Transmission Oil, and Differential Oil.
 - Perform compression test.
+- Look up ignition kits.
+- look up cooling kits.
 
 
 Long Term Project:
