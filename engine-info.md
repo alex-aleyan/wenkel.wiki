@@ -16,6 +16,10 @@
   - README: 
 - Rebuild Kits Links:
   - [atkinsrotary](https://www.atkinsrotary.com/store/Rebuild-Kit-Chart.html)
+  - [racingbeat](http://www.racingbeat.com/RX8/Rebuild-Kits.html)
+  - [rotaryaviation](https://www.rotaryaviation.com/store/c1/Featured_Products.html)
+  - [pineappleracing](https://www.pineappleracing.com/)
+  - [mazdatrix](https://www.mazdatrix.com/vehicle-year/2004/?product_cat=engine)
 - Mechanical:
   - Compression Ration: 10.0
   - Compression Pressure: 120psi @ 250rpm
