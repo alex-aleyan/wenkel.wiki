@@ -7,6 +7,10 @@ Work to do list:
 - buy and fix the front bumper **mounts** and **front turn lights**.
 - replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
 
+Long Term Project:
+- See what can be done to increase metering oil pump volume to inject more oil into the combustion chamber.
+- Cat delete systems?
+
 Car:
 - Engine: RENESIS (**R**otary **E**ngine ge**NESIS**) **13B-MSP**
   -  238 hp and 159 lb⋅ft
