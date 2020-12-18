@@ -21,7 +21,8 @@ To do list:
 - replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
 - Replace Engine Oil, Transmission Oil, and Differential Oil.
 - Perform compression test.
-- Look up ignition kits.
+- Look up upgrades for ignition coil kits.
+- RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit
 - look up cooling kits.
 
 
