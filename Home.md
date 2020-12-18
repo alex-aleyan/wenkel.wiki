@@ -22,7 +22,7 @@ To do list:
 - Replace Engine Oil, Transmission Oil, and Differential Oil.
 - Perform compression test.
 - Look up upgrades for ignition coil kits.
-- RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit
+- RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit [$230](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/193793648063?hash=item2d1f0065bf:g:5zAAAOSwwbdWOvRi)
 - look up cooling kits.
 
 
