@@ -3,6 +3,10 @@ Go thru list:
 
 To do list:
 - ~~buy Rx8!~~
+- Buy at parts store:
+  - Electrical Cleaner
+  - Spray Paint
+  - Spark Plugs, wires.
 - clean it inside!
 - charge the battery.
 - clean the rust and paint.
