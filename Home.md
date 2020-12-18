@@ -2,8 +2,10 @@ Go thru list:
  - Go thru [Rx8Club New Owner Thread](https://www.rx8club.com/new-member-forum-197/new-potential-owners-start-here-202454/)
 
 To do list:
-- fix paint on the roof.
-- Clean it!
+- Clean it inside!
+- charge the battery.
+- clean the rust and paint.
+- check spark plugs, coils, and wires (or maybe replace all).
 - buy and fix the front bumper **mounts** and **front turn lights**.
 - replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
 - Clean ESPS (Eccentric Shaft Position Sensor) and [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM)
