@@ -19,6 +19,7 @@ To do list:
 - buy and fix the front bumper **mounts** and **front turn lights**.
 - replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
 - Replace Engine Oil, Transmission Oil, and Differential Oil.
+- Perform compression test.
 
 
 Long Term Project:
