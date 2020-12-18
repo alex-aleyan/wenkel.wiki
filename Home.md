@@ -27,7 +27,7 @@ To do list:
 
 Long Term Project:
 - See what can be done to increase metering oil pump volume to inject more oil into the combustion chamber.
-- Cat delete systems?
+- Cat delete systems a.k.a. decat?
 - Cooling System pressure and temperature monitor.
 
 
