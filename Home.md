@@ -2,7 +2,8 @@ Go thru list:
  - Go thru [Rx8Club New Owner Thread](https://www.rx8club.com/new-member-forum-197/new-potential-owners-start-here-202454/)
 
 To do list:
-- Clean it inside!
+- ~~buy Rx8!~~
+- clean it inside!
 - charge the battery.
 - clean the rust and paint.
 - check spark plugs, coils, and wires (or maybe replace all).
