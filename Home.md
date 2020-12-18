@@ -7,7 +7,10 @@ To do list:
   - Electrical Cleaner
   - Spray Paint
   - Spark Plugs, wires.
-  - KKC660, ES5000, 
+  - Battery Jumper
+    - KKC660 ($150 @ pepboys)
+    - ES5000 ($150 @ walmart)
+    - NOCO Boost HD GB70 ($179.94 @ walmart).
 - clean it inside!
 - charge the battery.
 - clean the rust and paint.
