@@ -7,6 +7,7 @@ To do list:
   - Electrical Cleaner
   - Spray Paint
   - Spark Plugs, wires.
+  - KKC660, ES5000, 
 - clean it inside!
 - charge the battery.
 - clean the rust and paint.
