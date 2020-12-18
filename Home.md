@@ -6,7 +6,7 @@ To do list:
 - Buy at parts store:
   - Electrical Cleaner
   - Spray Paint
-  - Spark Plugs, wires.
+  - Spark Plugs, Ignition Wires.
   - Battery Jumper
     - [KKC660|JNC660 ($150 @ walmart)](https://www.walmart.com/ip/JUMP-N-CARRY-12V-JUMP-STARTER-1700-PEAK-AMPS/16481007?wmlspartner=wlpa&selectedSellerId=101018668)
     - [ES5000 ($150 @ pepboys)](https://www.pepboys.com/booster-pac-1500-peak-amp-12-volt-jump-starter/product/9208720)
@@ -14,10 +14,12 @@ To do list:
 - clean it inside!
 - charge the battery.
 - clean the rust and paint.
-- check spark plugs, coils, and wires (or maybe replace all).
+- Clean ESPS (Eccentric Shaft Position Sensor) and [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM).
+- test coils.
 - buy and fix the front bumper **mounts** and **front turn lights**.
 - replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
-- Clean ESPS (Eccentric Shaft Position Sensor) and [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM)
+- Replace Engine Oil, Transmission Oil, and Differential Oil.
+
 
 Long Term Project:
 - See what can be done to increase metering oil pump volume to inject more oil into the combustion chamber.
