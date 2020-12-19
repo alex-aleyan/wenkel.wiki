@@ -12,8 +12,7 @@
   - **0** - Heroshima Plant.
 - Learning Links:
   - [Mazda 13B-MSP 1.3L Renesis Engine Review](https://www.motorreviewer.com/engine.php?engine_id=102)
-  - README: 
-  - README: 
+  - [rx8club|RENESIS I Training Material (PDF)](https://www.rx8club.com/series-i-tech-garage-22/renesis-i-training-material-pdf-256895/)
 - Rebuild Kits Links:
   - [atkinsrotary](https://www.atkinsrotary.com/store/Rebuild-Kit-Chart.html)
   - [racingbeat](http://www.racingbeat.com/RX8/Rebuild-Kits.html)
