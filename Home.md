@@ -15,13 +15,13 @@ To do list:
 - charge the battery.
 - Check if starter has been upgraded (2KW or 2.2KW ones are the upgraded versions).
 - clean the rust and paint.
-- Clean ESPS (Eccentric Shaft Position Sensor) and [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM).
+- clean ESPS (Eccentric Shaft Position Sensor) and [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM).
 - test coils.
 - buy and fix the front bumper **mounts** and **front turn lights**.
 - replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
-- Replace Engine Oil, Transmission Oil, and Differential Oil.
-- Perform compression test.
-- Look up upgrades for ignition coil kits.
+- replace Engine Oil, Transmission Oil, and Differential Oil.
+- perform compression test.
+- look up upgrades for ignition coil kits.
 - RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit [$230](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/193793648063?hash=item2d1f0065bf:g:5zAAAOSwwbdWOvRi)
 - look up cooling kits.
 
