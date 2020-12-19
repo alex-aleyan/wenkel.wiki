@@ -7,7 +7,7 @@ To do list:
   - Electrical Cleaner
   - Spray Paint
   - Spark Plugs, Ignition Wires.
-  - Battery Jumper (and [chargers](https://associatedequip.com/about/))
+  - Battery Jumper (and [chargers](https://associatedequip.com/product/6127/))
     - [KKC660|JNC660 ($150 @ walmart)](https://www.walmart.com/ip/JUMP-N-CARRY-12V-JUMP-STARTER-1700-PEAK-AMPS/16481007?wmlspartner=wlpa&selectedSellerId=101018668)
     - [ES5000 ($150 @ pepboys)](https://www.pepboys.com/booster-pac-1500-peak-amp-12-volt-jump-starter/product/9208720)
     - [NOCO Boost HD GB70 ($179.94 @ walmart)](https://www.walmart.com/ip/NOCO-Boost-HD-GB70-2000-Amp-12-Volt-UltraSafe-Lithium-Jump-Starter-For-Up-To-8-Liter-Gasoline-And-6-Liter-Diesel-Engines/46605768).
