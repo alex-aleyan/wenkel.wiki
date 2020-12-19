@@ -24,6 +24,8 @@ To do list:
 - look up upgrades for ignition coil kits.
 - RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit [$230](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/193793648063?hash=item2d1f0065bf:g:5zAAAOSwwbdWOvRi)
 - look up cooling kits.
+- Lowering Springs (way too low. Need something not as aggressive)
+  - [rx8club|Hey l00K lowering springs](https://www.rx8club.com/rx-8-multimedia-photo-gallery-6/%7C%7C-hey-l00k-lowering-springs-%7C%7C-158035/)
 
 
 Long Term Project:
