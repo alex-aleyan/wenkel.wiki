@@ -39,7 +39,7 @@
   - **Variable Intake Valve**.
   - primary intake is used at low rpm only.
   - at **3750** rpm, the **Secondary Shutter Valve (SSV)** opens up the secondary port.
-  - at **5500** rpm, the **Variable Fresh Air Duct (FAD)** opens a special valve to shorten the air intake manifold.
+  - at **5500** rpm, the **Variable Fresh Air Duct (FAD|VFAD)** opens a special valve to shorten the air intake manifold.
   - at **6250** rpm, the **Auxiliary Port Valve (APV)** opens up.
   - at **7250** rpm, the **Variable Dynamic Effect Intake-Air Valve (VDI)** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it).
 - Exhaust - two exhaust ports per rotor in a side housing:
