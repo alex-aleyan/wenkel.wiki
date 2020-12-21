@@ -1,3 +1,8 @@
+### Links:
+- https://www.rx8club.com/series-i-trouble-shooting-95/engine-cranks-but-wont-start-165956/page3/
+- https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/
+
+### Diagnostic Flow:
 1. if the **starter cranks too slowly** even with the battery jumper:
     1. remove spark plugs, disconnect the battery, and crank the engine manually with a breaker bar to make sure that the seizing engine is not the issue here.
     1. with a good battery jumper, crank the engine while measuring voltage drops between the battery terminals and the starter leads to make sure failing battery to starter cables/wires are not the issue. 
