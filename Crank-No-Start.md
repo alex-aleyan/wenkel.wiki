@@ -3,7 +3,7 @@
     1. with a good battery jumper, crank the engine while measuring voltage drops between the battery terminals and the starter leads to make sure failing battery to starter cables/wires are not the issue. 
     1. If voltage drops are under **1.2 volts** (FIXME: need to double check the numbers for Rx8), it means the starter gets all the juice it needs and cranks slowly simply because it's a dying starter - replace the starter and make sure it's the updated version since earlier Rx8 models were built with weak starters from the factory.
 1. Flooded Engine - [De-flood the engine](https://www.youtube.com/watch?v=jen70zeNMPU)
-1. [Ignition issues (Coil, Wire, Sparks)](https://www.youtube.com/watch?v=i7BGqvuTaNU) - watch the video, or simply replace the Coils (around $40 for all $40), Wires(around $80 for all 4), and Spark plugs (around $120 for all 4).
+1. [Ignition issues (Coil, Wire, Sparks)](https://www.youtube.com/watch?v=i7BGqvuTaNU) - watch the video, or simply replace the Coils (around $40 for all 4), Wires(around $80 for all 4), and Spark plugs (around $120 for all 4).
 1. Bad **Eccentric Shaft Sensor**.
     1. If the **Fuel Injectors** are triggered and the **Spark Plugs** are fired then the sensor does not need to be replaced - just clean it!
     1. Clean the sensor (located at the front of the engine right next to the Eccentric Shaft) using aerosol meant for cleaning the electronic components.
