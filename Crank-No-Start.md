@@ -8,7 +8,7 @@
         1. Get visual access to the throttle body.
         1. Depress the gas pedal and watch it open.
 1. Flooded Engine - [De-flood the engine](https://www.youtube.com/watch?v=jen70zeNMPU)
-1. [Ignition issues (Coil, Wire, Sparks)](https://www.youtube.com/watch?v=i7BGqvuTaNU) - watch the video, or simply replace the Coils (around $40 for all 4), Wires(around $80 for all 4), and Spark plugs (around $120 for all 4).
+1. [Ignition issues (Spark Plugs, Wires, Coils, Condenser N3A1-66-991)](https://www.youtube.com/watch?v=i7BGqvuTaNU) - watch the video, or simply replace the Coils (around $40 for all 4), Wires(around $80 for all 4), Spark plugs (around $120 for all 4), and the Condenser ($15 only 1 needed).
 1. Bad **Eccentric Shaft Sensor**.
     1. If the **Fuel Injectors** are triggered and the **Spark Plugs** are fired then the sensor does not need to be replaced - just clean it!
     1. Clean the sensor (located at the front of the engine right next to the Eccentric Shaft) using aerosol meant for cleaning the electronic components.
