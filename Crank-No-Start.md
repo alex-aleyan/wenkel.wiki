@@ -6,7 +6,7 @@
 1. if the **starter cranks too slowly** even with the battery jumper:
     1. remove spark plugs, disconnect the battery, and crank the engine manually with a breaker bar to make sure that the seizing engine is not the issue here.
     1. with a good battery jumper, crank the engine while measuring voltage drops between the battery terminals and the starter leads to make sure failing battery to starter cables/wires are not the issue. 
-    1. If voltage drops are under **1.2 volts** (FIXME: need to double check the numbers for Rx8), it means the starter gets all the juice it needs and cranks slowly simply because it's a dying starter - replace the starter and make sure it's the updated version (**FIGURE OUT PART NUMBER**) since earlier Rx8 models were built with weak starters from the factory.
+    1. If voltage drops are under **1.2 volts** (FIXME: need to double check the numbers for Rx8), it means the starter gets all the juice it needs and cranks slowly simply because it's a dying starter - replace the starter and make sure it's the updated version (**N3R3-18-400** should fit 04 despite being an 07 starter) since earlier Rx8 models were built with weak starters from the factory.
 1. Intake Issues:
     - Vacuum Leaks - [smoke test](https://www.amazon.com/AutoLine-Pro-Automotive-Detector-Diagnostic/dp/B07JVT1NG2/ref=sr_1_1_sspa?dchild=1&keywords=smoke+tester&qid=1608567759&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyN1QyMTU3RDhORVRFJmVuY3J5cHRlZElkPUEwNjI1MDc0MUNUSkJBUkdQOUlFWSZlbmNyeXB0ZWRBZElkPUEwMjYxNDE4MTVaMU5aUTFPT0lVNiZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=) the intake.
     - Throttle Valve may not be responding to the gas pedal:
