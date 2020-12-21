@@ -13,7 +13,7 @@ Typical causes:
     - Fuel pressure:
         1. check if you can hear fuel pump operating by turning the key to the ON position (but not cranking the engine).
         1. check fuel pump relay voltages (2 relays).
-        1. check fuel pressure (if you can do this first, then you don't need to do the other checks in this **Fuel Pressure** section).
+        1. check fuel pressure (if you can do this test first, then you don't need to do the other checks in this **Fuel Pressure** subsection).
         1. check voltage at the pump.
     - Fuel Injectors:
         1. Check that the fuel injectors are triggered
