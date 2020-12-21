@@ -1,5 +1,5 @@
 1. if the **starter cranks too slowly** even with the battery jumper:
-    1. remove spark plugs, disconnect the battery, and crank the engine manually with a breaker bar to make sure that the seizing engine is not the issue here..
+    1. remove spark plugs, disconnect the battery, and crank the engine manually with a breaker bar to make sure that the seizing engine is not the issue here.
     1. with a good battery jumper, crank the engine while measuring voltage drops between the battery terminals and the starter leads to make sure failing battery to starter cables/wires are not the issue. 
     1. If voltage drops are under **1.2 volts** (FIXME: need to double check the numbers for Rx8), it means the starter gets all the juice it needs and cranks slowly simply because it's a dying starter - replace the starter and make sure it's the updated version since earlier Rx8 models were built with weak starters from the factory.
 1. Flooded Engine - [De-flood the engine](https://www.youtube.com/watch?v=jen70zeNMPU)
