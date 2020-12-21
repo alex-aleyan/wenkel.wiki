@@ -1,4 +1,3 @@
-Typical causes:
 1. if the **starter cranks too slowly** even with the battery jumper:
     1. remove spark plugs, disconnect the battery, and crank the engine manually with a breaker bar to make sure that the seizing engine is not the issue here..
     1. with a good battery jumper, crank the engine while measuring voltage drops between the battery terminals and the starter leads to make sure failing battery to starter cables/wires are not the issue. 
