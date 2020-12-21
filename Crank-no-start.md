@@ -6,18 +6,18 @@ Typical causes:
 1. Flooded Engine - [De-flood the engine](https://www.youtube.com/watch?v=jen70zeNMPU)
 1. [Ignition issues (Coil, Wire, Sparks)](https://www.youtube.com/watch?v=i7BGqvuTaNU) - watch the video, or simply replace the Coils (around $40 for all $40), Wires(around $80 for all 4), and Spark plugs (around $120 for all 4).
 1. Bad **Eccentric Shaft Sensor**.
-    1. If the Fuel Injectors are triggered and the spark plugs are fired then the sensor does not need to be replaced - just clean it!
-    1. Clean the sensor (located at the front of the engine right next to the Eccentric Shaft) using aerosol meant for electronic components.
+    1. If the **Fuel Injectors** are triggered and the **Spark Plugs** are fired then the sensor does not need to be replaced - just clean it!
+    1. Clean the sensor (located at the front of the engine right next to the Eccentric Shaft) using aerosol meant for cleaning the electronic components.
     1. [Reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM) after cleaning or replacing the sensor.
 1. Fuel System issues:
     - Fuel **Pressure**:
-        1. check if you can hear fuel pump operating by turning the key to the ON position (but not cranking the engine).
+        1. check if you can hear **Fuel Pump** operating by turning the key to the **ON** position (but not cranking the engine).
         1. check fuel pump relay voltages (2 relays).
         1. check fuel pressure (if you can do this test first, then you don't need to do the other checks in this **Fuel Pressure** subsection).
         1. check voltage at the pump.
     - Fuel **Injectors**:
         1. Check that the fuel injectors are triggered
-        1. If injectors are triggered, they might still be clogged - starting fluid is your friend, but you can also pull out the injectors without disconnecting them from the fuel rail and crank the car while watching the injectors (I would use plastic bottles to collect fuel to see if they spray somewhat equal amounts of fuel).
+        1. If injectors are triggered, they might still be clogged - starting fluid is your friend, but you can also pull out the injectors with the fuel rail and crank the car while watching the injectors spraying (I would use glass bottles to collect fuel to see if they spray somewhat equal amounts of fuel).
 1. Exhaust System Issues:
-    - **Clogged catalytic converter** may be the cause - gut the cat and replace it once the no crank issue is resolved.
+    - **Clogged catalytic converter** may be the cause - gut the cat and replace it once the "no crank" issue is resolved.
     - Don't worry about O2 sensors since the system does not utilize their readings until the engine runs, warms up, and enters closed loop.
