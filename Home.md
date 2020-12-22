@@ -19,27 +19,24 @@
 ### To do list:
 - ~~buy Rx8!~~
 - Buy at parts/tools:
-  - Electrical Cleaner
+  - Electrical aerosol cleaner.
   - 150ml (5oz) Syringe to add 2 stroke oil to the gas tank.
-  - ~~Spray Paint~~
+  - ~~Spray Paint~~.
   - ~~Spark Plugs, Ignition Wires~~, Coils and Condenser.
   - [smoke tester](https://www.amazon.com/dp/B07JVT1NG2/?coliid=I1H2SDUWQ3270H&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
-  - Battery Jumper (and [chargers](https://associatedequip.com/product/6127/))
+  - Battery Jumper (and [chargers](https://associatedequip.com/product/6127/)).
     - [KKC660|JNC660 ($150 @ walmart)](https://www.walmart.com/ip/JUMP-N-CARRY-12V-JUMP-STARTER-1700-PEAK-AMPS/16481007?wmlspartner=wlpa&selectedSellerId=101018668)
     - [ES5000 ($150 @ pepboys)](https://www.pepboys.com/booster-pac-1500-peak-amp-12-volt-jump-starter/product/9208720)
     - [NOCO Boost HD GB70 ($179.94 @ walmart)](https://www.walmart.com/ip/NOCO-Boost-HD-GB70-2000-Amp-12-Volt-UltraSafe-Lithium-Jump-Starter-For-Up-To-8-Liter-Gasoline-And-6-Liter-Diesel-Engines/46605768).
-- clean it inside!
-- charge the battery.
+- Clean it inside!
+- Charge the battery.
 - Check if starter has been upgraded (2KW or 2.2KW ones are the upgraded versions).
-- clean the rust and paint.
+- Clean the rust and paint.
 - Take care of FUSE/RELAY issues.
-- clean ESPS (Eccentric Shaft Position Sensor) and [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM).
-- replace coils.
-- replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
-- replace Engine Oil, Transmission Oil, and Differential Oil.
-- perform compression test.
-- Lowering Springs (way too low. Need something not as aggressive like Eibach)
-  - [rx8club|Hey l00K lowering springs](https://www.rx8club.com/rx-8-multimedia-photo-gallery-6/%7C%7C-hey-l00k-lowering-springs-%7C%7C-158035/)
+- Clean ESPS (Eccentric Shaft Position Sensor) and [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM).
+- Perform cranking compression test.
+- Replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
+- Replace Engine Oil, Transmission Oil, and Differential Oil.
 ### Long Term Project:
 - buy and fix the front bumper **mounts** and **front turn lights**.
 - See what can be done to increase metering oil pump volume to inject more oil into the combustion chamber.
@@ -50,3 +47,5 @@
 - Cooling System Upgrade.
 - Re-wrap the steering wheel leather.
 - Test for parasitic draw.
+- Lowering Springs (way too low. Need something not as aggressive like Eibach)
+  - [rx8club|Hey l00K lowering springs](https://www.rx8club.com/rx-8-multimedia-photo-gallery-6/%7C%7C-hey-l00k-lowering-springs-%7C%7C-158035/)
