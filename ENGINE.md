@@ -33,6 +33,8 @@
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_00.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_01.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_02.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_03.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_04.PNG" width="800">
 
 - Fuel Type: Unleaded Premium (unleaded high-octane).
 - Fuel tank capacity: 15.9 US Gal.
@@ -43,6 +45,9 @@
     - Total of 3 injectors per rotor.
     - Primary Intake Port utilize 12-hole injectors (FP1, RP1).
     - Secondary and Auxiliary Ports utilize 4-hole injectors (FP2, RP2, FS, RS).
+- Fuel Pump:
+    - **Fuel Pump Relay** is the main relay for the **Fuel Pump** and is always supplying the current to the pump.
+    - **Fuel Pump Speed Control Relay** bypasses the **Fuel Pump Resistor** (**0.304-0.336 Ohms**) thus supplying higher voltage to the **Fuel Pump**.
 ### Ignition:
 - Leading and trailing spark plugs had different lengths
 - Spark Plugs:
