@@ -31,8 +31,11 @@
     - at **7250** rpm, the **Variable Dynamic Effect Intake-Air Valve (VDI)** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it).
 ### Fuel System:
 - Fuel Type: Unleaded Premium (unleaded high-octane).
-- Total of 3 injectors per rotor.
+- Fuel tank capacity: 15.9 US Gal.
 - Fuel Pressure: 390 KPa or **56.6 PSI**.
+- Pressure Regulator is built into the fuel pump unit and non-serviceable (must replace the fuel pump).
+- Fuel filter (High Pressure) is built into the fuel pump.
+- Total of 3 injectors per rotor.
 - Primary Intake Port utilize 12-hole injectors.
 - Secondary and Auxiliary Ports utilize 4-hole injectors.
 ### Ignition:
