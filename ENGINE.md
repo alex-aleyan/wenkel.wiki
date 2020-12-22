@@ -3,7 +3,7 @@
 * [Fuel System](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#fuel-system)
 * [ignition System](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#ignition)
 * [Intake](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#intake)
-* [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#exhaust---two-exhaust-ports-per-rotor-in-a-side-housing)
+* [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#exhaust)
 
 
 ### Engine Overview:
