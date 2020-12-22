@@ -31,18 +31,21 @@
 - charge the battery.
 - Check if starter has been upgraded (2KW or 2.2KW ones are the upgraded versions).
 - clean the rust and paint.
+- Take care of FUSE/RELAY issues.
 - clean ESPS (Eccentric Shaft Position Sensor) and [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM).
-- test coils.
-- buy and fix the front bumper **mounts** and **front turn lights**.
+- replace coils.
 - replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
 - replace Engine Oil, Transmission Oil, and Differential Oil.
 - perform compression test.
-- look up upgrades for ignition coil kits.
-- RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit [$230](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/193793648063?hash=item2d1f0065bf:g:5zAAAOSwwbdWOvRi)
-- look up cooling kits.
-- Lowering Springs (way too low. Need something not as aggressive)
+- Lowering Springs (way too low. Need something not as aggressive like Eibach)
   - [rx8club|Hey l00K lowering springs](https://www.rx8club.com/rx-8-multimedia-photo-gallery-6/%7C%7C-hey-l00k-lowering-springs-%7C%7C-158035/)
 ### Long Term Project:
+- buy and fix the front bumper **mounts** and **front turn lights**.
 - See what can be done to increase metering oil pump volume to inject more oil into the combustion chamber.
-- Cat delete systems a.k.a. decat?
+    - RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit [$230](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/193793648063?hash=item2d1f0065bf:g:5zAAAOSwwbdWOvRi)
+- Cat delete systems a.k.a. decat - just gut it with the striking pry-bar and hammer?
+- look up upgrades for ignition coil kits.
 - Cooling System pressure and temperature monitor.
+- Cooling System Upgrade.
+- Re-wrap the steering wheel leather.
+- Test for parasitic draw.
