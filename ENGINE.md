@@ -25,7 +25,7 @@
 - Sequential Dynamic Intake System (**S-DAIS**) for controlling the secondary and auxiliary ports.
 - **Variable Intake Valve**.
 - primary intake is used at low rpm only.
-- FIXME: correct sub-points below based on the workshop manual:
+- Operation:
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_pink.PNG" width="25"> at **3750** rpm, the **Secondary Shutter Valve (SSV)** opens up the secondary port.
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_green.PNG" width="25"> at **5500** rpm, the **Variable Fresh Air Duct (FAD|VFAD)** opens a special valve to shorten the air intake manifold.
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_brown.PNG" width="25"> at **6250** rpm, the **Auxiliary Port Valve (APV)** opens up.
