@@ -13,7 +13,7 @@
 ### Service Manuals:
   - [Rx7 Manual](http://foxed.ca/rx7manual/2003mazdarx8/)
   - http://foxed.ca/index.php?page=rx7manual
-  - [rotaryheads.com pdfs](https://www.rotaryheads.com/PDF/3rd_gen/)
+  - [rotaryheads.com pdfs](https://www.rotaryheads.com/PDF/RX8/)
 ### Rebuild Kits Links:
 - https://www.rx8club.com/series-i-tech-garage-22/there-recommended-full-rebuild-kit-260182/
 - [atkinsrotary](https://www.atkinsrotary.com/store/Rebuild-Kit-Chart.html)
