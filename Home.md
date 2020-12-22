@@ -18,11 +18,12 @@
 
 ### To do list:
 - ~~buy Rx8!~~
-- Buy at parts store:
+- Buy at parts/tools:
   - Electrical Cleaner
   - 150ml (5oz) Syringe to add 2 stroke oil to the gas tank.
   - ~~Spray Paint~~
   - ~~Spark Plugs, Ignition Wires~~, Coils and Condenser.
+  - [smoke tester](https://www.amazon.com/dp/B07JVT1NG2/?coliid=I1H2SDUWQ3270H&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
   - Battery Jumper (and [chargers](https://associatedequip.com/product/6127/))
     - [KKC660|JNC660 ($150 @ walmart)](https://www.walmart.com/ip/JUMP-N-CARRY-12V-JUMP-STARTER-1700-PEAK-AMPS/16481007?wmlspartner=wlpa&selectedSellerId=101018668)
     - [ES5000 ($150 @ pepboys)](https://www.pepboys.com/booster-pac-1500-peak-amp-12-volt-jump-starter/product/9208720)
