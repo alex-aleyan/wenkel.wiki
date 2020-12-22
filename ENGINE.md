@@ -21,7 +21,7 @@
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_02.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_05.PNG" width="400">
 
-- Three intake ports per combustion chamber (**primary**, <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_pink.PNG" width="25">**secondary** and <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_brown.PNG" width="25">**auxiliary**):
+- Three intake ports per combustion chamber (<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_gray_scale.PNG"**primary**, <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_pink.PNG" width="25">**secondary** and <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_brown.PNG" width="25">**auxiliary**):
 - Sequential Dynamic Intake System (**S-DAIS**) for controlling the secondary and auxiliary ports.
 - **Variable Intake Valve**.
 - primary intake is used at low rpm only.
