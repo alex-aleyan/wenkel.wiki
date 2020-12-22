@@ -1,9 +1,9 @@
 ##### Table of Contents
-* [Rebuild Kits](https://github.com/alex-aleyan/wenkel/wiki/engine/_edit#rebuild-kits-links)
-* [Fuel System](https://github.com/alex-aleyan/wenkel/wiki/engine/_edit#fuel-system)
+* [Rebuild Kits](https://github.com/alex-aleyan/wenkel/wiki/engine#rebuild-kits-links)
+* [Fuel System](https://github.com/alex-aleyan/wenkel/wiki/engine#fuel-system)
 * [ignition System](https://github.com/alex-aleyan/wenkel/wiki/engine/_edit#ignition)
-* [Intake](https://github.com/alex-aleyan/wenkel/wiki/engine/_edit#intake)
-* [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/engine/_edit#exhaust---two-exhaust-ports-per-rotor-in-a-side-housing)
+* [Intake](https://github.com/alex-aleyan/wenkel/wiki/engine#intake)
+* [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/engine#exhaust---two-exhaust-ports-per-rotor-in-a-side-housing)
 
 
 ### Engine (High Performance RENESIS 13B-MSP) JM1 FE 17364 0 XXXXXX:
