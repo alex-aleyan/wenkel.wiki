@@ -30,6 +30,10 @@
     - at **6250** rpm, the **Auxiliary Port Valve (APV)** opens up.
     - at **7250** rpm, the **Variable Dynamic Effect Intake-Air Valve (VDI)** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it).
 ### Fuel System:
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_00.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_01.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_02.PNG" width="800">
+
 - Fuel Type: Unleaded Premium (unleaded high-octane).
 - Fuel tank capacity: 15.9 US Gal.
 - Fuel Pressure: 390 KPa or **56.6 PSI**.
