@@ -4,6 +4,8 @@
 * [Fuel System](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#fuel-system)
 * [ignition System](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#ignition)
 * [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#exhaust)
+* [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#chargining)
+* [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#controls)
 
 
 ### Engine Overview:
@@ -59,5 +61,5 @@
   - eliminates intake/exhaust overlap.
   - increases thermal efficiency, power, and fuel efficiency.
 - the unburned gases are not carried in the next combustion cycle
-### Charging System:
-### Engine Controls
+### Charging:
+### Controls:
