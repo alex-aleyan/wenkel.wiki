@@ -1,8 +1,8 @@
 ##### Table of Contents
 * [Engine Overview](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#engine-overview)
 * [Intake](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#intake)
-* [Fuel System](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#fuel-system)
-* [ignition System](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#ignition)
+* [Fuel](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#fuel)
+* [Ignition](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#ignition)
 * [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#exhaust)
 * [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Charging)
 * [Controls](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#controls)
@@ -31,7 +31,7 @@
     - at **5500** rpm, the **Variable Fresh Air Duct (FAD|VFAD)** opens a special valve to shorten the air intake manifold.
     - at **6250** rpm, the **Auxiliary Port Valve (APV)** opens up.
     - at **7250** rpm, the **Variable Dynamic Effect Intake-Air Valve (VDI)** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it).
-### Fuel System:
+### Fuel:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_00.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_01.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_02.PNG" width="800">
