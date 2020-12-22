@@ -17,7 +17,6 @@
 ### Intake
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_00.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_01.PNG" width="800">
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_02.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_03.PNG" width="600">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_04.PNG" width="600">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_05.PNG" width="600">
