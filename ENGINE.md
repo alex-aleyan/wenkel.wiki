@@ -4,7 +4,7 @@
 * [Fuel System](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#fuel-system)
 * [ignition System](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#ignition)
 * [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#exhaust)
-* [Chargining](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#chargining)
+* [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Charging)
 * [Controls](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#controls)
 
 
