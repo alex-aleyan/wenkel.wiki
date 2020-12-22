@@ -1,8 +1,8 @@
 ##### Table of Contents
 * [Engine Overview](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#engine-overview)
+* [Intake](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#intake)
 * [Fuel System](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#fuel-system)
 * [ignition System](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#ignition)
-* [Intake](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#intake)
 * [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#exhaust)
 
 
@@ -12,17 +12,6 @@
 - High Performance RENESIS 13B-MSP) JM1 FE 17364 0 XXXXXX:
 - Compression Ration: 10.0
 - Compression Pressure: 120psi @ 250rpm
-### Fuel System:
-- Fuel Type: Unleaded Premium (unleaded high-octane).
-- Total of 3 injectors per rotor.
-- Fuel Pressure: 390 KPa or **56.6 PSI**.
-- Primary Intake Port utilize 12-hole injectors.
-- Secondary and Auxiliary Ports utilize 4-hole injectors.
-### Ignition:
-- Leading and trailing spark plugs had different lengths
-- Spark Plugs:
-    - Leading:  **NGK RE7A-L**, **NGK RE6A-L** (hot type for engines that operate at low RPM).
-    - Trailing: **NGK RE9B-T**.
 ### Intake
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_00.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_01.PNG" width="800">
@@ -40,6 +29,17 @@
     - at **5500** rpm, the **Variable Fresh Air Duct (FAD|VFAD)** opens a special valve to shorten the air intake manifold.
     - at **6250** rpm, the **Auxiliary Port Valve (APV)** opens up.
     - at **7250** rpm, the **Variable Dynamic Effect Intake-Air Valve (VDI)** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it).
+### Fuel System:
+- Fuel Type: Unleaded Premium (unleaded high-octane).
+- Total of 3 injectors per rotor.
+- Fuel Pressure: 390 KPa or **56.6 PSI**.
+- Primary Intake Port utilize 12-hole injectors.
+- Secondary and Auxiliary Ports utilize 4-hole injectors.
+### Ignition:
+- Leading and trailing spark plugs had different lengths
+- Spark Plugs:
+    - Leading:  **NGK RE7A-L**, **NGK RE6A-L** (hot type for engines that operate at low RPM).
+    - Trailing: **NGK RE9B-T**.
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
   - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
