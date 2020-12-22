@@ -1,4 +1,4 @@
-##### Table of Contents
+### Table of Contents
 * [Engine Overview](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#engine-overview)
 * [Intake](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#intake)
 * [Fuel](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#fuel)
@@ -6,7 +6,6 @@
 * [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#exhaust)
 * [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Charging)
 * [Controls](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#controls)
-
 
 ### Engine Overview: 
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/engine_00.PNG" width="800">
