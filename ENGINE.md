@@ -6,19 +6,9 @@
 * [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/engine#exhaust---two-exhaust-ports-per-rotor-in-a-side-housing)
 
 
-### Engine (High Performance RENESIS 13B-MSP) JM1 FE 17364 0 XXXXXX:
+### Engine Overview:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/engine_00.PNG" width="800">
-
-### VIN: ```JM1 FE 17364 0 XXXXXX```
-- **JM1** - Japan, Mazda, Passenger Car.
-- **FE** - Mazda, Rx8
-- **1** - Restraining System: Driver & Passenger.
-- **7** - Body Style: Coupe.
-- **3** - 13B High Performance.
-- **6** - Check Digit.
-- **4** - Model year: 2004.
-- **0** - Heroshima Plant.
-### Mechanical:
+- High Performance RENESIS 13B-MSP) JM1 FE 17364 0 XXXXXX:
 - Compression Ration: 10.0
 - Compression Pressure: 120psi @ 250rpm
 ### Fuel System
