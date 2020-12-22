@@ -39,6 +39,7 @@
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_02.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_03.PNG" width="600">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_04.PNG" width="600">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_05.PNG" width="600">
 
 - Sequential Dynamic Intake System (**S-DAIS**) for controlling the secondary and auxiliary ports.
 - **Variable Intake Valve**.
