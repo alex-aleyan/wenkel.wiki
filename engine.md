@@ -1,5 +1,5 @@
 ##### Table of Contents
-* [Intage](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-Overview#study-plan---review-the-documents-below-in-the-next-order)
+* [Intake](https://github.com/alex-aleyan/wenkel/wiki/engine#Intake - three intake ports per chamber (**primary**, **secondary** and **auxiliary**):)
 * [Exhaust](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-Overview#links)
 
 
@@ -38,7 +38,7 @@
 - Spark Plugs:
     - Leading:  **NGK RE7A-L**, **NGK RE6A-L** (hot type for engines that operate at low RPM).
     - Trailing: **NGK RE9B-T**.
-### Intake - three intake ports per chamber (**primary**, **secondary** and **auxiliary**):
+### Intake
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_00.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_01.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_02.PNG" width="800">
@@ -46,6 +46,7 @@
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_04.PNG" width="600">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_05.PNG" width="600">
 
+- three intake ports per chamber (**primary**, **secondary** and **auxiliary**):
 - Sequential Dynamic Intake System (**S-DAIS**) for controlling the secondary and auxiliary ports.
 - **Variable Intake Valve**.
 - primary intake is used at low rpm only.
