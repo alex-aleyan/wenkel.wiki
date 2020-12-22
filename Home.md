@@ -1,7 +1,22 @@
-Go thru list:
+### Car:
+- Engine: RENESIS (**R**otary **E**ngine ge**NESIS**) **13B-MSP**
+  -  238 hp and 159 lb⋅ft
+- Transmission: 6 speed manual
+- Color: Nordic Green **27C 97** (**0000-88-0153-97**)
+- VIN: ```JM1 FE 17364 0 XXXXXX```
+  - **JM1** - Japan, Mazda, Passenger Car.
+  - **FE** - Mazda, Rx8
+  - **1** - Restraining System: Driver & Passenger.
+  - **7** - Body Style: Coupe.
+  - **3** - 13B High Performance.
+  - **6** - Check Digit.
+  - **4** - Model year: 2004.
+  - **0** - Heroshima Plant.
+
+### Go thru list:
  - Go thru [Rx8Club New Owner Thread](https://www.rx8club.com/new-member-forum-197/new-potential-owners-start-here-202454/)
 
-To do list:
+### To do list:
 - ~~buy Rx8!~~
 - Buy at parts store:
   - Electrical Cleaner
@@ -27,25 +42,7 @@ To do list:
 - look up cooling kits.
 - Lowering Springs (way too low. Need something not as aggressive)
   - [rx8club|Hey l00K lowering springs](https://www.rx8club.com/rx-8-multimedia-photo-gallery-6/%7C%7C-hey-l00k-lowering-springs-%7C%7C-158035/)
-
-
-Long Term Project:
+### Long Term Project:
 - See what can be done to increase metering oil pump volume to inject more oil into the combustion chamber.
 - Cat delete systems a.k.a. decat?
 - Cooling System pressure and temperature monitor.
-
-
-Car:
-- Engine: RENESIS (**R**otary **E**ngine ge**NESIS**) **13B-MSP**
-  -  238 hp and 159 lb⋅ft
-- Transmission: 6 speed manual
-- Color: Nordic Green **27C 97** (**0000-88-0153-97**)
-- VIN: ```JM1 FE 17364 0 XXXXXX```
-  - **JM1** - Japan, Mazda, Passenger Car.
-  - **FE** - Mazda, Rx8
-  - **1** - Restraining System: Driver & Passenger.
-  - **7** - Body Style: Coupe.
-  - **3** - 13B High Performance.
-  - **6** - Check Digit.
-  - **4** - Model year: 2004.
-  - **0** - Heroshima Plant.
