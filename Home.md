@@ -40,3 +40,12 @@ Car:
   -  238 hp and 159 lb⋅ft
 - Transmission: 6 speed manual
 - Color: Nordic Green **27C 97** (**0000-88-0153-97**)
+- VIN: ```JM1 FE 17364 0 XXXXXX```
+  - **JM1** - Japan, Mazda, Passenger Car.
+  - **FE** - Mazda, Rx8
+  - **1** - Restraining System: Driver & Passenger.
+  - **7** - Body Style: Coupe.
+  - **3** - 13B High Performance.
+  - **6** - Check Digit.
+  - **4** - Model year: 2004.
+  - **0** - Heroshima Plant.
