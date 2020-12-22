@@ -3,7 +3,7 @@
 - https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/
 
 ### Diagnostic Flow:
-1. if the **starter cranks too slowly** even with the battery jumper:
+1. Starter Issue - if the **starter cranks too slowly** even with the battery jumper:
     1. remove spark plugs, disconnect the battery, and crank the engine manually with a breaker bar to make sure that the seizing engine is not the issue here.
     1. with a good battery jumper, crank the engine while measuring voltage drops between the battery terminals and the starter leads to make sure failing battery to starter cables/wires are not the issue. 
     1. If voltage drops are under **1.2 volts** (FIXME: need to double check the numbers for Rx8), it means the starter gets all the juice it needs and cranks slowly simply because it's a dying starter - replace the starter and make sure it's the updated version (**N3R3-18-400** should fit 04 despite being an 07 starter) since earlier Rx8 models were built with weak starters from the factory.
@@ -30,3 +30,4 @@
 1. Exhaust System Issues:
     - **Clogged catalytic converter** may be the cause - gut the cat and replace it once the "no crank" issue is resolved (I would just buy a cat from a car that's being parted out and gut that cat to use it as my temp cat for diagnostic purposes).
     - Don't worry about O2 sensors since the system does not utilize their readings until the engine runs, warms up, and enters closed loop.
+1. Compression Issue - perform compression test.
