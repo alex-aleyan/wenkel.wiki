@@ -39,9 +39,10 @@
 - Fuel Pressure: 390 KPa or **56.6 PSI**.
 - Pressure Regulator is built into the fuel pump unit and non-serviceable (must replace the fuel pump).
 - Fuel filter (High Pressure) is built into the fuel pump.
-- Total of 3 injectors per rotor.
-- Primary Intake Port utilize 12-hole injectors.
-- Secondary and Auxiliary Ports utilize 4-hole injectors.
+- Fuel Injectors:
+    - Total of 3 injectors per rotor.
+    - Primary Intake Port utilize 12-hole injectors (FP1, RP1).
+    - Secondary and Auxiliary Ports utilize 4-hole injectors (FP2, RP2, FS, RS).
 ### Ignition:
 - Leading and trailing spark plugs had different lengths
 - Spark Plugs:
