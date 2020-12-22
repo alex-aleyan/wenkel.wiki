@@ -1,6 +1,9 @@
 ##### Table of Contents
-* [Intake](https://github.com/alex-aleyan/wenkel/wiki/engine#Intake - three intake ports per chamber (**primary**, **secondary** and **auxiliary**):)
-* [Exhaust](https://github.com/alex-aleyan/xilinx/wiki/ZedBoard:-Overview#links)
+* [Rebuild Kits](https://github.com/alex-aleyan/wenkel/wiki/engine/_edit#rebuild-kits-links)
+* [Fuel System](https://github.com/alex-aleyan/wenkel/wiki/engine/_edit#fuel-system)
+* [ignition System](https://github.com/alex-aleyan/wenkel/wiki/engine/_edit#ignition)
+* [Intake](https://github.com/alex-aleyan/wenkel/wiki/engine/_edit#intake)
+* [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/engine/_edit#exhaust---two-exhaust-ports-per-rotor-in-a-side-housing)
 
 
 ### Engine (High Performance RENESIS 13B-MSP) JM1 FE 17364 0 XXXXXX:
@@ -15,9 +18,6 @@
 - **6** - Check Digit.
 - **4** - Model year: 2004.
 - **0** - Heroshima Plant.
-### Learning Links:
-- [Mazda 13B-MSP 1.3L Renesis Engine Review](https://www.motorreviewer.com/engine.php?engine_id=102)
-- [rx8club|RENESIS I Training Material (PDF)](https://www.rx8club.com/series-i-tech-garage-22/renesis-i-training-material-pdf-256895/)
 ### Rebuild Kits Links:
 - [atkinsrotary](https://www.atkinsrotary.com/store/Rebuild-Kit-Chart.html)
 - [racingbeat](http://www.racingbeat.com/RX8/Rebuild-Kits.html)
