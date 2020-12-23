@@ -3,6 +3,7 @@
 - https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/
 
 ### Diagnostic Flow:
+I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS INFORMATION. I ASSUME NO LIABILITY FOR PROPERTY DAMAGE OR INJURY INCURRED AS A RESULT OF ANY OF THE INFORMATION CONTAINED IN THIS SOURCE. USE THIS INFORMATION AT YOUR OWN RISK. I RECOMMEND SAFE PRACTICES WHEN WORKING ON VEHICLES AND OR WITH TOOLS SEEN OR IMPLIED IN THIS SOURCE. DUE TO FACTORS BEYOND MY CONTROL, NO INFORMATION CONTAINED IN THIS SOURCE SHALL CREATE ANY EXPRESSED OR IMPLIED WARRANTY OR GUARANTEE OF ANY PARTICULAR RESULT. ANY INJURY, DAMAGE, OR LOSS THAT MAY RESULT FROM IMPROPER USE OF THESE TOOLS, EQUIPMENT, OR FROM THE INFORMATION CONTAINED IN THIS SOURCE IS THE SOLE RESPONSIBILITY OF THE USER AND NOT MY OWN.
 1. Starter Issue - if the **starter cranks too slowly** even with the fully charged battery jumper:
     1. remove spark plugs, disconnect the battery, and crank the engine manually with a breaker bar to make sure that the seizing engine is not the issue here.
     1. with a good battery jumper, crank the engine while measuring voltage drops between the battery terminals and the starter leads to make sure failing battery to starter cables/wires are not the issue. 
