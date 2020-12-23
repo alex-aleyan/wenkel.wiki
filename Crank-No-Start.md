@@ -14,7 +14,7 @@
         1. Depress the gas pedal and watch it open.
 1. Flooded Engine - [De-flood the engine](https://www.youtube.com/watch?v=jen70zeNMPU)
 1. [Ignition issues](https://www.youtube.com/watch?v=i7BGqvuTaNU):
-    - Check that spark is fired (Spark Plugs, Wires, Coils, [Condenser N3A1-66-991](https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/))
+    - Check that spark is fired (Spark Plugs, Wires, Coils, [Condenser N3A1-66-991](https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/)). **FIXME: not sure if all spark plugs are fired during cranking.**
     - It's good practice to just replace the old Coils (around $40 for all 4), Wires(around $80 for all 4), Spark plugs (around $120 for all 4), and the Condenser ($15 only 1 needed).
 1. Bad **Eccentric Shaft Sensor**.
     1. If the **Fuel Injectors** are triggered and the **Spark Plugs** are fired then the sensor does not need to be replaced - just clean it!
