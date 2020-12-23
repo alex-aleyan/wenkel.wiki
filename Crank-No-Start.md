@@ -28,7 +28,7 @@
         1. check voltage at the pump.
     - Fuel **Injectors**:
         1. Check that the fuel injectors are triggered
-        1. If injectors are triggered, they might still be clogged - **starting fluid** is your friend, but you can also pull out the injectors with the fuel rail and crank the car while watching the injectors spraying (I would use glass bottles to collect fuel to see if they spray somewhat equal amounts).
+        1. If injectors are triggered, they might still be clogged/faulty (very unlikely but happens) - you can also pull out the injectors with the fuel rail and crank the car while watching the injectors spraying (I would use glass bottles to collect fuel to see if they spray somewhat equal amounts).
 1. Exhaust System Issues:
     - **Clogged catalytic converter** may be the cause - gut the cat and replace it once the "no crank" issue is resolved (I would just buy a cat from a car that's being parted out and gut that cat to use it as my temp cat for diagnostic purposes).
     - Don't worry about O2 sensors since the system does not utilize their readings until the engine runs, warms up, and enters closed loop.
