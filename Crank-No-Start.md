@@ -21,7 +21,7 @@
     1. Clean the sensor (located at the front of the engine right next to the Eccentric Shaft) using aerosol meant for cleaning the electronic components.
     1. [Reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM) after cleaning or replacing the sensor.
 1. Fuel System issues:
-    - Fuel **Pressure**:
+    - Fuel **Pressure** (spraying starting fluid into intake past the throttle body to see if engine starts briefly is a common trick to see if fuel is the issue):
         1. check if you can hear **Fuel Pump** operating by turning the key to the **ON** position (but not cranking the engine).
         1. check fuel pump relay voltages (2 relays).
         1. check fuel pressure (if you can do this test first, then you don't need to do the other checks in this **Fuel Pressure** subsection).
