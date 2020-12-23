@@ -17,7 +17,7 @@
     - Check that spark is fired (Spark Plugs, Wires, Coils, [Condenser N3A1-66-991](https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/)). **FIXME: not sure if all spark plugs are fired during cranking.**
     - It's good practice to just replace the old Coils (around $40 for all 4), Wires(around $80 for all 4), Spark plugs (around $120 for all 4), and the Condenser ($15 only 1 needed).
 1. Bad **Eccentric Shaft Sensor**.
-    1. If the **Fuel Injectors** are triggered and the **Spark Plugs** are fired then the sensor does not need to be replaced - just clean it and NVRAM reset!
+    1. If the **Fuel Injectors** are triggered and the **Spark Plugs** are fired then the sensor does not need to be replaced - just clean it and reset NVRAM!
     1. Clean the sensor (located at the front of the engine right next to the Eccentric Shaft) using aerosol meant for cleaning the electronic components.
     1. [Reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM) after cleaning or replacing the sensor.
 1. Fuel System issues:
