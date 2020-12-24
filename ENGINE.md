@@ -57,10 +57,15 @@
     - **Fuel Pump Relay** is the main relay for the **Fuel Pump** and is always supplying the current to the pump.
     - **Fuel Pump Speed Control Relay** bypasses the **Fuel Pump Resistor** (**0.304-0.336 Ohms**) thus supplying higher voltage to the **Fuel Pump**.
 ### Ignition:
-- Leading and trailing spark plugs had different lengths
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/ignition_00.PNG" width="800">
+
+- Leading and trailing spark plugs have different lengths.
 - Spark Plugs:
-    - Leading:  **NGK RE7A-L**, **NGK RE6A-L** (hot type for engines that operate at low RPM).
-    - Trailing: **NGK RE9B-T**.
+    - Spark plugs contain an internal resister to reduce noise caused by the ignition system.
+    - Leading (white paint): **NGK RE7A-L**, **NGK RE6A-L** (hot type for engines that operate at low RPM).
+    - Trailing (blue paint): **NGK RE9B-T**.
+- Ignition Wires:
+    - Trailing side wires are marked with **blue** and **green** tapes.
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
   - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
