@@ -30,7 +30,9 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
 ### To do list:
 - ~~buy Rx8!~~
 - Buy at parts/tools:
-  - Electrical aerosol cleaner.
+  - Electrical Aerosol Cleaner.
+  - Starting Fluid.
+  - 13/16" Magnetic Socket.
   - 150ml (5oz) Syringe to add 2 stroke oil to the gas tank.
   - ~~Spray Paint~~.
   - ~~Spark Plugs, Ignition Wires~~, Coils and Condenser.
