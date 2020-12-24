@@ -75,7 +75,7 @@
   - increases thermal efficiency, power, and fuel efficiency.
 - the unburned gases are not carried in the next combustion cycle
 ### Starting:
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/starter_00.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/starter_00.PNG" width="600">
 
 - Starter
 - Starter Interlock Switch (Located on the Clutch Pedal - requires Clutch pedal to be depressed when starting the car).
