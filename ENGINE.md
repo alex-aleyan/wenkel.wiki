@@ -66,6 +66,8 @@
     - Trailing (blue paint): **NGK RE9B-T**.
 - Ignition Wires:
     - Trailing side wires are marked with **blue** and **green** tapes.
+- Coils.
+- [Condenser N3A1-66-991](https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/): 
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
   - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
