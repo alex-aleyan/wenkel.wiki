@@ -53,7 +53,8 @@ RESUME AT FUEL SECTIONS - PAGE 136
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_green.PNG" width="25"> at **5500** rpm, the **Variable Fresh Air Duct (FAD|VFAD)** opens a special valve to shorten the air intake manifold:
         - Solenoid switches from **OFF/De-energized/Vacuum** to **ON/Energized/BARO**.
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_brown.PNG" width="25"> at **6250** rpm and ECT>(68F/20C), the **Auxiliary Port Valve (APV)** opens up:
-        - Duty signal is set to the APV motor and APV gradually opens. If the APV-Open condition is not met based on the APV position sensor feedback - minus duty signal is sent to the APV motor reversing the motor and closing the APV.
+        - Duty signal is set to the APV motor and APV gradually opens. 
+        - If the APV-Open condition is not met based on the APV position sensor feedback - minus duty signal is sent to the APV motor reversing the motor and closing the APV.
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_yellow.PNG" width="25"> at **7250** rpm, the **Variable Dynamic Effect Intake-Air Valve (VDI)** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it):
         - Solenoid switches from **OFF/De-energized/BARO** to **ON/Energized/Vacuum**.
 ### Fuel:
