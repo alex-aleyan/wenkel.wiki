@@ -43,7 +43,7 @@
 - primary intake is used at low rpm only.
 - Operation:
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_pink.PNG" width="25"> at **3750** rpm, the **Secondary Shutter Valve (SSV)** opens up the secondary port:
-        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_06.PNG" width="25">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_06.PNG" width="600">
         - Solenoid is **ON/Energized**
         - Vacuum is fed to SSV Actutor to allow air in thru the Secondary Port, and Secondary Fuel Injection is activated.
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_green.PNG" width="25"> at **5500** rpm, the **Variable Fresh Air Duct (FAD|VFAD)** opens a special valve to shorten the air intake manifold.
