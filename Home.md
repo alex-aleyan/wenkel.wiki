@@ -3,12 +3,12 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
 ### Pages:
 * [Crank No Start](https://github.com/alex-aleyan/wenkel/wiki/Crank-No-Start)
 * [ENGINE](https://github.com/alex-aleyan/wenkel/wiki/ENGINE)
-* [links](https://github.com/alex-aleyan/wenkel/wiki/links)
+* [Links](https://github.com/alex-aleyan/wenkel/wiki/links)
 * [Machining Methods](https://github.com/alex-aleyan/wenkel/wiki/Machining-Methods)
 * [Manuals](https://github.com/alex-aleyan/wenkel/wiki/manuals)
-* [paint codes](https://github.com/alex-aleyan/wenkel/wiki/paint-codes)
-* [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM)
-* [electrical diagrams](https://github.com/alex-aleyan/wenkel/wiki/electrical-diagrams)
+* [Paint Codes](https://github.com/alex-aleyan/wenkel/wiki/paint-codes)
+* [Reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM)
+* [Electrical Diagrams](https://github.com/alex-aleyan/wenkel/wiki/electrical-diagrams)
 
 ### Car:
 - Engine: RENESIS (**R**otary **E**ngine ge**NESIS**) **13B-MSP**
