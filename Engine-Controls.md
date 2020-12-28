@@ -69,10 +69,14 @@ RESUME AT FUEL SECTIONS - PAGE 136
 - Fuel Pressure: 390 KPa or **56.6 PSI**.
 - Pressure Regulator is built into the fuel pump unit and non-serviceable (must replace the fuel pump).
 - Fuel filter (High Pressure) is built into the fuel pump.
-- Fuel Injectors:
+- Fuel Injection:
     - Total of 3 injectors per rotor.
-    - Primary Intake Port utilize 12-hole injectors (FP1, RP1).
-    - Secondary and Auxiliary Ports utilize 4-hole injectors (FP2, RP2, FS, RS).
+        - Primary Intake Port utilize one 12-hole injectors (FP1, RP1) and one 4-hole injector (FP2, RP2).
+        - Secondary Port utilizes one 4-hole injectors (FS, RS).
+    - Control Modes:
+        - synchronized injection control (timed) - performs fuel injection at the rotor intake stroke according to designated timing.
+        - non-synchronized injection control (untimed) - performs fuel injection regardless of rotor intake stroke as long as fuel injection conditions are met.
+        - Fuel cut control - stops fuel injection temporarily. 
 - Fuel Pump:
     - **Fuel Pump Relay** is the main relay for the **Fuel Pump** and is always supplying the current to the pump.
     - **Fuel Pump Speed Control Relay** bypasses the **Fuel Pump Resistor** (**0.304-0.336 Ohms**) thus supplying higher voltage to the **Fuel Pump**.
