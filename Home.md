@@ -8,6 +8,7 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
 * [Manuals](https://github.com/alex-aleyan/wenkel/wiki/manuals)
 * [paint codes](https://github.com/alex-aleyan/wenkel/wiki/paint-codes)
 * [reset NVRAM](https://github.com/alex-aleyan/wenkel/wiki/reset-NVRAM)
+* [electrical diagrams](https://github.com/alex-aleyan/wenkel/wiki/electrical-diagrams)
 
 ### Car:
 - Engine: RENESIS (**R**otary **E**ngine ge**NESIS**) **13B-MSP**
