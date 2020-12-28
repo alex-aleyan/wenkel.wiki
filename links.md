@@ -21,3 +21,4 @@
 - [rotaryaviation](https://www.rotaryaviation.com/store/c1/Featured_Products.html)
 - [pineappleracing](https://www.pineappleracing.com/)
 - [mazdatrix](https://www.mazdatrix.com/vehicle-year/2004/?product_cat=engine)
+- [fuel pump issues](https://www.rx8club.com/series-i-major-horsepower-upgrades-93/fuel-pump-solution-all-failure-modes-176491/)
