@@ -6,7 +6,7 @@
 * [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#exhaust)
 * [Starting](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Starting)
 * [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Charging)
-* [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Metering Oil Pump)
+* [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#metering-oil-pump)
 
 ### Measuring Tools:
 - Dial gauge (already have one).
