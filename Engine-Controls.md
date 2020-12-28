@@ -1,14 +1,14 @@
 RESUME AT FUEL SECTIONS - PAGE 136
 
 ### Table of Contents
-* [Engine Overview](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#engine-overview)
-* [Intake](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#intake)
-* [Fuel](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#fuel)
-* [Ignition](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#ignition)
-* [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#exhaust)
-* [Starting](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Starting)
-* [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Charging)
-* [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#metering-oil-pump)
+* [Engine Overview](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#engine-overview)
+* [Intake](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#intake)
+* [Fuel](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#fuel)
+* [Ignition](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#ignition)
+* [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#exhaust)
+* [Starting](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Starting)
+* [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Charging)
+* [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#metering-oil-pump)
 
 ### Measuring Tools:
 - Dial gauge (already have one).
