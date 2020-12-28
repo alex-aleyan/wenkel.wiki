@@ -46,9 +46,10 @@
     <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_06.PNG" width="600">
 
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_pink.PNG" width="25"> at **3750** rpm, the **Secondary Shutter Valve (SSV)** opens up the secondary port:
-        - Solenoid is **ON/Energized**
-        - Vacuum is fed to SSV Actutor to allow air in thru the Secondary Port, and Secondary Fuel Injection is activated.
-    - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_green.PNG" width="25"> at **5500** rpm, the **Variable Fresh Air Duct (FAD|VFAD)** opens a special valve to shorten the air intake manifold.
+        - Solenoid switches from **OFF/De-energized/BARO** to **ON/Energized/Vacuum**.
+        - Vacuum is fed to **SSV Actuator** to allow air in thru the **Secondary Port**, and **Secondary Fuel Injection** is activated.
+    - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_green.PNG" width="25"> at **5500** rpm, the **Variable Fresh Air Duct (FAD|VFAD)** opens a special valve to shorten the air intake manifold:
+        - Solenoid switches from **OFF/De-energized/Vacuum** to **ON/Energized/BARO**.
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_brown.PNG" width="25"> at **6250** rpm, the **Auxiliary Port Valve (APV)** opens up.
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_yellow.PNG" width="25"> at **7250** rpm, the **Variable Dynamic Effect Intake-Air Valve (VDI)** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it).
 ### Fuel:
