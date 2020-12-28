@@ -74,9 +74,9 @@ RESUME AT FUEL SECTIONS - PAGE 136
         - Primary Intake Port utilize one 12-hole injectors (FP1, RP1) and one 4-hole injector (FP2, RP2).
         - Secondary Port utilizes one 4-hole injectors (FS, RS).
     - Control Modes:
-        - synchronized injection control (timed) - performs fuel injection at the rotor intake stroke according to designated timing.
-        - non-synchronized injection control (untimed) - performs fuel injection regardless of rotor intake stroke as long as fuel injection conditions are met.
-        - Fuel cut control - stops fuel injection temporarily. 
+        - **Synchronized** injection control (timed) - performs fuel injection at the rotor intake stroke according to designated timing.
+        - **Unsynchronized** injection control (untimed) - performs fuel injection regardless of rotor intake stroke as long as fuel injection conditions are met.
+        - **Fuel Cut** control - stops fuel injection temporarily. 
 - Fuel Pump:
     - **Fuel Pump Relay** is the main relay for the **Fuel Pump** and is always supplying the current to the pump.
     - **Fuel Pump Speed Control Relay** bypasses the **Fuel Pump Resistor** (**0.304-0.336 Ohms**) thus supplying higher voltage to the **Fuel Pump**.
