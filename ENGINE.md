@@ -6,7 +6,7 @@
 * [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#exhaust)
 * [Starting](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Starting)
 * [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Charging)
-* [Controls](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#controls)
+* [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE#Metering Oil Pump)
 
 ### Measuring Tools:
 - Dial gauge (already have one).
@@ -80,4 +80,4 @@
 - Starter
 - Starter Interlock Switch (Located on the Clutch Pedal - requires Clutch pedal to be depressed when starting the car).
 ### Charging:
-### Controls:
+### Metering Oil Pump:
