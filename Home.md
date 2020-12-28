@@ -36,7 +36,7 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
   - 13/16" Magnetic Socket.
   - 150ml (5oz) Syringe to add 2 stroke oil to the gas tank.
   - ~~Spray Paint~~.
-  - ~~Spark Plugs, Ignition Wires~~, Coils and Condenser N3A1-66-991.
+  - ~~Spark Plugs, Ignition Wires~~, [Coils](https://black-halo-racing.myshopify.com/collections/rx8-engine/products/ignition-upgrade) and Condenser N3A1-66-991.
   - [smoke tester](https://www.amazon.com/dp/B07JVT1NG2/?coliid=I1H2SDUWQ3270H&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
   - Battery Jumper (and [chargers](https://associatedequip.com/product/6127/)).
     - [KKC660|JNC660 ($150 @ walmart)](https://www.walmart.com/ip/JUMP-N-CARRY-12V-JUMP-STARTER-1700-PEAK-AMPS/16481007?wmlspartner=wlpa&selectedSellerId=101018668)
