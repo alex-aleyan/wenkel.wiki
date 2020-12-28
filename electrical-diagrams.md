@@ -1,1 +1,1 @@
-electrical diagrams
+Electrical Diagrams
