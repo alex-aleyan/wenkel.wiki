@@ -20,6 +20,15 @@
 - High Performance RENESIS 13B-MSP) JM1 FE 17364 0 XXXXXX:
 - Compression Ration: 10.0
 - Compression Pressure: 120psi @ 250rpm
+
+### Main Relay:
+- Main Relay is turned on in the KEY ON position.
+- Turning key from ON to OFF positions, the Main Relay turns on for a few minutes to run:
+    - fully closed throttle learning function.
+    - metering oil pump control function.
+    - electrical fan after-cleaning function.
+    - EVAP system leak detection function. 
+
 ### Intake
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_00.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_04.PNG" width="600">
