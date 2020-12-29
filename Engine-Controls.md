@@ -75,7 +75,7 @@ RESUME AT FUEL SECTIONS - PAGE 136
 
     - Total of 3 injectors per rotor.
         - Primary Intake Port utilize one 12-hole injectors (FP1, RP1) and one 4-hole injector (FP2, RP2).
-        - Secondary Port utilizes one 4-hole injectors (FS, RS); assume activated when the Secondary Port is activated.
+        - Secondary Port utilizes one 4-hole injectors (FS, RS); I assume it's activated when the Secondary Port is activated.
     - Control Modes:
         - **Synchronized** injection control (timed) - performs fuel injection at the rotor intake stroke according to designated timing.
         - **Unsynchronized** injection control (untimed) - performs fuel injection regardless of rotor intake stroke as long as fuel injection conditions are met.
