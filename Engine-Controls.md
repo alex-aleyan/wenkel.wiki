@@ -70,6 +70,9 @@ RESUME AT FUEL SECTIONS - PAGE 136
 - Pressure Regulator is built into the fuel pump unit and non-serviceable (must replace the fuel pump).
 - Fuel filter (High Pressure) is built into the fuel pump.
 - Fuel Injection:
+
+    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_05.PNG" width="400">
+
     - Total of 3 injectors per rotor.
         - Primary Intake Port utilize one 12-hole injectors (FP1, RP1) and one 4-hole injector (FP2, RP2).
         - Secondary Port utilizes one 4-hole injectors (FS, RS).
