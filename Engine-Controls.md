@@ -80,6 +80,12 @@ RESUME AT FUEL SECTIONS - PAGE 136
     - Fuel Injection Timing at Engine Start:
         - Used during cranking until engine speed exceeds 500 rpm.
         - Injects at **BTDC 455 CA** (**C**rank **A**ngle position; not sure about this part - since for every rotation of the rotor the Eccentric Shaft makes 3 rotations does it mean the rotor position is determined along **360º x 3 rotations = 1080º**)
+    - Fuel Injection Timing after Engine Start:
+        - ```Injection Start Position = BTDC 275º + Injection End Position + Final Injection Pulse Width```
+        - Injection End position decreases as engine speed increases.
+    - Air/Fuel Ratio:
+        - The **front HO2S sensor**'s feedback is compared against the target air/fuel ratio, and the difference is used to calculate the injector pulse width.
+        - The **rear HO2S sensor**'s feedback is compared against the target air/fuel ratio, and the difference is used to calculate the injector pulse width.
 - Fuel Pump:
     - **Fuel Pump Relay** is the main relay for the **Fuel Pump** and is always supplying the current to the pump.
     - **Fuel Pump Speed Control Relay** bypasses the **Fuel Pump Resistor** (**0.304-0.336 Ohms**) thus supplying higher voltage to the **Fuel Pump**.
