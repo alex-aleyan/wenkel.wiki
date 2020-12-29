@@ -83,15 +83,15 @@ RESUME AT FUEL SECTIONS - PAGE 136
     - Fuel Injection Timing at Engine Start:
         - Used during cranking until engine speed exceeds 500 rpm.
         - Injects at **BTDC 455 CA** (**C**rank **A**ngle position; not sure about this part - since for every rotation of the rotor the Eccentric Shaft makes 3 rotations does it mean the rotor position is determined along **360º x 3 rotations = 1080º**).
-        - **Final Injection time** = **Ineffective Injection Time** + **Injection Time**
+        - ```Final Injection time = Ineffective Injection Time + Injection Time```
             - **Ineffective Injection Time** - compensates for the degrading battery, and is based on the battery voltage; increases as batter voltage decreases 
             - **Injection Time** is based on:
-                - engine speed correction - Correction amount lengthens as the engine speed increases.
-                - basic injection time (based on ECT; decreases as ECT increases).
-                - throttle valve opening angle correction - Correction amount shortens as the throttle valve opening angle increases.
-                - BARO correction - Correction amount lengthens (time) as the
+                - **engine speed correction** - Correction amount lengthens as the engine speed increases.
+                - **basic injection time** (based on ECT; decreases as ECT increases).
+                - **throttle valve opening angle correction** - Correction amount shortens as the throttle valve opening angle increases.
+                - **BARO correction** - Correction amount lengthens (time) as the
 BARO increases.
-                - volume decrease correction - After starter is on for approx. 1 s and any one of the following conditions are met, injection time gradually decreases:
+                - **volume decrease correction** - After starter is on for approx. 1 s and any one of the following conditions are met, injection time gradually decreases:
                     - ECT at fixed value or more
                     - Engine speed at target engine speed or more.
                     - Approx. 5 s of cranking time elapsed (decreasing amount of fuel injected into the chambers prevents the cat damage).
