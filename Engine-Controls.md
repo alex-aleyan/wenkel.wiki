@@ -96,8 +96,55 @@ BARO increases.
                     - Engine speed at target engine speed or more.
                     - Approx. 5 s of cranking time elapsed (decreasing amount of fuel injected into the chambers prevents the cat damage).
     - Fuel Injection Timing after Engine Start:
+        - **Injection Time** after engine start is based on:
+            - Charging Efficiency - ration of the actual intake air amount to the maximum air amount (mass). Increases as Load increases (sounds like it should be the opposite).
+            - Ineffective Injection Time - determined according to the battery voltage and increases as the battery voltage becomes lower.
+            - Correction time
+                - Fast idle correction - compensates for the secondary air injection operation.
+                - Warm-up volume increase correction coefficient (based on ECT, charging efficiency, and engine speed).
+                - Volume increase correction coefficient after start coefficient (based on ECT, IAT, time elapsed, fuel-cut conditions). 
+                - High temperature volume increase correction at engine restart (compensates for fuel vapor in the fuel supply lines which may occur due to hight temperatures).
+                - Acceleration correction.
+                - Deceleration correction.
+                - Power increase correction.
+                - Fuel Learning correction.
+                - Purge correction.
+                - Traction volume increase correction.
+                - Fuel feedback correction (HO2S sensor) begins at
+                    - ECT is 104F (40C) or more.
+                    - Engine have been running for at least 3-100 s.
         - ```Injection Start Position = BTDC 275º + Injection End Position + Final Injection Pulse Width```
-        - Injection End position decreases as engine speed increases.
+            - Injection End position decreases as engine speed increases.
+    - Asynchronized Injection Control:
+        - allows fuel injection when fuel injection conditions are met, regardless of the position of the eccentric shaft.
+        - includes non-synchronized injection control at 
+            - engine start.
+                - Performs non-synchronized fuel injection at engine start until determining the engine has been started (engine speed 500 rpm or more).
+                - Based on these parameters:
+                    - ECT
+                    - Engine RPM
+                    - TP Angle.
+                    - BARO
+            - acceleration.
+                - Performs non-synchronized fuel injection when the amount of throttle valve change is at the fixed value or more for both rotors simultaneously.
+                - Based on these parameters:
+                    - ECT
+                    - Engine RPM
+                    - TP angle.
+                    - Charging Efficiency.
+            - idle. 
+            - fuel cut recovery - injection time is determined by ECT.
+                - occurs at:
+                    - traction fuel cut control:
+                        - Performs fuel cut based on torque down request from DSC HU/CM and TCM.
+                    - continuous fuel cut control during high engine speed:
+                        - Performs fuel cut during continuous high engine speed while vehicle is stopped.
+                    - fuel cut control during drive-by-wire abnormality:
+                        -  When there is an abnormality in the drive-by-wire (when related DTCs are stored in PCM), performs fuel cut only on the front rotor.
+                    - fuel cut control during deceleration:
+                        -  Performs fuel cut on one rotor when the throttle valve is open during deceleration. Performs fuel cut on both front and rear rotors when throttle valve is fully closed.
+                    - de-choke control:
+                        - Performs dechoke control when the throttle valve opening angle is 50° or more.
     - Air/Fuel Ratio:
         - The **front HO2S sensor**'s feedback is compared against the target air/fuel ratio, and the difference is used to calculate the injector pulse width.
         - The **rear HO2S sensor**'s feedback is compared against the target air/fuel ratio, and the difference is used to calculate the injector pulse width.
