@@ -97,7 +97,7 @@ BARO increases.
                     - Approx. 5 s of cranking time elapsed (decreasing amount of fuel injected into the chambers prevents the cat damage).
     - Fuel Injection Timing after Engine Start:
         - **Injection Time** after engine start is based on:
-            - Charging Efficiency - ration of the actual intake air amount to the maximum air amount (mass). Increases as Load increases (sounds like it should be the opposite).
+            - Charging Efficiency (MAF) - ration of the actual intake air amount to the maximum air amount (mass). Increases as Load increases (sounds like it should be the opposite).
             - Ineffective Injection Time - determined according to the battery voltage and increases as the battery voltage becomes lower.
             - Correction time
                 - Fast idle correction - compensates for the secondary air injection operation.
