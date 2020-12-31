@@ -43,7 +43,7 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
 - Check if starter has been upgraded (2KW or 2.2KW ones are the upgraded versions).
 - Clean the rust and paint.
 - Take care of FUSE/RELAY issues.
-- [Perform Crank no start procedure](https://github.com/alex-aleyan/wenkel/wiki/Crank-No-Start) - NEED ENGINE REBUILD.
+- ~~[Perform Crank no start procedure](https://github.com/alex-aleyan/wenkel/wiki/Crank-No-Start)~~ - NEEDS ENGINE REBUILD!!!
 - Replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
 - Replace Engine Oil, Transmission Oil, and Differential Oil.
 - buy and fix the front bumper **mounts** and **front turn lights**.
@@ -51,6 +51,7 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
 - Metering Oil
   - Upgrade metering oil pump with this supply system: RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)
   - Test and replace the oil injectors.
+  - Test the whole metering oil pump system.
 - Gut the catalytic converter with the striking pry-bar and hammer; then replace it with high flow one.
 - Ignition
   - Spark Plugs.
