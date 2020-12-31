@@ -29,36 +29,40 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
  - Go thru [Rx8Club New Owner Thread](https://www.rx8club.com/new-member-forum-197/new-potential-owners-start-here-202454/)
 
 ### To do list:
-- ~~buy Rx8!~~
-- Buy at parts/tools:
-  - Electrical Aerosol Cleaner.
-  - Starting Fluid.
-  - 13/16" Magnetic Socket.
-  - 150ml (5oz) Syringe to add 2 stroke oil to the gas tank.
+- ~~Buy Rx8!~~
+- Buy supplies:
+  - ~~Electrical Aerosol Cleaner~~.
+  - ~~Starting Fluid~~.
+  - ~~13/16" Magnetic Socket~~
   - ~~Spray Paint~~.
-  - ~~Spark Plugs, Ignition Wires~~, [Coils](https://black-halo-racing.myshopify.com/collections/rx8-engine/products/ignition-upgrade) and Condenser N3A1-66-991.
+- Buy Tools:
   - [smoke tester](https://www.amazon.com/dp/B07JVT1NG2/?coliid=I1H2SDUWQ3270H&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
-  - Battery Jumper (and [chargers](https://associatedequip.com/product/6127/)).
-    - [KKC660|JNC660 ($150 @ walmart)](https://www.walmart.com/ip/JUMP-N-CARRY-12V-JUMP-STARTER-1700-PEAK-AMPS/16481007?wmlspartner=wlpa&selectedSellerId=101018668)
-    - [ES5000 ($150 @ pepboys)](https://www.pepboys.com/booster-pac-1500-peak-amp-12-volt-jump-starter/product/9208720)
-    - [NOCO Boost HD GB70 ($179.94 @ walmart)](https://www.walmart.com/ip/NOCO-Boost-HD-GB70-2000-Amp-12-Volt-UltraSafe-Lithium-Jump-Starter-For-Up-To-8-Liter-Gasoline-And-6-Liter-Diesel-Engines/46605768).
+  - Battery Jumper ~~NOCO Boost HD GB70~~.
 - Clean it inside!
 - Charge the battery.
 - Check if starter has been upgraded (2KW or 2.2KW ones are the upgraded versions).
 - Clean the rust and paint.
 - Take care of FUSE/RELAY issues.
-- [Perform Crank no start procedure](https://github.com/alex-aleyan/wenkel/wiki/Crank-No-Start) 
+- [Perform Crank no start procedure](https://github.com/alex-aleyan/wenkel/wiki/Crank-No-Start) - NEED ENGINE REBUILD.
 - Replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
 - Replace Engine Oil, Transmission Oil, and Differential Oil.
-### Long Term Project:
 - buy and fix the front bumper **mounts** and **front turn lights**.
-- See what can be done to increase metering oil pump volume to inject more oil into the combustion chamber.
-    - RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit [$230](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/193793648063?hash=item2d1f0065bf:g:5zAAAOSwwbdWOvRi)
-- Cat delete systems a.k.a. decat - just gut it with the striking pry-bar and hammer?
-- look up upgrades for ignition coil kits.
-- Cooling System pressure and temperature monitor.
-- Cooling System Upgrade.
+### Upgrades to do:
+- Metering Oil
+  - Upgrade metering oil pump with this supply system: RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)
+  - Test and replace the oil injectors.
+- Gut the catalytic converter with the striking pry-bar and hammer; then replace it with high flow one.
+- Ignition
+  - Spark Plugs.
+  - Ignition Wires. 
+  - [Black Halo Racing Coils](https://black-halo-racing.myshopify.com/collections/rx8-engine/products/ignition-upgrade).
+  - ~~Condenser N3A1-66-991~~.
+- Cooling System
+  - Pressure and temperature gauges.
+  - Upgrade Radiator.
+  - Upgrade thermostat to a cooler one.
 - Re-wrap the steering wheel leather.
 - Test for parasitic draw.
-- Lowering Springs (way too low. Need something not as aggressive like Eibach)
-  - [rx8club|Hey l00K lowering springs](https://www.rx8club.com/rx-8-multimedia-photo-gallery-6/%7C%7C-hey-l00k-lowering-springs-%7C%7C-158035/)
+- Suspension:
+  - Lowering Springs (way too low. Need something not as aggressive like Eibach). See this thread:
+    - [rx8club|Hey l00K lowering springs](https://www.rx8club.com/rx-8-multimedia-photo-gallery-6/%7C%7C-hey-l00k-lowering-springs-%7C%7C-158035/)
