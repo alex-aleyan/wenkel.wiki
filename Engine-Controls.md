@@ -150,7 +150,11 @@ BARO increases.
         - The **rear HO2S sensor**'s feedback is compared against the target air/fuel ratio, and the difference is used to calculate the injector pulse width.
 - Fuel Pump:
     - **Fuel Pump Relay** is the main relay for the **Fuel Pump** and is always supplying the current to the pump.
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_06.PNG" width="600">
+        - The **ESPS** signal to the PCM triggers the PCM to turn on the **Fuel Pump Relay**, and is run until the **ESPS** signal to **PCM** is cut off.
+        - Turning the ignition key from OFF to ON position triggers the **Fuel Pump Relay** for a few seconds.
     - **Fuel Pump Speed Control Relay** bypasses the **Fuel Pump Resistor** (**0.304-0.336 Ohms**) thus supplying higher voltage to the **Fuel Pump**.
+
 ### Ignition:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/ignition_00.PNG" width="800">
 
