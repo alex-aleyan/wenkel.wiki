@@ -156,7 +156,7 @@ BARO increases.
         - The **ESPS** signal to the PCM triggers the PCM to turn on the **Fuel Pump Relay**, and is run until the **ESPS** signal to **PCM** is cut off.
         - During engine stall (Key ON, ESPS signal is OFF), the **Fuel Pump Relay** is turned on for approx 2 sec.
     - **Fuel Pump Speed Control Relay** bypasses the **Fuel Pump Resistor** (**0.304-0.336 Ohms**) thus supplying higher voltage to the **Fuel Pump**.
-        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_07.PNG" width="600">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_07.png" width="600">
         - Controlled based on these signals (**SSV**, **ECT**, **ESPS**, **Battery Voltage**, IAT, TP, MAF, FRONT H02S, REAR H02S, BARO).
 
 ### Ignition:
