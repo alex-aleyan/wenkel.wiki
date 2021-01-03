@@ -158,9 +158,8 @@ BARO increases.
         - During cranking, the fuel pump relay turns on for approx 1 sec.
         - The **ESPS** signal to the PCM triggers the PCM to turn on the **Fuel Pump Relay**, and is run until the **ESPS** signal to **PCM** is cut off.
         - During engine stall (Key ON, ESPS signal is OFF), the **Fuel Pump Relay** is turned on for approx 2 sec.
-    - **Fuel Pump Speed Control Relay** bypasses the **Fuel Pump Resistor** (**0.304-0.336 Ohms**) thus supplying higher voltage to the **Fuel Pump**.
+    - **Fuel Pump Speed Control Relay** is turned on at high engine speeds to bypass the **Fuel Pump Resistor** (**0.304-0.336 Ohms**) thus supplying higher voltage to the **Fuel Pump**.
         - Controlled based on these signals (**SSV**, **ECT**, **ESPS**, **Battery Voltage**, IAT, TP, MAF, FRONT H02S, REAR H02S, BARO).
-
 ### Ignition:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/ignition_00.PNG" width="800">
 
@@ -172,7 +171,9 @@ BARO increases.
 - Ignition Wires:
     - Trailing side wires are marked with **blue** and **green** tapes.
 - Coils.
-- [Condenser N3A1-66-991](https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/): 
+- [Condenser N3A1-66-991](https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/)
+- Spark Advance Control:
+    - PCM calculates ignition timing based on **Neutral Switch, CPP Switch, APP Sensor, ECT, IAT, TP, MAF, KS, ESPS, VSS (CAN), TCM (CAN), DSC HU/CM (CAN), A/C Amplifier**.
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
   - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
