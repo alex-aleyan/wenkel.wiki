@@ -173,7 +173,21 @@ BARO increases.
 - Coils.
 - [Condenser N3A1-66-991](https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/)
 - Spark Advance Control:
+    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/ignition_01.PNG" width="800">
+
     - PCM calculates ignition timing based on **Neutral Switch, CPP Switch, APP Sensor, ECT, IAT, TP, MAF, KS, ESPS, VSS (CAN), TCM (CAN), DSC HU/CM (CAN), A/C Amplifier**.
+    - Two ignition modes:
+        - Fixed Ignition (fixed at BTDC 5°)
+        - Regular Ignition (timing determined based on the PCM inputs).
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
   - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
