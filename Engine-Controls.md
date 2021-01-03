@@ -177,17 +177,31 @@ BARO increases.
 
     - PCM calculates ignition timing based on **Neutral Switch, CPP Switch, APP Sensor, ECT, IAT, TP, MAF, KS, ESPS, VSS (CAN), TCM (CAN), DSC HU/CM (CAN), A/C Amplifier**.
     - Two ignition modes:
-        - Fixed Ignition (fixed at BTDC 5°)
-        - Regular Ignition (timing determined based on the PCM inputs).
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/ignition_02.PNG" width="800">
+
+        - Fixed Ignition (engine speed < 500 rpm) - fixed at BTDC 5°.
+        - Regular Ignition (engine speed > 500 rpm) - timing is determined based on the PCM inputs (Base Spark Advance + ECT Spark Advance Correction + IAT Spark Advance Correction + Spark Advane Corrections), and the control of the ignition timing is further subdivided into Idle Zone and Regular Zone:
+            - Idle Zone
+                - AP is fully closed and engine is running.
+                - Ignition Timing = Basic Spark Advance + each type of correction.
+            - Regular Zone
+                - any other engine operation other than Start Zone and Idle Zone.
+                - Ignition Timing = Basic Spark Advance + each type of correction.
+            - Spark Corrections:
+                - Basic Spark Advance amount is determined based on **Engine Speed**, **Charging Efficiency**, and **ECT**.
+                - ECT Spark Advance Correction amount is determined based on **ECT**, **Charging Efficiency**, and **ECT Decreases**.
+                - IAT Spark Advance Correction amount is determined based on the **IAT**, **Idling Condition**, **Charging Efficiency**, and **IAT Decreases**
+                - Spark Advance Corrections:
+                    - Knock Feedback Correction - retards ignition timing if knock detected.
+                    - Idling Stabilization Correction.
+                    - Fast Idle Correction - accelerates secondary air response (reburn).
+                    - Low Temperature Correction - advances ignition timing when ECT is < 90°C {194°F} and the AP is depressed; determined by ECT, Charging Efficiency, and Engine Speed.
+                    - Acceleration Correction - retards timing during hard accelerations (based on **TP**, **Charging Efficiency** and **ECT**).
+                    - Fuel Cut Recovery Correction - retards timing during deceleration fuel cut.
+                    - Surging Correction - retards spark timing during acceleration vibration to stabilize acceleration (based on RPM and RPM Change).
+                    - Acceleration Shock Correction - restores ignition timing after it is retarded for a fixed period of time due to Surging Correction above.
+                    - A/C off Correction.
+                    - Traction Correction - retarded when torque down is requested from the DSC HU/CM and TCM.
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
   - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
