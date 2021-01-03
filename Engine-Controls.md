@@ -177,7 +177,7 @@ BARO increases.
 
     - PCM calculates ignition timing based on **Neutral Switch, CPP Switch, APP Sensor, ECT, IAT, TP, MAF, KS, ESPS, VSS (CAN), TCM (CAN), DSC HU/CM (CAN), A/C Amplifier**.
     - Two ignition modes:
-        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/ignition_02.PNG" width="800">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/ignition_02.PNG" width="600">
 
         - Fixed Ignition (engine speed < 500 rpm) - fixed at BTDC 5°.
         - Regular Ignition (engine speed > 500 rpm) - timing is determined based on the PCM inputs (Base Spark Advance + ECT Spark Advance Correction + IAT Spark Advance Correction + Spark Advane Corrections), and the control of the ignition timing is further subdivided into Idle Zone and Regular Zone:
