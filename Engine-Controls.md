@@ -239,9 +239,7 @@ BARO increases.
 
         <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_03.PNG" width="600">
 
-    - 
-    - 
-
+    - **Regular Drive Function**: stepper motor is controlled by PCM to match the calculated target step.
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
   - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
