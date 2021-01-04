@@ -5,6 +5,7 @@ RESUME AT FUEL SECTIONS - PAGE 136
 * [Intake](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#intake)
 * [Fuel](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#fuel)
 * [Ignition](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#ignition)
+* [Air Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#secondary-air-injection)
 * [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#exhaust)
 * [Starting](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Starting)
 * [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Charging)
@@ -204,6 +205,16 @@ BARO increases.
                     - Acceleration Shock Correction - restores ignition timing after it is retarded for a fixed period of time due to Surging Correction above.
                     - A/C off Correction.
                     - Traction Correction - retarded when torque down is requested from the DSC HU/CM and TCM.
+### Secondary Air Injection:
+
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/air_pump_00.PNG" width="600">
+
+- used accelerate the bring up of the catalytic converter to the operating temperature and stops once the catalytic converter reaches the activation temperature.
+- The PCM controls the Air Pump Relay (supplies power to the AIR Pump) and the Air Solenoid Valve ().
+
+
+
+
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
   - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
