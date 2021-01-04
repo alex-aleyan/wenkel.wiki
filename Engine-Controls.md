@@ -210,10 +210,15 @@ BARO increases.
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/air_pump_00.PNG" width="600">
 
 - used accelerate the bring up of the catalytic converter to the operating temperature and stops once the catalytic converter reaches the activation temperature.
-- The PCM controls the Air Pump Relay (supplies power to the AIR Pump) and the Air Solenoid Valve ().
-
-
-
+- The PCM controls the Air Pump Relay (supplies power to the AIR Pump) and the Air Solenoid Valve (ON/Energized/Vacuum opens the AIR Control Valve sending the air to exhaust port thru the Air Control Valve).
+### EVAP Purge Control:
+- PCM utilizes ECT, IAT, BARO and ESPS to determine when to purge the evaporative gases to the intake. Following conditions must be met:
+    - Fuel Injection feedback is active.
+    - Fuel System and MAF sensor are normal.
+    - About 30 s have elapsed since engine start.
+    - ECT is 60°C {140°F} or more.
+- Purge Solenoid Valve Energization Period is calculated based on the amount of purge flow (determined by the estimated intake air passage pressure and barometric pressure calculated by the engine speed and charging efficiency) and the differential pressures of the injectors (determined by the BARO and the estimated intake air passage pressure)
+### Metering Oil Pump:
 
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
@@ -227,4 +232,3 @@ BARO increases.
 - Starter
 - Starter Interlock Switch (Located on the Clutch Pedal - requires Clutch pedal to be depressed when starting the car).
 ### Charging:
-### Metering Oil Pump:
