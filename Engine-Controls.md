@@ -240,6 +240,9 @@ BARO increases.
         <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_03.PNG" width="600">
 
     - **Regular Drive Function**: stepper motor is controlled by PCM to match the calculated target step.
+    - **Ignition Switch Off Function**: stepper motor is controlled by PCM to match the calculated target step.
+        - After the ignition switch is turned off, the Main Relay ON request is output and the ignition switch off function operates.
+        - After the ignition switch is turned off, the PCM sets the target step to step 0 and when the actual step reaches 0, control of the metering oil pump ends.
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
   - reduces gas flow resistance (almost the double the exhaust port area than of the 13B-REW).
