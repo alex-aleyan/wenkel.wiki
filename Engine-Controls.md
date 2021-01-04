@@ -7,8 +7,7 @@ RESUME AT FUEL SECTIONS - PAGE 136
 * [Ignition](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#ignition)
 * [Air Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#secondary-air-injection)
 * [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/Engine-Controls#metering-oil-pump)
-* [Exhaust](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#exhaust)
-* [H2OS](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#h2os)
+* [Exhaust & H2OS](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#exhaust)
 * [Starting](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Starting)
 * [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Charging)
 * [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#metering-oil-pump)
@@ -251,6 +250,7 @@ BARO increases.
   - eliminates intake/exhaust overlap.
   - increases thermal efficiency, power, and fuel efficiency.
 - the unburned gases are not carried in the next combustion cycle
+-H2OS
 ### Starting:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/starter_00.PNG" width="400">
 
