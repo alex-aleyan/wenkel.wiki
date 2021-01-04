@@ -250,7 +250,15 @@ BARO increases.
   - eliminates intake/exhaust overlap.
   - increases thermal efficiency, power, and fuel efficiency.
 - the unburned gases are not carried in the next combustion cycle
--H2OS
+- HO2S
+    - Both rear and front HO2S Heaters operation depends on ECT, IAT, MAF, BARO, ESPS, Battery Voltage, Ignition Switch.
+        - Front HO2S Heater is operated by the PCM using pulse width modulated signal (the element temperature is measured by the impedance of the HO2S). Activation conditions:
+            - engine started for a fixed period of time (duration is determined by ECT)
+            - ECT is 5°C {41°F} or more.
+            - Battery voltage is >9 but < 16 Volts.
+            - MAF sensor is operational with no DTCs.
+        - Read:
+            - 
 ### Starting:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/starter_00.PNG" width="400">
 
