@@ -219,6 +219,28 @@ BARO increases.
     - ECT is 60°C {140°F} or more.
 - Purge Solenoid Valve Energization Period is calculated based on the amount of purge flow (determined by the estimated intake air passage pressure and barometric pressure calculated by the engine speed and charging efficiency) and the differential pressures of the injectors (determined by the BARO and the estimated intake air passage pressure)
 ### Metering Oil Pump:
+- PCM  adjusts the amount of oil delivery by changing the amount of stroke of the plunger (by controlling the amount of stepping motor rotation - step number).
+- Each step number corresponds to a particular stepper motor coil activation:
+
+    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_00.PNG" width="600">
+
+- Step Number can be observed on the WDS data monitor function PID (MOP POS). Hint: check stepper motor coil signals vs indicated step number.
+- Functions:
+    - **Energization Off Function**: when the ignition switch is turned to the ON position and the engine is stopped, current flow to the stepping motor coils No.1—No.4 is stopped, saving on battery consumption.
+    - **Initial-set Function**: Reverses the stepping motor 60 steps at engine start, and detects the 0-step position.
+
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_01.PNG" width="500">
+
+    - **Monitor Function**: The PCM monitors the stepping motor position when the position switch is on; The position switch is on above step 52. However, if the on position for the position switch is not detected above step 52, a malfunction of the stepping motor is determined and the fail-safe function is activated.
+
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_02.PNG" width="600">
+
+    - **Fail-Safe Function**: prevents burning of the engine seals by controling the fuel injection time, ignition timing, the target step for the stepping motor as indicated in the table below, and controls engine output to protect the engine. 
+
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_03.PNG" width="600">
+
+    - 
+    - 
 
 ### Exhaust:
 - two exhaust ports per rotor in a side housing.
