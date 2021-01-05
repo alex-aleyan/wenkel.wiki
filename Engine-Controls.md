@@ -272,6 +272,11 @@ BARO increases.
 - The electrical fan control includes the **regular-driving cooling function** and the **after-cooling function**.
     - regular-driving cooling function operates according to the engine conditions during the engine operation (**ECT, IAT, A/C Switch, A/C Pressure Switch**).
     - after-cooling function operates when the vehicle has stopped at high engine temperature (ignition switch off).
+
+### Neutral Switch
+### Clutch Pedal Position Switch
+### Accelerator Pedal Position Switch
+
 ### Starting:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/starter_00.PNG" width="400">
 
