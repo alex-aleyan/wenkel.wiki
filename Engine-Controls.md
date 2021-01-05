@@ -273,9 +273,22 @@ BARO increases.
     - regular-driving cooling function operates according to the engine conditions during the engine operation (**ECT, IAT, A/C Switch, A/C Pressure Switch**).
     - after-cooling function operates when the vehicle has stopped at high engine temperature (ignition switch off).
 
-### Neutral Switch
-### Clutch Pedal Position Switch
-### Accelerator Pedal Position Switch
+### Neutral Switch:
+- detects the neutral position of the gearshift lever.
+
+    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/clutch_00.PNG" width="800">
+
+    - When the shift lever is in the neutral position, the contact closes (ON) and the PCM detects a voltage of 0 V
+    - When the shift lever is not in the neutral position, the contact opens (OFF) and the PCM detects a voltage of 12V
+### Clutch Pedal Position Switch:
+
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/clutch_01.PNG" width="800">
+
+- Detects the clutch engagement condition (thus indicating the engine under load condition).
+- When the clutch pedal is depressed, the contact closes (ON) and the PCM detects a voltage of 0 V.
+- When the clutch pedal is not depressed, the contact opens (OFF) the PCM detects a voltage of 12 V
+
+### Accelerator Pedal Position Switch:
 
 ### Starting:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/starter_00.PNG" width="400">
