@@ -289,7 +289,14 @@ BARO increases.
 - The electrical fan control includes the **regular-driving cooling function** and the **after-cooling function**.
     - regular-driving cooling function operates according to the engine conditions during the engine operation (**ECT, IAT, A/C Switch, A/C Pressure Switch**).
     - after-cooling function operates when the vehicle has stopped at high engine temperature (ignition switch off).
+- Engine Coolant Temperature Sensor (ECT):
 
+    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/cooling_02.PNG" width="400">
+    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/cooling_03.PNG" width="400">
+    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/cooling_04.PNG" width="400">
+
+    - Installed on the thermostat case
+    - NTC - when the ECT is high, the resistance is small, and when the ECT is low, the resistance is large.
 ### Neutral Switch:
 - detects the neutral position of the gearshift lever.
 
