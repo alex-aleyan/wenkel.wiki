@@ -8,6 +8,7 @@ RESUME AT FUEL SECTIONS - PAGE 136
 * [Air Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#secondary-air-injection)
 * [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/Engine-Controls#metering-oil-pump)
 * [Exhaust & H2OS](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#exhaust)
+* [Cooling](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#cooling)
 * [Starting](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Starting)
 * [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Charging)
 * [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#metering-oil-pump)
