@@ -298,12 +298,12 @@ BARO increases.
     - Installed on the thermostat case
     - NTC - when the ECT is high, the resistance is small, and when the ECT is low, the resistance is large.
 ### Neutral Switch:
+
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/clutch_00.PNG" width="800">
+
 - detects the neutral position of the gearshift lever.
-
-    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/clutch_00.PNG" width="800">
-
-    - When the shift lever is in the neutral position, the contact closes (ON) and the PCM detects a voltage of 0 V
-    - When the shift lever is not in the neutral position, the contact opens (OFF) and the PCM detects a voltage of 12V
+- When the shift lever is in the neutral position, the contact closes (ON) and the PCM detects a voltage of 0 V
+- When the shift lever is not in the neutral position, the contact opens (OFF) and the PCM detects a voltage of 12V
 ### Clutch Pedal Position Switch:
 
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/clutch_01.PNG" width="800">
