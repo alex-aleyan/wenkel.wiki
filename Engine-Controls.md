@@ -56,6 +56,13 @@ RESUME AT FUEL SECTIONS - PAGE 136
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_pink.PNG" width="25"> at **3750** rpm, the **Secondary Shutter Valve (SSV)** opens up the secondary port:
         - Solenoid switches from **OFF/De-energized/BARO** to **ON/Energized/Vacuum**.
         - Vacuum is fed to **SSV Actuator** to allow air in thru the **Secondary Port**, and **Secondary Fuel Injection** is activated.
+        - Utilizes **SSV Switch** to detect whether the SSV is open or closed:
+
+            <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_07.PNG" width="600">
+            <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_08.PNG" width="600">
+
+            - When the SSV is closed, the SSV switch contact closes (ON) and the PCM detects a voltage of 0V.
+            - When the SSV is open, the SSV switch contact opens (OFF) and the PCM detects a voltage of 12V.
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_green.PNG" width="25"> at **5500** rpm, the **Variable Fresh Air Duct (FAD|VFAD)** opens a special valve to shorten the air intake manifold:
         - Solenoid switches from **OFF/De-energized/Vacuum** to **ON/Energized/BARO**.
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_brown.PNG" width="25"> at **6250** rpm and ECT>(68F/20C), the **Auxiliary Port Valve (APV)** opens up:
