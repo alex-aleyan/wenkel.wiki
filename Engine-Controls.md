@@ -263,7 +263,7 @@ BARO increases.
             - Charging efficiency is the fixed value or less, or during fuel cut.
 ### Cooling:
 
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/cooling_00.PNG" width="600">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/cooling_00.PNG" width="800">
 
 - The electrical fan control includes the **regular-driving cooling function** and the **after-cooling function**.
     - regular-driving cooling function operates according to the engine conditions during the engine operation (**ECT, IAT, A/C Switch, A/C Pressure Switch**).
