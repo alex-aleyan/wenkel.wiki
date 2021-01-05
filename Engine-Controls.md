@@ -58,8 +58,8 @@ RESUME AT FUEL SECTIONS - PAGE 136
         - Vacuum is fed to **SSV Actuator** to allow air in thru the **Secondary Port**, and **Secondary Fuel Injection** is activated.
         - Utilizes **SSV Switch** to detect whether the SSV is open or closed:
 
-            <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_07.PNG" width="600">
-            <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_08.PNG" width="600">
+            <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_07.PNG" width="400">
+            <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_08.PNG" width="400">
 
             - When the SSV is closed, the SSV switch contact closes (ON) and the PCM detects a voltage of 0V.
             - When the SSV is open, the SSV switch contact opens (OFF) and the PCM detects a voltage of 12V.
