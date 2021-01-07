@@ -11,6 +11,7 @@
 - [Mazda 13B-MSP 1.3L Renesis Engine Review](https://www.motorreviewer.com/engine.php?engine_id=102)
 - [rx8club|RENESIS I Training Material (PDF)](https://www.rx8club.com/series-i-tech-garage-22/renesis-i-training-material-pdf-256895/)
 ### Service Manuals:
-  - [Rx7 Manual](http://foxed.ca/rx7manual/2003mazdarx8/)
-  - http://foxed.ca/index.php?page=rx7manual
-  - [rotaryheads.com pdfs](https://www.rotaryheads.com/PDF/RX8/)
+- [Rx7 Manual](http://foxed.ca/rx7manual/2003mazdarx8/)
+- http://foxed.ca/index.php?page=rx7manual
+- [rotaryheads.com pdfs](https://www.rotaryheads.com/PDF/RX8/)
+- [fuel pump issues/solution](https://www.rx8club.com/series-i-major-horsepower-upgrades-93/fuel-pump-solution-all-failure-modes-176491/)
