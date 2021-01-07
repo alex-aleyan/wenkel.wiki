@@ -292,7 +292,7 @@ BARO increases.
   - increases thermal efficiency, power, and fuel efficiency.
 - the unburned gases are not carried in the next combustion cycle
 - HO2S
-    - Both rear and front HO2S Heaters operation depends on ECT, IAT, MAF, BARO, ESPS, Battery Voltage, Ignition Switch.
+    - Heater: both rear and front HO2S Heaters operation depends on ECT, IAT, MAF, BARO, ESPS, Battery Voltage, Ignition Switch.
         - Front HO2S Heater is operated by the PCM using pulse width modulated signal (the element temperature is measured by the impedance of the HO2S). Activation conditions:
             - engine started for a fixed period of time (duration is determined by ECT).
             - ECT is 5°C {41°F} or more.
