@@ -16,12 +16,6 @@ RESUME AT PAGE 166
 * [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Charging)
 * [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#metering-oil-pump)
 
-### Measuring Tools:
-- Dial gauge (already have one).
-- Feeler Gauges set
-- Bore Gauges set
-- Micrometer set
-
 ### Engine Overview: 
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/engine_00.PNG" width="800">
 
