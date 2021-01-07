@@ -96,14 +96,10 @@ RESUME AT PAGE 166
         - if a malfunction occurs in either one of the sensors, the detection is performed with a normal sensor and drive-by-wire control is maintained.
         - If both the MAIN and SUB sensors for the TP sensor malfunction, signals necessary for the drive-by-wire control are not input to the PCM and the drive-bywire control is disabled. Even though the drive-by-wire control is disabled, the throttle valve opening angle necessary for minimum driving is maintained mechanically.
     - Mass Air Flow (MAF) Sensor:
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_17.PNG" width="600">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_18.PNG" width="600">
+        - Built into the intake air temperature IAT sensor.
+        - Converts the mass intake airflow amount into a voltage.
 ### Fuel:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_00.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_01.PNG" width="800">
