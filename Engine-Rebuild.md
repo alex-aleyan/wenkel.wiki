@@ -16,10 +16,12 @@
     - Bore Gauges set
     - Micrometer set
 - Rebuild Tools:
-    - 
-    - 
-    - 
-   
+    - Rotor Bearing Tool
+        - https://www.atkinsrotary.com/store/Rotor-Bearing-Tool-ARE902.html
+        - https://www.pineappleracing.com/bearingpresstoolset.aspx
+    - Main Gear Bearing Tool
+        - https://www.atkinsrotary.com/store/Main-Gear-Bearing-Tool-ARE901.html
+        - https://www.pineappleracing.com/bearingpresstoolset.aspx   
 ### Machining Methods:
 - Broaching (metalworking)
 - Drill Press
