@@ -13,8 +13,8 @@
 - Measuring Tools:
     - Dial gauge (already have one).
     - Feeler Gauges set
-    - Bore Gauges set
-    - Micrometer set
+    - Bore Gauges set (mitutoyo)
+    - Micrometer set (mitutoyo)
 - Rebuild Tools:
     - Rotor Bearing Tool
         - https://www.atkinsrotary.com/store/Rotor-Bearing-Tool-ARE902.html
