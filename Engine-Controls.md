@@ -83,8 +83,8 @@ RESUME AT PAGE 166
         - Built into the MAF sensor.
         - thermistor type (negative temperature coefficient).
     - Throttle Position (TP) Sensor:
-        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_13.PNG" width="400">
-        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_14.PNG" width="400">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_13.PNG" width="600">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_14.PNG" width="600">
 ### Fuel:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_00.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_01.PNG" width="800">
