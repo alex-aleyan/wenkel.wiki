@@ -1,4 +1,4 @@
-RESUME AT PAGE 166
+RESUME AT PAGE 169 (HO2S)
 
 ### Table of Contents
 * [Engine Overview](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#engine-overview)
