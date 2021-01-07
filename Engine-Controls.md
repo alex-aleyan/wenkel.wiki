@@ -74,6 +74,15 @@ RESUME AT PAGE 166
             - 
     - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_yellow.PNG" width="25"> at **7250** rpm, the **Variable Dynamic Effect Intake-Air Valve (VDI)** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it):
         - Solenoid switches from **OFF/De-energized/BARO** to **ON/Energized/Vacuum**.
+- Sensors:
+    - Intake Air Temperature (IAT) Sensor:
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_10.PNG" width="400">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_11.PNG" width="400">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_12.PNG" width="400">
+        - Detects the temperature of the intake air.
+        - Built into the MAF sensor.
+        - thermistor type (negative temperature coefficient).
+    - Throttle Position (TP) Sensor:
 ### Fuel:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_00.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_01.PNG" width="800">
