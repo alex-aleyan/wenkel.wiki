@@ -8,6 +8,13 @@
     - [RotaryAviation](https://www.rotaryaviation.com)
 - Rebuilders:
     - [rebuilder](https://www.rx7world.com/ProductDetails.asp?ProductCode=1-Year-unlimited-mile-warranty&fbclid=IwAR0fLbh526tHKmo6WbnOxGPjXmRuH2R5CkxLv-642rkFqg39Mi0-ygA8654)
+- Brand New Engines:
+    - Ray Crowe @ Malloy Mazda :
+        - https://www.rx7club.com/3rd-generation-specific-1993-2002-16/word-advice-those-buying-new-mazda-crate-engines-983731/
+        - https://www.norotors.com/index.php?topic=2248.0
+    - https://www.pineappleracing.com/brandnewrx8engine04-08manualtransonly.aspx
+    - https://www.atkinsrotary.com/store/04-08-rx8-manual-engine-n3h3-02-200-.html
+    - 
 
 ### Tools:
 - Measuring Tools:
