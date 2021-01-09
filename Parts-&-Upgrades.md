@@ -1,4 +1,5 @@
-- 2 KW Starter
+- Starting System
+    - Check if starter has been upgraded to 2 KW Starter.
 - Throttle Body Connector: 90980-11858
 - Metering Oil
     - [RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/203238098632?hash=item2f51ef46c8:g:5zAAAOSwwbdWOvRi)
