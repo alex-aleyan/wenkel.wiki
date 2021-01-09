@@ -4,15 +4,15 @@
     - RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)
     - Oil Injectors
 - Ignition
-    - Spark Plugs
-    - Wires
-    - Coils
+    - [Spark Plugs $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
+    - [Wires 40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
+    - [Coils](https://black-halo-racing.myshopify.com/products/ignition-upgrade)
     - Condenser
 - Cooling System
     - Upgraded Radiator
     - Upgraded Thermostat.
 - Clutch
-    - Lightweight flywheel
-    - Lightweight counterweight.
+    - [Black Halo Racing Lightweight (9.0 lb.) Flywheel](Black Halo Racing Lightweight (9.0 lb.) Flywheel)
+    - [ACT CW03 Counterweight](https://black-halo-racing.myshopify.com/products/act-cw03-counterweight).
 - Exhaust
-    - 
+    - [Exedy Stage 1 Clutch Kit for Mazda RX-8](https://black-halo-racing.myshopify.com/products/exedy-stage-1-clutch-kit-for-mazda-rx-8)
