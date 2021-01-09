@@ -27,3 +27,6 @@
 - Suspension
     - [Front Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-front-control-arm-bushing-kit-11-3107g-.html?category_id=1518)
     - [Rear Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-rear-suspension-lateral-trailing-arm-bushing-kit-11-3108g-.html?category_id=1518)
+- [Seats](https://www.rx8club.com/rx-8-racing-25/list-racing-seats-fit-rx-8-a-152078/page2/):
+    - Bride Gias Low Max System: Part# G02AMR & 
+    - The Rails: Part # R045LR and R046LR
