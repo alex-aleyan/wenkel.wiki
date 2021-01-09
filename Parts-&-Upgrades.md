@@ -10,7 +10,8 @@
     - Condenser
 - Cooling System
     - [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator)
-    - Upgraded Thermostat.
+    - [Mazmart's 172F thermostat](https://shop.mazmart.com/en/rx8-remedy-thermostat).
+    - [Mazda's FL-22 Antifreeze](https://www.prioritymazdaparts.com/oem-parts/mazda-mazda-coolant-fl22-000077508e20?origin=pla&gclid=CjwKCAiAouD_BRBIEiwALhJH6BuF-omAGm58io3zHxB_Jp35f-fZdSm5cDHbN1zWg4UrLcqN6HIITBoCtEMQAvD_BwE)
 - Clutch
     - [Black Halo Racing Lightweight (9.0 lb.) Flywheel $399](https://black-halo-racing.myshopify.com/products/bhr-flywheel)
     - [ACT CW03 Counterweight $280](https://black-halo-racing.myshopify.com/products/act-cw03-counterweight).
