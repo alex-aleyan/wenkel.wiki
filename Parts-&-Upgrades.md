@@ -3,6 +3,7 @@
 - Metering Oil
     - [RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/203238098632?hash=item2f51ef46c8:g:5zAAAOSwwbdWOvRi)
     - [Oil Injectors](https://www.mazdapartsoutlet.com/oem-parts/mazda-bolt-connector-n3h114631b)
+    - Get PCM flush that increases OMP output.
     - Engine oil:
         - For Lubrication: use 10-30 in winter, and 15-40 in summer (Or 10-40 as the middle ground).
         - For Injection: use 2-cycle engine oil.
