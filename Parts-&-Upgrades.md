@@ -7,7 +7,7 @@
     - [Spark Plugs $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
     - [Wires 40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
     - [Coils](https://black-halo-racing.myshopify.com/products/ignition-upgrade)
-    - Condenser
+    - [Condenser](https://www.atkinsrotary.com/store/93-11-Rx7-and-Rx8-Radio-Frequency-Interference-Condenser-N3A1-66-991.html)
 - Cooling System
     - [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator)
     - [Mazmart's 172F thermostat](https://shop.mazmart.com/en/rx8-remedy-thermostat).
