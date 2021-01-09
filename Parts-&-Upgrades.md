@@ -12,6 +12,7 @@
     - Upgraded Radiator
     - Upgraded Thermostat.
 - Clutch
-    - Lightweight flywheel & counterweight.
+    - Lightweight flywheel
+    - Lightweight counterweight.
 - Exhaust
-    -
+    - 
