@@ -9,7 +9,7 @@
     - [Coils](https://black-halo-racing.myshopify.com/products/ignition-upgrade)
     - Condenser
 - Cooling System
-    - Upgraded Radiator
+    - [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator)
     - Upgraded Thermostat.
 - Clutch
     - [Black Halo Racing Lightweight (9.0 lb.) Flywheel $399](https://black-halo-racing.myshopify.com/products/bhr-flywheel)
