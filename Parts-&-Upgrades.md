@@ -2,7 +2,7 @@
 - Throttle Body Connector: 90980-11858
 - Metering Oil
     - [RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/203238098632?hash=item2f51ef46c8:g:5zAAAOSwwbdWOvRi)
-    - Oil Injectors
+    - [Oil Injectors](https://www.mazdapartsoutlet.com/oem-parts/mazda-bolt-connector-n3h114631b)
 - Ignition
     - [Spark Plugs $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
     - [Wires 40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
