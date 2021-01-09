@@ -16,7 +16,7 @@
 - Cooling System
     - [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator)
     - [mishimoto fan controller](https://www.mishimoto.com/adjustable-fan-controller-kit.html?gclid=CjwKCAiAouD_BRBIEiwALhJH6AkAz56EM5FpIHLRApQ-Lg8RWSmVzmUjbB7tx9bL3eeahcEvttSjExoClBkQAvD_BwE)
-    - [Mazmart's 172F thermostat](https://shop.mazmart.com/en/rx8-remedy-thermostat).
+    - [Mazmart's 172F thermostat $65](https://shop.mazmart.com/en/rx8-remedy-thermostat).
     - [Mazda's FL-22 Antifreeze](https://www.prioritymazdaparts.com/oem-parts/mazda-mazda-coolant-fl22-000077508e20?origin=pla&gclid=CjwKCAiAouD_BRBIEiwALhJH6BuF-omAGm58io3zHxB_Jp35f-fZdSm5cDHbN1zWg4UrLcqN6HIITBoCtEMQAvD_BwE)
 - Clutch
     - [Black Halo Racing Lightweight (9.0 lb.) Flywheel $399](https://black-halo-racing.myshopify.com/products/bhr-flywheel)
