@@ -1,1 +1,17 @@
-t
+- 2 KW Starter
+- Throttle Body Connector: 90980-11858
+- Metering Oil
+    - RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)
+    - Oil Injectors
+- Ignition
+    - Spark Plugs
+    - Wires
+    - Coils
+    - Condenser
+- Cooling System
+    - Upgraded Radiator
+    - Upgraded Thermostat.
+- Clutch
+    - Lightweight flywheel & counterweight.
+- Exhaust
+    -
