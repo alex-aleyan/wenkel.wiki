@@ -25,4 +25,4 @@
 - Exhaust
 - Suspension
     - [Front Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-front-control-arm-bushing-kit-11-3107g-.html?category_id=1518)
-    - [Read Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-rear-suspension-lateral-trailing-arm-bushing-kit-11-3108g-.html?category_id=1518)
+    - [Rear Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-rear-suspension-lateral-trailing-arm-bushing-kit-11-3108g-.html?category_id=1518)
