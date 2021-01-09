@@ -6,6 +6,7 @@
     - [PineAppleRacing](https://www.pineappleracing.com)
     - [MazdaTrix](https://www.mazdatrix.com)
     - [RotaryAviation](https://www.rotaryaviation.com)
+    - [mazmart](https://shop.mazmart.com/en/)
 - Rebuilders:
     - [rebuilder](https://www.rx7world.com/ProductDetails.asp?ProductCode=1-Year-unlimited-mile-warranty&fbclid=IwAR0fLbh526tHKmo6WbnOxGPjXmRuH2R5CkxLv-642rkFqg39Mi0-ygA8654)
 - Brand New Engines:
