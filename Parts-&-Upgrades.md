@@ -10,9 +10,9 @@
         - For Injection: use any 2-cycle engine oil.
 - Ignition
     - [Spark Plugs $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
-    - [Wires 40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
+    - [Wires $40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
     - [Coils](https://black-halo-racing.myshopify.com/products/ignition-upgrade)
-    - [Condenser](https://www.atkinsrotary.com/store/93-11-Rx7-and-Rx8-Radio-Frequency-Interference-Condenser-N3A1-66-991.html)
+    - [Condenser $15](https://www.atkinsrotary.com/store/93-11-Rx7-and-Rx8-Radio-Frequency-Interference-Condenser-N3A1-66-991.html)
 - Cooling System
     - [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator)
     - [mishimoto fan controller $67](https://www.mishimoto.com/adjustable-fan-controller-kit.html?gclid=CjwKCAiAouD_BRBIEiwALhJH6AkAz56EM5FpIHLRApQ-Lg8RWSmVzmUjbB7tx9bL3eeahcEvttSjExoClBkQAvD_BwE)
