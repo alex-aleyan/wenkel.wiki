@@ -23,3 +23,6 @@
     - [ACT CW03 Counterweight $280](https://black-halo-racing.myshopify.com/products/act-cw03-counterweight).
     - [Exedy Stage 1 Clutch Kit for Mazda RX-8 $375](https://black-halo-racing.myshopify.com/products/exedy-stage-1-clutch-kit-for-mazda-rx-8)
 - Exhaust
+- Suspension
+    - [Front Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-front-control-arm-bushing-kit-11-3107g-.html?category_id=1518)
+    - [Read Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-rear-suspension-lateral-trailing-arm-bushing-kit-11-3108g-.html?category_id=1518)
