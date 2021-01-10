@@ -8,7 +8,7 @@
     - OEM Engine Oil Filter B6Y1-14-302A is supposed to be the best.
     - Engine oil:
         - For Lubrication: use Castrol 10-30 in winter, and 15-40 in summer (Or 10-40 as the middle ground).
-        - For Injection: [2-cycle premix](https://www.atkinsrotary.com/store/Idemitsu-Full-Synthetic-Rotary-Engine-Pre-Mix-2206-042A.html).
+        - For Injection: [idemitsu 2-cycle premix](https://www.atkinsrotary.com/store/Idemitsu-Full-Synthetic-Rotary-Engine-Pre-Mix-2206-042A.html).
 - Ignition
     - [Spark Plugs $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
     - [Wires $40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
