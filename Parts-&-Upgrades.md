@@ -7,7 +7,7 @@
     - Increasing OMP Output: Mazda offers a PCM flush that increases the OMP output.
     - OEM Engine Oil Filter: [B6Y1-14-302A](https://www.amazon.com/dp/B004HLDR3A/ref=au_as_r?_encoding=UTF8&Make=Mazda%7C80&Model=RX-8%7C1122&Year=2004%7C2004&ie=UTF8&vehicleId=10&vehicleType=automotive) is supposed to be the best.
     - Engine oil:
-        - For Lubrication: use Castrol 10-30 in winter, and 15-40 in summer (Or 10-40 as the middle ground).
+        - For Lubrication: use Castrol GTX MAGNATEC (10-30 in winter, 15-40 in summer, or 10-40 as the middle ground).
         - For Injection: [idemitsu 2-cycle premix](https://www.atkinsrotary.com/store/Idemitsu-Full-Synthetic-Rotary-Engine-Pre-Mix-2206-042A.html).
 - Ignition
     - [Spark Plugs $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
