@@ -8,7 +8,7 @@
         - http://www.essexrotaryspecialists.com/services/ecu-remapping-rx-8/
         - http://www.racingbeat.com/RX8/Electronics.html
         - http://rotarycarclub.com/rotary_forum/showthread.php?t=1309
-        - 
+        - https://www.rx8club.com/series-i-tech-garage-22/omp-oil-metering-pump-output-modification-268559/
         - 
     - OEM Engine Oil Filter: [B6Y1-14-302A](https://www.amazon.com/dp/B004HLDR3A/ref=au_as_r?_encoding=UTF8&Make=Mazda%7C80&Model=RX-8%7C1122&Year=2004%7C2004&ie=UTF8&vehicleId=10&vehicleType=automotive) is supposed to be the best.
     - Engine oil:
