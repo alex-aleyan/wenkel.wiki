@@ -4,7 +4,7 @@
 - Metering Oil
     - [RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/203238098632?hash=item2f51ef46c8:g:5zAAAOSwwbdWOvRi)
     - [Oil Injectors $77x4=$308](https://www.mazdapartsoutlet.com/oem-parts/mazda-bolt-connector-n3h114631b)
-    - Increasing OMP Output: Mazda offers a PCM flush that increases the OMP output.
+    - Increasing OMP Output: Mazda offers a PCM flash that increases the OMP output.
     - OEM Engine Oil Filter: [B6Y1-14-302A](https://www.amazon.com/dp/B004HLDR3A/ref=au_as_r?_encoding=UTF8&Make=Mazda%7C80&Model=RX-8%7C1122&Year=2004%7C2004&ie=UTF8&vehicleId=10&vehicleType=automotive) is supposed to be the best.
     - Engine oil:
         - For Lubrication (API Service SL and ILSAC GF-3): use Castrol GTX MAGNATEC (10-30 in winter, 15-40 in summer, or 10-40 as the middle ground).
