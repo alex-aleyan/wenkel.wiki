@@ -8,7 +8,7 @@
     - OEM Engine Oil Filter B6Y1-14-302A is supposed to be the best.
     - Engine oil:
         - For Lubrication: use Castrol 10-30 in winter, and 15-40 in summer (Or 10-40 as the middle ground).
-        - For Injection: use any 2-cycle engine oil.
+        - For Injection: [2-cycle premix](https://www.atkinsrotary.com/store/Idemitsu-Full-Synthetic-Rotary-Engine-Pre-Mix-2206-042A.html).
 - Ignition
     - [Spark Plugs $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
     - [Wires $40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
@@ -28,5 +28,5 @@
     - [Front Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-front-control-arm-bushing-kit-11-3107g-.html?category_id=1518)
     - [Rear Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-rear-suspension-lateral-trailing-arm-bushing-kit-11-3108g-.html?category_id=1518)
 - [Seats](https://www.rx8club.com/rx-8-racing-25/list-racing-seats-fit-rx-8-a-152078/page2/):
-    - Bride Gias Low Max System: Part# G02AMR & 
+    - Bride Gias Low Max System: Part# G02AMR 
     - The Rails: Part # R045LR and R046LR
