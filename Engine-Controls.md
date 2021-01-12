@@ -232,6 +232,13 @@ BARO increases.
     - Trailing side wires are marked with **blue** and **green** tapes.
 - Coils.
 - [Condenser N3A1-66-991](https://www.rx8club.com/series-i-tech-garage-22/ignition-condenser-266166/)
+- Eccentric Shaft Position Sensor (ESPS):
+
+    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/ignition_04.PNG" width="800">
+
+    - pulse wheel has 30 teeth and 3 areas with no teeth
+    - the angle between two notches is 10°
+    - the angle between two notches where there are no teeth is 30°
 - Spark Advance Control:
     <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/ignition_01.PNG" width="800">
 
