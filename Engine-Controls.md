@@ -292,6 +292,15 @@ BARO increases.
   - increases thermal efficiency, power, and fuel efficiency.
 - the unburned gases are not carried in the next combustion cycle
 - HO2S
+    - Front Heated Oxygen Sensor (HO2S):
+        - wide-range air/fuel ratio sensor.
+        - converts the oxygen concentration in the exhaust gas into a current value.
+        - PCM calculates the λ-lambda value based on the received current: (λ (lambda)) = (actual air/fuel ratio)/(stoichiometric air/fuel ratio).
+        - Pump Cell Type Sensor: detects the oxygen concentration using both the **oxygen concentration cell action** and **oxygen pump cell action**. 
+    - Rear Heated Oxygen Sensor (HO2S):
+        - zirconium element type sensor: a difference between the oxygen concentration inside the element and outside the element (inside of the zirconium element: atmosphere; outside: exhaust gas) causes a movement of oxygen ions which in turn generates voltage.
+        - PCM increases or decreases the fuel injection amount by the fuel injection control so that it is close to the stoichiometric air/fuel
+ratio.
     - Heater: both rear and front HO2S Heaters operation depends on ECT, IAT, MAF, BARO, ESPS, Battery Voltage, Ignition Switch.
         - Front HO2S Heater is operated by the PCM using pulse width modulated signal (the element temperature is measured by the impedance of the HO2S). Activation conditions:
             - engine started for a fixed period of time (duration is determined by ECT).
