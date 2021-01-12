@@ -295,6 +295,7 @@ BARO increases.
     - Front Heated Oxygen Sensor (HO2S):
 
         <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/exhaust_00.png" width="600">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/exhaust_01.png" width="600">
 
         - wide-range air/fuel ratio sensor.
         - converts the oxygen concentration in the exhaust gas into a current value.
