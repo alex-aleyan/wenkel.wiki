@@ -288,7 +288,7 @@ BARO increases.
 - PCM  adjusts the amount of oil delivery by changing the amount of stroke of the plunger (by controlling the amount of stepping motor rotation - step number).
 - Metering Oil Pump Switch:
 
-    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_00.png" width="600">
+    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_04.png" width="600">
 
     - Detects the fully-open position of the stepping motor during the learning function of the metering oil pump.
     - installed on the metering oil pump.
