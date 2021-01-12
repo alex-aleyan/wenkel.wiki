@@ -286,6 +286,13 @@ BARO increases.
 - Purge Solenoid Valve Energization Period is calculated based on the amount of purge flow (determined by the estimated intake air passage pressure and barometric pressure calculated by the engine speed and charging efficiency) and the differential pressures of the injectors (determined by the BARO and the estimated intake air passage pressure)
 ### Metering Oil Pump:
 - PCM  adjusts the amount of oil delivery by changing the amount of stroke of the plunger (by controlling the amount of stepping motor rotation - step number).
+- Metering Oil Pump Switch:
+
+    <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_00.png" width="600">
+
+    - Detects the fully-open position of the stepping motor during the learning function of the metering oil pump.
+    - installed on the metering oil pump.
+    - metering oil pump switch turns on when the stepping motor is at step 52 or more.
 - Each step number corresponds to a particular stepper motor coil activation:
 
     <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_00.PNG" width="600">
