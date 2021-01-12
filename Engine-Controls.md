@@ -100,6 +100,23 @@ RESUME AT PAGE 169 (HO2S)
         <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_18.PNG" width="600">
         - Built into the intake air temperature IAT sensor.
         - Converts the mass intake airflow amount into a voltage.
+    - Barometric Pressure Sensor (BARO; NOT MAP!):
+
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_19.PNG" width="600">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_20.PNG" width="600">
+
+        - detects the barometric pressure of the environment (not of intake manifold like MAP does).
+        - installed on the secondary air injection pump bracket.
+        - Positive Pressure Coefficient: the output voltage lowers as the BARO drops.
+    - Knock Sensor (KS):
+
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_21.PNG" width="600">
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/intake_22.PNG" width="600">
+
+        - Installed on the left of the rear rotor housing (plug hole side).
+        - Converts knocking vibration into a voltage value.
+        - 
+        - 
 ### Fuel:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_00.PNG" width="800">
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/fuel_01.PNG" width="800">
