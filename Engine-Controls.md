@@ -293,6 +293,9 @@ BARO increases.
 - the unburned gases are not carried in the next combustion cycle
 - HO2S
     - Front Heated Oxygen Sensor (HO2S):
+
+        <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/mop_03.PNG" width="600">
+
         - wide-range air/fuel ratio sensor.
         - converts the oxygen concentration in the exhaust gas into a current value.
         - PCM calculates the λ-lambda value based on the received current: (λ (lambda)) = (actual air/fuel ratio)/(stoichiometric air/fuel ratio).
