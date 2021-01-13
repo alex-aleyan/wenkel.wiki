@@ -19,7 +19,7 @@
     - [Wires $40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
     - [Coils $440](https://black-halo-racing.myshopify.com/products/ignition-upgrade)
     - [Condenser $15](https://www.atkinsrotary.com/store/93-11-Rx7-and-Rx8-Radio-Frequency-Interference-Condenser-N3A1-66-991.html)
-- Cooling System
+- Cooling System [link](https://www.rx8club.com/new-member-forum-197/newer-owners-some-cooling-tips-263153/)
     - [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator)
     - [mishimoto fan controller $67](https://www.mishimoto.com/adjustable-fan-controller-kit.html?gclid=CjwKCAiAouD_BRBIEiwALhJH6AkAz56EM5FpIHLRApQ-Lg8RWSmVzmUjbB7tx9bL3eeahcEvttSjExoClBkQAvD_BwE) or [this fan relay kit](https://rotaryperformance.com/collections/rx-8-everything-for-the-rx-8/products/rx-8-fan-relay-kit?variant=1128934080)
     - [Mazmart's 172F thermostat $65](https://shop.mazmart.com/en/rx8-remedy-thermostat).
