@@ -19,8 +19,6 @@
         - https://www.norotors.com/index.php?topic=2248.0
     - https://www.pineappleracing.com/brandnewrx8engine04-08manualtransonly.aspx
     - https://www.atkinsrotary.com/store/04-08-rx8-manual-engine-n3h3-02-200-.html
-### Engine Break In 
-- https://rotaryresurrection.com/rx8-engine-break-in-procedure-for-installed-engines/
 ### Tools:
 - Measuring Tools:
     - Dial gauge (already have one).
