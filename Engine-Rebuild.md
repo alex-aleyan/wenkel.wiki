@@ -57,3 +57,8 @@
 - Grinding machine
 - Shaper
 - Planer
+### Treatments:
+- Side housing nitriding:
+    - http://www.racingbeat.com/mazda/performance/rotary-tech-tips/housings.html
+    - https://www.rx7club.com/rotary-car-performance-77/iron-nitriding-473596/
+    - http://www.racingbeat.com/mazda/performance/rotary-tech-tips/housings.html
