@@ -1,3 +1,6 @@
+### Examples:
+- http://www.colemanprecisionrotaries.com/engine-build.html
+- 
 ### Rebuild Kits Links:
 - https://www.rx8club.com/series-i-tech-garage-22/there-recommended-full-rebuild-kit-260182/
 - Rebuild Parts & Tools Suppliser:
@@ -62,3 +65,5 @@
     - http://www.racingbeat.com/mazda/performance/rotary-tech-tips/housings.html
     - https://www.rx7club.com/rotary-car-performance-77/iron-nitriding-473596/
     - http://www.racingbeat.com/mazda/performance/rotary-tech-tips/housings.html
+- Rotor Housing Honing:
+    - https://patents.google.com/patent/US3851422A/en
