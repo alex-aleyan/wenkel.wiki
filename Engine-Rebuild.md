@@ -12,7 +12,7 @@
     - [mazmart](https://shop.mazmart.com/en/)
 - Rebuilders:
     - [rebuilder](https://www.rx7world.com/ProductDetails.asp?ProductCode=1-Year-unlimited-mile-warranty&fbclid=IwAR0fLbh526tHKmo6WbnOxGPjXmRuH2R5CkxLv-642rkFqg39Mi0-ygA8654)
-- Brand New Engines:
+- Engines Parts:
     - https://www.rx8club.com/series-i-tech-garage-22/new-oem-engine-mazda-268135/page2/
     - [long island](https://www.mazdapartsoutlet.com/oem-parts/mazda-short-engine-n3h302200rv0)
     - [Virgia](https://www.prioritymazdaparts.com/oem-parts/mazda-short-engine-n3h302200rv0)
