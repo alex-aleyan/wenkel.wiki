@@ -69,7 +69,7 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
   - Lowering Springs (way too low. Need something not as aggressive like Eibach). See this thread:
     - [rx8club|Hey l00K lowering springs](https://www.rx8club.com/rx-8-multimedia-photo-gallery-6/%7C%7C-hey-l00k-lowering-springs-%7C%7C-158035/)
 ### Service Performed:
-- 14176
-- 1017E
-- 2618F
-- 1117E
+- [Air Bag Recall 1417G](https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V474-6613.PDF)
+- [Fuel Pump Recall 1017E](https://static.nhtsa.gov/odi/rcl/2017/RCRIT-17V354-3053.pdf)
+- [Air Bag Recall 2618F](https://static.nhtsa.gov/odi/rcl/2018/RMISC-18V402-7597.pdf)
+- [Front Lower Control Arm Ball Joint Recall 1117E](https://static.nhtsa.gov/odi/rcl/2017/RCMN-17V355-8228.pdf)
