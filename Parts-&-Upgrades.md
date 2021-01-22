@@ -1,7 +1,7 @@
 - Starting System
     - Check if starter has been upgraded to 2 KW Starter.
 - Throttle Body Connector: 90980-11858
-- Metering Oil
+- Lubrication:
     - [RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/203238098632?hash=item2f51ef46c8:g:5zAAAOSwwbdWOvRi)
     - [Oil Injectors $77x4=$308](https://www.mazdapartsoutlet.com/oem-parts/mazda-bolt-connector-n3h114631b)
     - Increasing OMP Output: Mazda offers a PCM flash that increases the OMP output.
