@@ -48,6 +48,7 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
 - Replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
 - Replace Engine Oil, Transmission Oil, and Differential Oil.
 - buy and fix the front bumper **mounts** and **front turn lights**.
+- [Try breaking lose the stuck apex seals](https://www.youtube.com/watch?v=Etnpc8tV0gE&feature=related```)
 ### Upgrades to do:
 - Metering Oil
   - Upgrade metering oil pump with this supply system: RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)
@@ -68,7 +69,7 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
 - Suspension:
   - Lowering Springs (way too low. Need something not as aggressive like Eibach). See this thread:
     - [rx8club|Hey l00K lowering springs](https://www.rx8club.com/rx-8-multimedia-photo-gallery-6/%7C%7C-hey-l00k-lowering-springs-%7C%7C-158035/)
-### Service Performed:
+### Recalls/Service Performed:
 - [Air Bag Recall 1417G](https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V474-6613.PDF)
 - [Fuel Pump Recall 1017E](https://static.nhtsa.gov/odi/rcl/2017/RCRIT-17V354-3053.pdf)
 - [Air Bag Recall 2618F](https://static.nhtsa.gov/odi/rcl/2018/RMISC-18V402-7597.pdf)
