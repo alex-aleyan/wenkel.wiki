@@ -1,6 +1,7 @@
 ### Examples:
 - http://www.colemanprecisionrotaries.com/engine-build.html
-- 
+- https://www.mazdatrix.com/product/video-engine-rebuild-how-to-rebuild/
+- https://www.atkinsrotary.com/store/mazda-rotary-instructional-rebuild-video-are56-DL.html#product-details-tab-description
 ### Rebuild Kits Links:
 - https://www.rx8club.com/series-i-tech-garage-22/there-recommended-full-rebuild-kit-260182/
 - Rebuild Parts & Tools Suppliser:
