@@ -338,6 +338,7 @@ BARO increases.
         - zirconium element type sensor: a difference between the oxygen concentration inside the element and outside the element (inside of the zirconium element: atmosphere; outside: exhaust gas) causes a movement of oxygen ions which in turn generates voltage.
         - PCM increases or decreases the fuel injection amount by the fuel injection control so that it is close to the stoichiometric air/fuel
 ratio.
+        - a typical zirconium element type sensor which changes its voltage output based on the oxygen concentration inside the sensor's element and outside the element. Upon detection of the downstream sensor being out of its range, it probably tries to adjust the fuel trim to bring the downstream sensor's output back to its operating range when its output is off, and once it fails, it sets the code and moves onto using the upstream sensor like it normally does (all of this probably happens for a duration of a few miliseconds; not saying the PCM is trying to continuously adjust the fuel trim according to the downstream sensor's output).
     - Heater: both rear and front HO2S Heaters operation depends on ECT, IAT, MAF, BARO, ESPS, Battery Voltage, Ignition Switch.
         - Front HO2S Heater is operated by the PCM using pulse width modulated signal (the element temperature is measured by the impedance of the HO2S). Activation conditions:
             - engine started for a fixed period of time (duration is determined by ECT).
