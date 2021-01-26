@@ -38,7 +38,8 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
   - ~~Spray Paint~~.
 - Buy Tools:
   - [smoke tester](https://www.amazon.com/dp/B07JVT1NG2/?coliid=I1H2SDUWQ3270H&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
-  - Battery Jumper ~~NOCO Boost HD GB70~~.
+  - ~~Battery Jumper NOCO Boost HD GB70~~.
+  - [5 gallon plastic container](https://www.lowes.com/pd/Scepter-USA-5-Gallon-Plastic-Gasoline-Can/1000772364)
 - Clean it inside!
 - Charge the battery.
 - Check if starter has been upgraded (2KW or 2.2KW ones are the upgraded versions).
