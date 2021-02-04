@@ -75,3 +75,6 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
 - [Fuel Pump Recall 1017E](https://static.nhtsa.gov/odi/rcl/2017/RCRIT-17V354-3053.pdf)
 - [Air Bag Recall 2618F](https://static.nhtsa.gov/odi/rcl/2018/RMISC-18V402-7597.pdf)
 - [Front Lower Control Arm Ball Joint Recall 1117E](https://static.nhtsa.gov/odi/rcl/2017/RCMN-17V355-8228.pdf)
+
+### Other:
+- http://www.superstreetonline.com/features/1810-2009-mazda-rx-8-ghost-in-the-shell/#photo-19
