@@ -35,7 +35,9 @@
     - [Black Halo Racing Lightweight (9.0 lb.) Flywheel $399](https://black-halo-racing.myshopify.com/products/bhr-flywheel)
     - [ACT CW03 Counterweight $280](https://black-halo-racing.myshopify.com/products/act-cw03-counterweight).
     - [Exedy Stage 1 Clutch Kit for Mazda RX-8 $375](https://black-halo-racing.myshopify.com/products/exedy-stage-1-clutch-kit-for-mazda-rx-8)
-- Exhaust
+- Exhaust:
+    - Manzo Stainless Steel Exhaust Down pipe Fits Mazda RX-8 RX8 04-08 TP-198
+    - [ebay: FOR 03-11 MAZDA RX8 SE3P 1.3L RENESIS STAINLESS STEEL CAT EXHAUST DOWN PIPE+BOLT $98](https://www.ebay.com/itm/FOR-03-11-MAZDA-RX8-SE3P-1-3L-RENESIS-STAINLESS-STEEL-CAT-EXHAUST-DOWN-PIPE-BOLT/283503632956?hash=item420222223c:g:VlAAAOSwtUBc8xET)
 - Suspension
     - [Front Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-front-control-arm-bushing-kit-11-3107g-.html?category_id=1518)
     - [Rear Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-rear-suspension-lateral-trailing-arm-bushing-kit-11-3108g-.html?category_id=1518)
