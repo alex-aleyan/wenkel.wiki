@@ -39,7 +39,7 @@
     - [Manzo Stainless Steel Exhaust Down pipe Fits Mazda RX-8 RX8 04-08 TP-198 $163](https://www.tunersports.com/manzo-downpipes-tp-198_p71922.html)
     - [ebay: FOR 03-11 MAZDA RX8 SE3P 1.3L RENESIS STAINLESS STEEL CAT EXHAUST DOWN PIPE+BOLT $98](https://www.ebay.com/itm/FOR-03-11-MAZDA-RX8-SE3P-1-3L-RENESIS-STAINLESS-STEEL-CAT-EXHAUST-DOWN-PIPE-BOLT/283503632956?hash=item420222223c:g:VlAAAOSwtUBc8xET)
     - Agency Power Cat-Delete Pipe with Dual Resonators 
-        - [$410] (https://www.mpsgarage.com.au/shop/product/10897/agency-power-cat-delete-pipe-with-dual-resonators.html)
+        - [$410](https://www.mpsgarage.com.au/shop/product/10897/agency-power-cat-delete-pipe-with-dual-resonators.html)
         - [$336](https://www.imageinmotion.com/Agency-Power-Cat-Delete-Pipe-Mazda-RX8-03-08-)
 - Suspension
     - [Front Control Arms](https://www.atkinsrotary.com/store/04-08-rx8-front-control-arm-bushing-kit-11-3107g-.html?category_id=1518)
