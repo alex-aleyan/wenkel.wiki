@@ -24,7 +24,7 @@
     - Hoses:
         - [mazmart](https://shop.mazmart.com/en/rx8-radiator-hose-kit-04-08)
     - [mishimoto fan controller $67](https://www.mishimoto.com/adjustable-fan-controller-kit.html?gclid=CjwKCAiAouD_BRBIEiwALhJH6AkAz56EM5FpIHLRApQ-Lg8RWSmVzmUjbB7tx9bL3eeahcEvttSjExoClBkQAvD_BwE) or [this fan relay kit](https://rotaryperformance.com/collections/rx-8-everything-for-the-rx-8/products/rx-8-fan-relay-kit?variant=1128934080)
-    - [Mazmart's RE-medy pump](https://shop.mazmart.com/en/rx8-re-medy-high-flow-water-pump)
+    - [Mazmart's RE-medy pump $275](https://shop.mazmart.com/en/rx8-re-medy-high-flow-water-pump)
     - [Mazmart's 172F/78C thermostat $65](https://shop.mazmart.com/en/rx8-remedy-thermostat).
     - [Mazda's FL-22 Antifreeze](https://www.prioritymazdaparts.com/oem-parts/mazda-mazda-coolant-fl22-000077508e20?origin=pla&gclid=CjwKCAiAouD_BRBIEiwALhJH6BuF-omAGm58io3zHxB_Jp35f-fZdSm5cDHbN1zWg4UrLcqN6HIITBoCtEMQAvD_BwE)
 - Clutch
