@@ -29,7 +29,7 @@
         - [RotaryPerformance $109](https://rotaryperformance.com/collections/rx-8-everything-for-the-rx-8/products/rx-8-fan-relay-kit?variant=1128934080)
     - [Mazmart's RE-medy pump $275](https://shop.mazmart.com/en/rx8-re-medy-high-flow-water-pump)
     - [Mazmart's 172F/78C thermostat $65](https://shop.mazmart.com/en/rx8-remedy-thermostat).
-    - [Mazda's FL-22 Antifreeze](https://www.prioritymazdaparts.com/oem-parts/mazda-mazda-coolant-fl22-000077508e20?origin=pla&gclid=CjwKCAiAouD_BRBIEiwALhJH6BuF-omAGm58io3zHxB_Jp35f-fZdSm5cDHbN1zWg4UrLcqN6HIITBoCtEMQAvD_BwE)
+    - [Mazda's FL-22 Antifreeze $20](https://www.prioritymazdaparts.com/oem-parts/mazda-mazda-coolant-fl22-000077508e20?origin=pla&gclid=CjwKCAiAouD_BRBIEiwALhJH6BuF-omAGm58io3zHxB_Jp35f-fZdSm5cDHbN1zWg4UrLcqN6HIITBoCtEMQAvD_BwE)
 - Clutch
     - [Black Halo Racing Lightweight (9.0 lb.) Flywheel $399](https://black-halo-racing.myshopify.com/products/bhr-flywheel)
     - [ACT CW03 Counterweight $280](https://black-halo-racing.myshopify.com/products/act-cw03-counterweight).
