@@ -13,7 +13,7 @@ Planer
 ```
 ### Welding:
 - SMAW (Shielded Metal Arc Welding):
-  - Mild Steel.
+  - Mild Steel (steel is an alloy made by mixing iron and carbon).
 - GTAW (Gas Tungsten Arc Welding).
   - Aluminum.
   - Stainless Steel.
