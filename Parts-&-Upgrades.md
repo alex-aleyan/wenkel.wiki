@@ -20,7 +20,9 @@
     - [Coils $440](https://black-halo-racing.myshopify.com/products/ignition-upgrade)
     - [Condenser $15](https://www.atkinsrotary.com/store/93-11-Rx7-and-Rx8-Radio-Frequency-Interference-Condenser-N3A1-66-991.html)
 - Cooling System [link](https://www.rx8club.com/new-member-forum-197/newer-owners-some-cooling-tips-263153/)
-    - [Mishimoto Radiator $288](https://www.mishimoto.com/mazda-rx8-performance-aluminum-radiator.html) or [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator)
+    - [Mishimoto Radiator $288](https://www.mishimoto.com/mazda-rx8-performance-aluminum-radiator.html) or [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator).
+    - Hoses:
+        - [mazmart](https://shop.mazmart.com/en/rx8-radiator-hose-kit-04-08)
     - [mishimoto fan controller $67](https://www.mishimoto.com/adjustable-fan-controller-kit.html?gclid=CjwKCAiAouD_BRBIEiwALhJH6AkAz56EM5FpIHLRApQ-Lg8RWSmVzmUjbB7tx9bL3eeahcEvttSjExoClBkQAvD_BwE) or [this fan relay kit](https://rotaryperformance.com/collections/rx-8-everything-for-the-rx-8/products/rx-8-fan-relay-kit?variant=1128934080)
     - [Mazmart's 172F/78C thermostat $65](https://shop.mazmart.com/en/rx8-remedy-thermostat).
     - [Mazda's FL-22 Antifreeze](https://www.prioritymazdaparts.com/oem-parts/mazda-mazda-coolant-fl22-000077508e20?origin=pla&gclid=CjwKCAiAouD_BRBIEiwALhJH6BuF-omAGm58io3zHxB_Jp35f-fZdSm5cDHbN1zWg4UrLcqN6HIITBoCtEMQAvD_BwE)
