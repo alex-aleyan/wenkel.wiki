@@ -57,6 +57,7 @@
     - [dipstick](https://www.mazdatrix.com/product/dipstick-rotor-gold/)
     - [valve stems](https://www.mazdatrix.com/product/valve-stem-caps-rotor-shaped-plain/)
     - Replacement Key MAZ24R-PT:
+        - ebay: search ```2 Mazda MZ34 Transponder 80 BIT OEM Chip key 2003-2016 Top Quality USA Seller A+```
         - [info](https://lost-car-keys-replacement.com/mazda/rx8/)
 - Performance Upgrades:
     - air intake AEM.
