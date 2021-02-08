@@ -32,22 +32,31 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
 ### To do list:
 - ~~Buy Rx8!~~
 - Buy supplies:
-  - ~~Electrical Aerosol Cleaner~~.
-  - ~~Starting Fluid~~.
-  - ~~13/16" Magnetic Socket~~
-  - ~~Spray Paint~~.
+    - ~~Electrical Aerosol Cleaner~~.
+    - ~~Starting Fluid~~.
+    - ~~13/16" Magnetic Socket~~
+    - ~~Spray Paint~~.
 - Buy Tools:
-  - [smoke tester](https://www.amazon.com/dp/B07JVT1NG2/?coliid=I1H2SDUWQ3270H&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
-  - ~~Battery Jumper NOCO Boost HD GB70~~.
-  - [5 gallon plastic container](https://www.lowes.com/pd/Scepter-USA-5-Gallon-Plastic-Gasoline-Can/1000772364)
-- Clean it inside!
-- Charge the battery.
-- Check if starter has been upgraded (2KW or 2.2KW ones are the upgraded versions).
-- Clean the rust and paint.
-- Take care of FUSE/RELAY issues.
-- ~~[Perform Crank no start procedure](https://github.com/alex-aleyan/wenkel/wiki/Crank-No-Start)~~ - NEEDS ENGINE REBUILD!!!
-- Replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
-- Replace Engine Oil, Transmission Oil, and Differential Oil.
+    - [smoke tester](https://www.amazon.com/dp/B07JVT1NG2/?coliid=I1H2SDUWQ3270H&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
+    - ~~Battery Jumper NOCO Boost HD GB70~~.
+    - ~~2 gallongasoline container~~
+- Perform:
+    - Clean it inside!
+    - Charge the battery.
+    - Check if starter has been upgraded (2KW or 2.2KW ones are the upgraded versions).
+    - Clean the rust and paint.
+    - Take care of FUSE/RELAY issues.
+    - ~~[Perform Crank no start procedure](https://github.com/alex-aleyan/wenkel/wiki/Crank-No-Start)~~ - NEEDS ENGINE REBUILD!!!
+        - Compression:
+            - Rear Rotor Housing max compression at 110 psi
+            - Front Rotor Housing max compression was at 60 but bumped up to 80 after cleaning.
+        - Both front coils were dead - have replaced coils, wires, and spark plugs.
+    - Replace Throttle Body Connector: [90980-11858](https://www.amazon.com/GENUINE-replacement-Connector-terminals-90980-11858/dp/B089KR8X1K/ref=sr_1_3?dchild=1&keywords=90980-11858&qid=1608247724&sr=8-3)
+    - Replace Fluids:
+        - Engine Oil.
+        - Engine Coolant. 
+        - Transmission Oil. 
+        - Differential Oil.
 - buy and fix the front bumper **mounts** and **front turn lights**.
 - [Try breaking lose the stuck apex seals](https://www.youtube.com/watch?v=Etnpc8tV0gE&feature=related```)
 ### Upgrades to do:
@@ -70,7 +79,7 @@ I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS IN
 - Suspension:
   - Lowering Springs (way too low. Need something not as aggressive like Eibach). See this thread:
     - [rx8club|Hey l00K lowering springs](https://www.rx8club.com/rx-8-multimedia-photo-gallery-6/%7C%7C-hey-l00k-lowering-springs-%7C%7C-158035/)
-### Recalls/Service Performed:
+### Recall/Service Performed by previous owner:
 - [Air Bag Recall 1417G](https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V474-6613.PDF)
 - [Fuel Pump Recall 1017E](https://static.nhtsa.gov/odi/rcl/2017/RCRIT-17V354-3053.pdf)
 - [Air Bag Recall 2618F](https://static.nhtsa.gov/odi/rcl/2018/RMISC-18V402-7597.pdf)
