@@ -56,7 +56,7 @@
 - Accessories:
     - [dipstick](https://www.mazdatrix.com/product/dipstick-rotor-gold/)
     - [valve stems](https://www.mazdatrix.com/product/valve-stem-caps-rotor-shaped-plain/)
-    - Replacement Key:
+    - Replacement Key MAZ24R-PT:
         - [info](https://lost-car-keys-replacement.com/mazda/rx8/)
 - Performance Upgrades:
     - air intake AEM.
