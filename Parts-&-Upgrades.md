@@ -21,10 +21,10 @@
         - For Lubrication (API Service SL and ILSAC GF-3): use Castrol GTX MAGNATEC (10-30 in winter, 15-40 in summer, or 10-40 as the middle ground).
         - For Injection: [idemitsu 2-cycle premix](https://www.atkinsrotary.com/store/Idemitsu-Full-Synthetic-Rotary-Engine-Pre-Mix-2206-042A.html).
 - Ignition
-    - [Spark Plugs $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
-    - [Wires $40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
+    - [~~Spark Plugs~~ $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
+    - [~~Wires~~ $40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
     - [Coils $440](https://black-halo-racing.myshopify.com/products/ignition-upgrade)
-    - [Condenser $15](https://www.atkinsrotary.com/store/93-11-Rx7-and-Rx8-Radio-Frequency-Interference-Condenser-N3A1-66-991.html)
+    - [~~Condenser~~ $15](https://www.atkinsrotary.com/store/93-11-Rx7-and-Rx8-Radio-Frequency-Interference-Condenser-N3A1-66-991.html)
 - Cooling System [link](https://www.rx8club.com/new-member-forum-197/newer-owners-some-cooling-tips-263153/)
     - [Mishimoto Radiator $288](https://www.mishimoto.com/mazda-rx8-performance-aluminum-radiator.html) or [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator).
     - Hoses:
