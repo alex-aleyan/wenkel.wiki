@@ -58,6 +58,12 @@
     - [valve stems](https://www.mazdatrix.com/product/valve-stem-caps-rotor-shaped-plain/)
     - Replacement Key:
         - [info](https://lost-car-keys-replacement.com/mazda/rx8/)
+- Performance Upgrades:
+    - air intake AEM.
+    - Rayan rotary performance Coil kit.
+    - fuel pump: AEM or Walbro.
+    - de-cat.
+    - ECU remap.
 ### Purchased:
 - Used parts from Jesse:
     - 1st vising @ $120
