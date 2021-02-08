@@ -83,3 +83,5 @@
     - all 4 NGK Spark Plugs $48.98x4
     - NGK Wires $39.99
     - Ignition Condenser $26 ($14 + delivery)
+- Keys:
+    - 2 mazda Keys for $25
