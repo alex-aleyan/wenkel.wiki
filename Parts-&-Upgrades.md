@@ -3,7 +3,9 @@
 - Throttle Body Connector: 90980-11858
 - Lubrication:
     - [RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/203238098632?hash=item2f51ef46c8:g:5zAAAOSwwbdWOvRi)
-    - [Oil Injectors $77x4=$308](https://www.mazdapartsoutlet.com/oem-parts/mazda-bolt-connector-n3h114631b)
+    - Oil Injectors:
+        - [From Mazda $77x4=$308](https://www.mazdapartsoutlet.com/oem-parts/mazda-bolt-connector-n3h114631b)
+        - [From Mazdatrix $94x4=$400](https://www.mazdatrix.com/product/oil-injector-04-on-rx8-each/)
     - Increasing OMP Output: Mazda offers a PCM flash that increases the OMP output.
         - http://www.essexrotaryspecialists.com/services/ecu-remapping-rx-8/
         - http://www.racingbeat.com/RX8/Electronics.html
