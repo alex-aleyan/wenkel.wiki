@@ -48,3 +48,8 @@
 - [Seats](https://www.rx8club.com/rx-8-racing-25/list-racing-seats-fit-rx-8-a-152078/page2/):
     - Bride Gias Low Max System: Part# G02AMR 
     - The Rails: Part # R045LR and R046LR
+
+### Purchased:
+- AutoZone's 2 Ignition Coils
+- all 4 NGK Spark Plugs
+- NGK Wires
