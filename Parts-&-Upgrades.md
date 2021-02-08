@@ -50,7 +50,8 @@
 - [Seats](https://www.rx8club.com/rx-8-racing-25/list-racing-seats-fit-rx-8-a-152078/page2/):
     - Bride Gias Low Max System: Part# G02AMR 
     - The Rails: Part # R045LR and R046LR
-
+- Accessories:
+    - [dipstick](https://www.mazdatrix.com/product/dipstick-rotor-gold/)
 ### Purchased:
 - Used parts from Jesse:
     - 1st vising @ $120
