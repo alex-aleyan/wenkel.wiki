@@ -50,6 +50,18 @@
     - The Rails: Part # R045LR and R046LR
 
 ### Purchased:
-- AutoZone's 2 Ignition Coils
-- all 4 NGK Spark Plugs
-- NGK Wires
+- Used parts from Jesse:
+    - 1st vising @ $120
+        - Center console cover.
+        - shift boot + shift knobe.
+        - Interior Fuse Box cover.
+        - Door Speakers.
+        - Main fuse box, fused, and relays.
+        - Intake ram with air filter housing, MAF, solenoids, and hoses.
+        - Front Strut brace.
+        - Trunk Plastic molding with jack stand, jack crank, and wheel nut bar.
+- Ignition upgrades $256:
+    - AutoZone's 2 Ignition Coils $38.99x2
+    - all 4 NGK Spark Plugs $48.98x4
+    - NGK Wires $39.99
+    - Ignition Condenser $26 ($14 + delivery)
