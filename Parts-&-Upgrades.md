@@ -2,7 +2,10 @@
     - Check if starter has been upgraded to 2 KW Starter.
 - Throttle Body Connector: 90980-11858
 - Lubrication:
-    - [RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/203238098632?hash=item2f51ef46c8:g:5zAAAOSwwbdWOvRi)
+    - SOHN Adapater:
+        - [RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/203238098632?hash=item2f51ef46c8:g:5zAAAOSwwbdWOvRi)
+        - https://www.rotaryaviation.com/store/p6/Oil_Metering_Pump_Adapters.html
+        - https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-Installation-Support-Kit/203257191940?hash=item2f53129e04:g:xMIAAMXQVT9S7XH1
     - Oil Injectors:
         - [From Mazda $77x4=$308](https://www.mazdapartsoutlet.com/oem-parts/mazda-bolt-connector-n3h114631b)
         - [From Mazdatrix $94x4=$400](https://www.mazdatrix.com/product/oil-injector-04-on-rx8-each/)
