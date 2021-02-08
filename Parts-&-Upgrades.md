@@ -52,6 +52,7 @@
     - The Rails: Part # R045LR and R046LR
 - Accessories:
     - [dipstick](https://www.mazdatrix.com/product/dipstick-rotor-gold/)
+    - [valve stems](https://www.mazdatrix.com/product/valve-stem-caps-rotor-shaped-plain/)
 ### Purchased:
 - Used parts from Jesse:
     - 1st vising @ $120
