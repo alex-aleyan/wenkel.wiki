@@ -69,7 +69,7 @@
         - http://www.essexrotaryspecialists.com/services/ecu-remapping-rx-8/
 ### Purchased:
 - Used parts from Jesse:
-    - 1st vising @ $120
+    - 1st visit @ $120
         - Center console cover.
         - shift boot + shift knobe.
         - Interior Fuse Box cover.
