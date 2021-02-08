@@ -60,6 +60,9 @@
         - ebay: search ```2 Mazda MZ34 Transponder 80 BIT OEM Chip key 2003-2016 Top Quality USA Seller A+```
         - [info](https://lost-car-keys-replacement.com/mazda/rx8/)
         - key reprogramm: https://www.haddonlock.com/
+    - OBD Gauge:
+        - Mestart OBDII OBD2 Bluetooth Car Diagnostic Scan Tool Auto OBD Scanner for Android Devices (EML 327)
+        - OBD Fusion App
 - Performance Upgrades:
     - air intake AEM.
     - Rayan rotary performance Coil kit.
