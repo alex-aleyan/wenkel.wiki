@@ -64,6 +64,7 @@
     - fuel pump: AEM or Walbro.
     - de-cat.
     - ECU remap.
+        - http://www.essexrotaryspecialists.com/services/ecu-remapping-rx-8/
 ### Purchased:
 - Used parts from Jesse:
     - 1st vising @ $120
