@@ -66,11 +66,11 @@
         - OBD Fusion App
 - Performance Upgrades:
     - air intake AEM.
-    - Rayan rotary performance Coil kit.
     - fuel pump: AEM or Walbro.
     - de-cat.
     - ECU remap.
-        - http://www.essexrotaryspecialists.com/services/ecu-remapping-rx-8/
+        - [essexrotaryspecialists](http://www.essexrotaryspecialists.com/services/ecu-remapping-rx-8/)
+        - [versatuner](https://www.versatuner.com/features/mazda-rx-8-gen1)
 ### Purchased:
 - Used parts from Jesse:
     - 1st visit @ $120
