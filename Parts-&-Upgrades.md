@@ -1,5 +1,6 @@
 - Starting System
     - Check if starter has been upgraded to 2 KW Starter.
+    - [N3R3](http://rotaryrevs.com/garage/help/102-starter-motor/)
 - Throttle Body Connector: 90980-11858
 - Lubrication:
     - SOHN Adapater:
