@@ -20,6 +20,7 @@
     - OEM Engine Oil Filter: [B6Y1-14-302A](https://www.amazon.com/dp/B004HLDR3A/ref=au_as_r?_encoding=UTF8&Make=Mazda%7C80&Model=RX-8%7C1122&Year=2004%7C2004&ie=UTF8&vehicleId=10&vehicleType=automotive) is supposed to be the best.
     - Engine oil:
         - References:
+            - [Driven Racing Oil HR5](https://www.autozone.com/motor-oil-and-transmission-fluid/engine-oil/driven-racing-oil-hr5-hot-rod-racing-engine-oil-conventional-10w-40-1-quart/933191_0_0)
             - [essexrotaryspecialists](http://www.essexrotaryspecialists.com/technical/oil/)
             - [rotaryrevs](http://rotaryrevs.com/garage/help/best-oil-for-rx8/)
             - [motul](https://throtl.com/products/mot-classic-oil-mot108080-1?gclid=Cj0KCQiAgomBBhDXARIsAFNyUqN5dDCFEpNlWEuAAbvFEeTnUSOrzeyMSzhLSE18Awk34Up3nAy76lkaAlW9EALw_wcB)
