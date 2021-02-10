@@ -20,8 +20,8 @@
     - OEM Engine Oil Filter: [B6Y1-14-302A](https://www.amazon.com/dp/B004HLDR3A/ref=au_as_r?_encoding=UTF8&Make=Mazda%7C80&Model=RX-8%7C1122&Year=2004%7C2004&ie=UTF8&vehicleId=10&vehicleType=automotive) is supposed to be the best.
     - Engine oil:
         - References:
-            - http://www.essexrotaryspecialists.com/technical/oil/
-            - 
+            - [essexrotaryspecialists](http://www.essexrotaryspecialists.com/technical/oil/)
+            - [rotaryrevs](http://rotaryrevs.com/garage/help/best-oil-for-rx8/)
             - 
         - For Lubrication (API Service SL and ILSAC GF-3; 10w-30 in winter, 15w-40 in summer, or 10w-40 as the middle ground): 
             - [pemrite](https://www.penriteoil.com.au/products/premium-mineral-15w-40)
