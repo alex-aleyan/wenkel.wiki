@@ -20,7 +20,9 @@
     - OEM Engine Oil Filter: [B6Y1-14-302A](https://www.amazon.com/dp/B004HLDR3A/ref=au_as_r?_encoding=UTF8&Make=Mazda%7C80&Model=RX-8%7C1122&Year=2004%7C2004&ie=UTF8&vehicleId=10&vehicleType=automotive) is supposed to be the best.
     - Engine oil:
         - References:
-            - [Rx7 ZDDP rich engine oils](https://www.rx7club.com/3rd-generation-specific-1993-2002-16/you-need-know-about-reformulated-oil-revisited-again-july-08-a-770726/)
+            - Mix 50/50 these oils:
+                - [Rx7 ZDDP rich engine oils](https://www.rx7club.com/3rd-generation-specific-1993-2002-16/you-need-know-about-reformulated-oil-revisited-again-july-08-a-770726/) 
+                - [Pennzoil 10W-40 4 Cycle Engine Conventional Motor Oil](https://www.acehardware.com/departments/automotive-rv-and-marine/fluids-and-lubrication/motor-oils/84383)
             - [essexrotaryspecialists](http://www.essexrotaryspecialists.com/technical/oil/)
             - [rotaryrevs](http://rotaryrevs.com/garage/help/best-oil-for-rx8/)
             - [motul](https://throtl.com/products/mot-classic-oil-mot108080-1?gclid=Cj0KCQiAgomBBhDXARIsAFNyUqN5dDCFEpNlWEuAAbvFEeTnUSOrzeyMSzhLSE18Awk34Up3nAy76lkaAlW9EALw_wcB)
