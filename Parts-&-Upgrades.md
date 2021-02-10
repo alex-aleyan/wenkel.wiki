@@ -21,11 +21,11 @@
     - Engine oil:
         - References:
             - [Rx7 ZDDP rich engine oils](https://www.rx7club.com/3rd-generation-specific-1993-2002-16/you-need-know-about-reformulated-oil-revisited-again-july-08-a-770726/)
-            - [Driven Racing Oil HR5](https://www.autozone.com/motor-oil-and-transmission-fluid/engine-oil/driven-racing-oil-hr5-hot-rod-racing-engine-oil-conventional-10w-40-1-quart/933191_0_0)
             - [essexrotaryspecialists](http://www.essexrotaryspecialists.com/technical/oil/)
             - [rotaryrevs](http://rotaryrevs.com/garage/help/best-oil-for-rx8/)
             - [motul](https://throtl.com/products/mot-classic-oil-mot108080-1?gclid=Cj0KCQiAgomBBhDXARIsAFNyUqN5dDCFEpNlWEuAAbvFEeTnUSOrzeyMSzhLSE18Awk34Up3nAy76lkaAlW9EALw_wcB)
         - For Lubrication (API Service SL and ILSAC GF-3; 10w-30 in winter, 15w-40 in summer, or 10w-40 as the middle ground):
+            - [Driven Racing Oil HR5 - will kill the cat](https://www.autozone.com/motor-oil-and-transmission-fluid/engine-oil/driven-racing-oil-hr5-hot-rod-racing-engine-oil-conventional-10w-40-1-quart/933191_0_0)
             - [idemitsu](https://www.idemitsulubricants.com/product/idemitsu-20w-50-rotary) 
             - [pemrite](https://www.penriteoil.com.au/products/premium-mineral-15w-40)
             - [Valvoline-xld-classic-15W-40](https://www.valvoline.com/en-australia/our-products/engine-oil/Valvoline-xld-classic-15W-40)
