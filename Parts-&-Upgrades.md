@@ -22,8 +22,9 @@
         - References:
             - [essexrotaryspecialists](http://www.essexrotaryspecialists.com/technical/oil/)
             - [rotaryrevs](http://rotaryrevs.com/garage/help/best-oil-for-rx8/)
-            - 
-        - For Lubrication (API Service SL and ILSAC GF-3; 10w-30 in winter, 15w-40 in summer, or 10w-40 as the middle ground): 
+            - [motul](https://throtl.com/products/mot-classic-oil-mot108080-1?gclid=Cj0KCQiAgomBBhDXARIsAFNyUqN5dDCFEpNlWEuAAbvFEeTnUSOrzeyMSzhLSE18Awk34Up3nAy76lkaAlW9EALw_wcB)
+        - For Lubrication (API Service SL and ILSAC GF-3; 10w-30 in winter, 15w-40 in summer, or 10w-40 as the middle ground):
+            - [idemitsu](https://www.idemitsulubricants.com/product/idemitsu-20w-50-rotary) 
             - [pemrite](https://www.penriteoil.com.au/products/premium-mineral-15w-40)
             - [Valvoline-xld-classic-15W-40](https://www.valvoline.com/en-australia/our-products/engine-oil/Valvoline-xld-classic-15W-40)
             - [summitracing](https://www.summitracing.com/parts/sum-1-10w40?seid=srese1&gclid=Cj0KCQiAgomBBhDXARIsAFNyUqPfD1O-jCT7xGDJN4oQJ3wU9gsgIB2NJ4-JtiJFaW0aw-ECNNZnLwwaAggeEALw_wcB)
