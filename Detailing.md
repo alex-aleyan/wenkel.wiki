@@ -2,6 +2,7 @@
 ### Tools&Supplies:
 - Steam Cleaner
 - Nurkul 11 Pieces Auto Detailing Brush Set
+    - Make sure to mark your brushed to separate ones for cleaning, protectant.
 - tooth brush
 - Vacuum Straw Attachment
 - Microfiber Towels
