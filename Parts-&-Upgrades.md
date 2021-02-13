@@ -53,7 +53,7 @@
     - [Mazmart's 172F/78C thermostat $65](https://shop.mazmart.com/en/rx8-remedy-thermostat) (msut replace oil cooler thermostat as well!).
     - Antifreeze:
         - [Mazda's FL-22 Antifreeze $20](https://www.prioritymazdaparts.com/oem-parts/mazda-mazda-coolant-fl22-000077508e20?origin=pla&gclid=CjwKCAiAouD_BRBIEiwALhJH6BuF-omAGm58io3zHxB_Jp35f-fZdSm5cDHbN1zWg4UrLcqN6HIITBoCtEMQAvD_BwE)
-        - [Zerex Asian Vehicle Red Silicate and Borate Free 50/50 Prediluted Ready-to-Use Antifreeze/Coolant](https://www.amazon.com/dp/B0033QO022/?coliid=I3NT3TNQN99AL1&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
+        - [Zerex Asian Vehicle Red Silicate and Borate Free 50/50 Prediluted](https://www.amazon.com/dp/B0033QO022/?coliid=I3NT3TNQN99AL1&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
 - Clutch
     - [Black Halo Racing Lightweight (9.0 lb.) Flywheel $399](https://black-halo-racing.myshopify.com/products/bhr-flywheel)
     - [ACT CW03 Counterweight $280](https://black-halo-racing.myshopify.com/products/act-cw03-counterweight).
