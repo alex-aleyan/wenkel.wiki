@@ -88,7 +88,7 @@
 - Used parts from Jesse:
     - 1st visit @ $120
         - Center console cover.
-        - shift boot + shift knobe.
+        - shift boot + shift knob.
         - Interior Fuse Box cover.
         - Door Speakers.
         - Main fuse box, fused, and relays.
@@ -102,3 +102,9 @@
     - Ignition Condenser $26 ($14 + delivery)
 - Keys:
     - 2 mazda Keys for $25
+### Next Purchases:
+- SOHN Adapter
+- Oil Injectors if current injectors fail all checks after cleaning.
+- Racing Beat Straight Pipe.
+- BHR Ignition Coils.
+- 
