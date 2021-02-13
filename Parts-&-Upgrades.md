@@ -32,7 +32,7 @@
             - [pemrite](https://www.penriteoil.com.au/products/premium-mineral-15w-40)
             - [Valvoline-xld-classic-15W-40](https://www.valvoline.com/en-australia/our-products/engine-oil/Valvoline-xld-classic-15W-40)
             - [summitracing](https://www.summitracing.com/parts/sum-1-10w40?seid=srese1&gclid=Cj0KCQiAgomBBhDXARIsAFNyUqPfD1O-jCT7xGDJN4oQJ3wU9gsgIB2NJ4-JtiJFaW0aw-ECNNZnLwwaAggeEALw_wcB)
-        - For Injection: [idemitsu 2-cycle premix](https://www.atkinsrotary.com/store/Idemitsu-Full-Synthetic-Rotary-Engine-Pre-Mix-2206-042A.html).
+        - For Injection: [idemitsu 2-cycle premix](https://www.mazdatrix.com/product/oil-premix-fuel-lube-idemitsu-premix-case/).
 - Ignition
     - [~~Spark Plugs~~ $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
     - [~~Wires~~ $40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
