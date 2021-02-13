@@ -106,6 +106,6 @@
 - Used Struts $80
 - SOHN Adapter $230
 - Oil Injectors if current injectors fail all checks after cleaning $300.
-- Racing Beat Straight Pipe $385.
+- Racing Beat Resonated Pipe $385.
 - cooler 78C thermostat $65 & versatuner $440 (to adjust fan speed and to address the cat issues).
 - BHR Ignition Coils $440.
