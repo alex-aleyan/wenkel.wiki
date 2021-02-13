@@ -103,8 +103,8 @@
 - Keys:
     - 2 mazda Keys for $25
 ### Next Purchases:
-- SOHN Adapter
-- Oil Injectors if current injectors fail all checks after cleaning.
-- Racing Beat Straight Pipe.
-- cooler thermostat & versatuner to adjust fan speed and to address the cat issues.
-- BHR Ignition Coils.
+- SOHN Adapter $230
+- Oil Injectors if current injectors fail all checks after cleaning $300.
+- Racing Beat Straight Pipe $385.
+- cooler 78C thermostat $65 & versatuner $440 (to adjust fan speed and to address the cat issues).
+- BHR Ignition Coils $440.
