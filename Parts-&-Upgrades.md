@@ -50,7 +50,7 @@
         - [mishimoto $67](https://www.mishimoto.com/adjustable-fan-controller-kit.html?gclid=CjwKCAiAouD_BRBIEiwALhJH6AkAz56EM5FpIHLRApQ-Lg8RWSmVzmUjbB7tx9bL3eeahcEvttSjExoClBkQAvD_BwE)
         - [RotaryPerformance $109](https://rotaryperformance.com/collections/rx-8-everything-for-the-rx-8/products/rx-8-fan-relay-kit?variant=1128934080)
     - [Mazmart's RE-medy pump $275](https://shop.mazmart.com/en/rx8-re-medy-high-flow-water-pump)
-    - [Mazmart's 172F/78C thermostat $65 (OEM: Opening temperature (Opening @ 176—183F/80-84C & Full-open @ 203F/95C)](https://shop.mazmart.com/en/rx8-remedy-thermostat) (msut replace oil cooler thermostat as well!).
+    - [Mazmart's 172F/78C thermostat $65 (OEM: Opening @ 176—183F/80-84C & Full-open @ 203F/95C)](https://shop.mazmart.com/en/rx8-remedy-thermostat) (msut replace oil cooler thermostat as well!).
     - Antifreeze:
         - [Mazda's FL-22 Antifreeze $20](https://www.prioritymazdaparts.com/oem-parts/mazda-mazda-coolant-fl22-000077508e20?origin=pla&gclid=CjwKCAiAouD_BRBIEiwALhJH6BuF-omAGm58io3zHxB_Jp35f-fZdSm5cDHbN1zWg4UrLcqN6HIITBoCtEMQAvD_BwE)
         - [Zerex Asian Vehicle Red Silicate and Borate Free 50/50 Prediluted](https://www.amazon.com/dp/B0033QO022/?coliid=I3NT3TNQN99AL1&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
