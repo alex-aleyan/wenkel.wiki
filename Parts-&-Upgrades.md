@@ -106,5 +106,5 @@
 - SOHN Adapter
 - Oil Injectors if current injectors fail all checks after cleaning.
 - Racing Beat Straight Pipe.
+- cooler thermostat & versatuner to adjust fan speed and to address the cat issues.
 - BHR Ignition Coils.
-- versatuner to adjust fan speed and to address the cat issues.
