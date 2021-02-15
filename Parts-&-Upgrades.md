@@ -111,7 +111,7 @@
 - Racing Beat Resonated Pipe $385.
 - Cooling:
     - cooler 78C thermostat $65
-    - [hoses $236)
+    - hoses $236
     - versatuner $440 (to adjust fan speed and to address the cat issues).
 - Coolant, Manual Tranny Fluid, Diff fluid.
 - BHR Ignition Coils $440.
