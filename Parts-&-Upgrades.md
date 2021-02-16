@@ -108,12 +108,13 @@
     - 2 mazda Keys for $25
 ### Next Purchases:
 - Used Struts $80
-- Racing Beat Resonated Pipe $385.
+- SOHN Adapter $230
+- Oil Injectors if current injectors fail all checks after cleaning $300.
 - Cooling:
     - cooler 78C thermostat $65
     - hoses $236
     - versatuner $440 (to adjust fan speed and to address the cat issues).
+    - Coolant $20 per gallon
 - Coolant, Manual Tranny Fluid, Diff fluid.
 - BHR Ignition Coils $440.
-- SOHN Adapter $230
-- Oil Injectors if current injectors fail all checks after cleaning $300.
+- Racing Beat Resonated Pipe $385.
