@@ -15,3 +15,5 @@
 - http://foxed.ca/index.php?page=rx7manual
 - [rotaryheads.com pdfs](https://www.rotaryheads.com/PDF/RX8/)
 - [fuel pump issues/solution](https://www.rx8club.com/series-i-major-horsepower-upgrades-93/fuel-pump-solution-all-failure-modes-176491/)
+- oil:
+    - https://www.rx8club.com/series-i-tech-garage-22/renesis-oil-pressure-discussion-dealer-tech-183519/page13/
