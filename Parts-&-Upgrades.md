@@ -16,7 +16,7 @@
         - [Clamps 5 to 7mm, 2 Ear Clamp1/4" Nominal Size](https://www.mscdirect.com/product/details/48547962?rItem=48547962)
         - [1/8" ID x 3/16" OD, 1/32" Wall Thickness, Cut to Length (50' Standard Length) PTFE Tube Translucent, 55 Hardness](https://www.mscdirect.com/product/details/48701031?rItem=48701031)
         - [Heat Shrink Tubing 3/16" (4.8mm)](https://www.te.com/usa-en/product-4816334002.html?q=dr-25&source=header)
-        - [Expando FR-1/8 - 1/8" FR Expandable Sleeving](https://www.awcwire.com/part.aspx?partname=expando-fr-1/8)
+        - [1/8" Expandable Braid Sleeving Flexible Wire Mesh Sleeve](https://www.awcwire.com/part.aspx?partname=expando-fr-1/8)
     - Increasing OMP Output: Mazda offers a PCM flash that increases the OMP output.
         - http://www.essexrotaryspecialists.com/services/ecu-remapping-rx-8/
         - http://www.racingbeat.com/RX8/Electronics.html
