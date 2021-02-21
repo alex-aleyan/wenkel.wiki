@@ -12,7 +12,7 @@
     - Oil Injectors:
         - [From Mazda $77x4=$308](https://www.mazdapartsoutlet.com/oem-parts/mazda-bolt-connector-n3h114631b)
         - [From Mazdatrix $94x4=$400](https://www.mazdatrix.com/product/oil-injector-04-on-rx8-each/)
-    - Oil Lines - rebuilding:
+    - [Oil Lines - rebuilding](https://www.rx8club.com/series-i-tech-garage-22/rebuild-omp-lines-252284/page2/):
         - [Clamps 5 to 7mm, 2 Ear Clamp1/4" Nominal Size](https://www.mscdirect.com/product/details/48547962?rItem=48547962)
         - [1/8" ID x 3/16" OD, 1/32" Wall Thickness, Cut to Length (50' Standard Length) PTFE Tube Translucent, 55 Hardness](https://www.mscdirect.com/product/details/48701031?rItem=48701031)
         - [Heat Shrink Tubing, Black, Single Wall Type, 4.8 Expanded Inside Diameter (Min) .189 Expanded Inside Diameter (Min)](https://www.te.com/usa-en/product-4816334002.html?q=dr-25&source=header)
