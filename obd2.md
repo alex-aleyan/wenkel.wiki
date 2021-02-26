@@ -14,3 +14,12 @@
 - PIN 6 (CAN-HIGH) and PIN 14 (CAN-LOW) are CAN J-2284
     - see [CAN ISO 15765-4 and SAE J2284](https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml#obd2_can_bus)
 - PIN 7 is K-LINE Diagnostic (ISO 9141-2 and ISO/DIS 14230-4).
+
+### Diagrams:
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/000.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/001.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/002.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/003.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/004.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/005.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/006.PNG" width="800">
