@@ -3,6 +3,7 @@
 - https://learn.sparkfun.com/tutorials/obd-ii-uart-hookup-guide
 - https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml
 - https://connector.pinoutguide.com/16_pin_car_j1962_obd_2_special/
+- https://pinoutguide.com/CarElectronics/obd-2_universal_cable_pinout.shtml
 - mazda: https://pinoutguide.com/CarElectronics/mazda_obd2_diagnostic_pinout.shtml
 
 ### Pinout:
