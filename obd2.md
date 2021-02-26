@@ -5,7 +5,9 @@
 - https://connector.pinoutguide.com/16_pin_car_j1962_obd_2_special/
 - https://pinoutguide.com/CarElectronics/obd-2_universal_cable_pinout.shtml
 - mazda: https://pinoutguide.com/CarElectronics/mazda_obd2_diagnostic_pinout.shtml
-
+### Electrical Diagrams:
+- Pages:
+    - 142
 ### Pinout:
 - PLACE DIAGRAM HERE
 - PIN 4, 5 are grounds
