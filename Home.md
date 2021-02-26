@@ -1,16 +1,5 @@
 I CANNOT GUARANTEE AGAINST IMPROPER USE OR UNAUTHORIZED MODIFICATIONS OF THIS INFORMATION. I ASSUME NO LIABILITY FOR PROPERTY DAMAGE OR INJURY INCURRED AS A RESULT OF ANY OF THE INFORMATION CONTAINED IN THIS SOURCE. USE THIS INFORMATION AT YOUR OWN RISK. I RECOMMEND SAFE PRACTICES WHEN WORKING ON VEHICLES AND OR WITH TOOLS SEEN OR IMPLIED IN THIS SOURCE. DUE TO FACTORS BEYOND MY CONTROL, NO INFORMATION CONTAINED IN THIS SOURCE SHALL CREATE ANY EXPRESSED OR IMPLIED WARRANTY OR GUARANTEE OF ANY PARTICULAR RESULT. ANY INJURY, DAMAGE, OR LOSS THAT MAY RESULT FROM IMPROPER USE OF THESE TOOLS, EQUIPMENT, OR FROM THE INFORMATION CONTAINED IN THIS SOURCE IS THE SOLE RESPONSIBILITY OF THE USER AND NOT MY OWN.
 
-### Pages:
-* [Crank No Start](      https://github.com/alex-aleyan/wenkel/wiki/Crank-No-Start      )
-* [Electrical Diagrams]( https://github.com/alex-aleyan/wenkel/wiki/Electrical-Diagrams )
-* [Engine Controls](     https://github.com/alex-aleyan/wenkel/wiki/Engine-Controls     )
-* [Links](               https://github.com/alex-aleyan/wenkel/wiki/Links               )
-* [Machining Methods](   https://github.com/alex-aleyan/wenkel/wiki/Machining-Methods   )
-* [Manuals](             https://github.com/alex-aleyan/wenkel/wiki/Manuals             )
-* [Paint Codes](         https://github.com/alex-aleyan/wenkel/wiki/Paint-Codes         )
-* [Parts & Upgrades](    https://github.com/alex-aleyan/wenkel/wiki/Parts-&-Upgrades    )
-* [Reset NVRAM](         https://github.com/alex-aleyan/wenkel/wiki/Reset-NVRAM         )
-
 ### Car:
 - Engine: RENESIS (**R**otary **E**ngine ge**NESIS**) **13B-MSP**
   -  238 hp and 159 lb⋅ft
