@@ -29,12 +29,12 @@
 - Note that pins 4 (battery ground) and 16 (battery positive) are present in all configurations. Also, ISO 9141 and ISO 14230 use the same pinout, thus you cannot distinguish between the two simply by examining the connector.
 
 ### Diagrams:
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/000.PNG" width="800">
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/001.PNG" width="800">
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/002.PNG" width="800">
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/003.PNG" width="800">
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/004.PNG" width="800">
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/005.PNG" width="800">
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/006.PNG" width="800">
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/007.PNG" width="800">
-<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/008.PNG" width="800">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/000.PNG" width="600">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/001.PNG" width="600">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/002.PNG" width="600">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/003.PNG" width="600">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/004.PNG" width="600">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/005.PNG" width="600">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/006.PNG" width="600">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/007.PNG" width="600">
+<img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/008.PNG" width="600">
