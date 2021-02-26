@@ -9,7 +9,7 @@
 - Pages:
     - 142
 ### Pinout:
-- PLACE DIAGRAM HERE
+- [CAN](https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml)
 - PIN 4, 5 are grounds
 - PIN 6 (CAN-HIGH) and PIN 14 (CAN-LOW) are CAN J-2284
     - see [CAN ISO 15765-4 and SAE J2284](https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml#obd2_can_bus)
