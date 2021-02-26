@@ -13,7 +13,20 @@
 - PIN 4, 5 are grounds
 - PIN 6 (CAN-HIGH) and PIN 14 (CAN-LOW) are CAN J-2284
     - see [CAN ISO 15765-4 and SAE J2284](https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml#obd2_can_bus)
+    - ISO 15765 CAN (250kbit/sec or 500kbit/sec)
+    - pin 6: CAN High
+    - pin 14: CAN Low
+    - Used in most modern vehicles.
 - PIN 7 is K-LINE Diagnostic (ISO 9141-2 and ISO/DIS 14230-4).
+    - ISO 9141-2. This protocol has a data rate of 10.4 kbaud, and is similar to RS-232.
+    - ISO 9141-2 is primarily used in Chrysler, European, and Asian vehicles.
+    - pin 7: K-line
+    - pin 15: L-line (optional)
+    - UART signaling (though not RS-232 voltage levels)
+    - K-line idles high
+    - High voltage is Vbatt
+    - Message length is restricted to 12 bytes, including CRC
+- Note that pins 4 (battery ground) and 16 (battery positive) are present in all configurations. Also, ISO 9141 and ISO 14230 use the same pinout, thus you cannot distinguish between the two simply by examining the connector.
 
 ### Diagrams:
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/obd2/000.PNG" width="800">
