@@ -5,6 +5,8 @@
 - https://connector.pinoutguide.com/16_pin_car_j1962_obd_2_special/
 - https://pinoutguide.com/CarElectronics/obd-2_universal_cable_pinout.shtml
 - mazda: https://pinoutguide.com/CarElectronics/mazda_obd2_diagnostic_pinout.shtml
+- https://www.rx8club.com/series-ii-interior-audio-electronics-167/rxduino-development-chat-218257/
+- https://www.rx8club.com/series-ii-technical-trouble-shooting-160/any-canbus-gurus-house-217628/
 ### Electrical Diagrams:
 - Pages:
     - 142
