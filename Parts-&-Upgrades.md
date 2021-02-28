@@ -131,7 +131,7 @@
     - versatuner $440 (to adjust fan speed and to address the cat issues).
     - Coolant $20 per gallon
 - Coolant, Manual Tranny Fluid, Diff fluid.
-- BHR Ignition Coils $440.
+- ACDelco D585 Coil Upgrade $310.
 - Exhaust:
     - Racing Beat Resonated Pipe $385.
     - Racing Beat Exhaust Header $540
