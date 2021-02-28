@@ -125,11 +125,10 @@
 - Used Struts $80
 - SOHN Adapter $230
 - Oil Injectors if current injectors fail all checks after cleaning $300.
-- Cooling:
+- Cooling TREX Performance coolant and vacuum hoses $300
+- Cooling other $500:
     - cooler 78C thermostat $65
-    - TREX Performance coolant and vacuum hoses $300
     - versatuner $440 (to adjust fan speed and to address the cat issues).
-    - Coolant $20 per gallon
 - Coolant, Manual Tranny Fluid, Diff fluid.
 - ACDelco D585 Coil Upgrade $310.
 - Exhaust:
