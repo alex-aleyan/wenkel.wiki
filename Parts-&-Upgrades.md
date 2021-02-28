@@ -44,7 +44,12 @@
 - Ignition
     - [~~Spark Plugs~~ $85](https://black-halo-racing.myshopify.com/products/ngk-iridium-spark-plugs-oem-heat-ranges)
     - [~~Wires~~ $40](https://black-halo-racing.myshopify.com/products/ngk-replacement-spark-plug-wire-set-rx-8)
-    - [Coils $440](https://black-halo-racing.myshopify.com/products/ignition-upgrade)
+    - Coils:
+        - [BHR Coils $440](https://black-halo-racing.myshopify.com/products/ignition-upgrade)
+        - D585 Coil setup:
+            - [ACDelco Ignition Coils D585] (https://www.amazon.com/ACDelco-Ignition-10457730-C1251-19279910/dp/B00KCWUPAQ/ref=sr_1_5?dchild=1&keywords=acdelco+d585+coil&qid=1614549773&sr=8-5)
+            - [Adapter Wires] (https://www.amazon.com/Michigan-Motorsports-Harness-Adapter-Ignition/dp/B0143T5UUS/ref=sr_1_3?dchild=1&keywords=rx8+D585&qid=1614549661&s=automotive&sr=1-3)
+            - [Coils Conversion Brackets](https://www.amazon.com/Ignition-Conversion-Bracket-Mounting-Location/dp/B075YBGZY3/ref=sr_1_4?dchild=1&keywords=rx8+D585&qid=1614549661&s=automotive&sr=1-4)
     - [~~Condenser~~ $15](https://www.atkinsrotary.com/store/93-11-Rx7-and-Rx8-Radio-Frequency-Interference-Condenser-N3A1-66-991.html)
 - Cooling System [link](https://www.rx8club.com/new-member-forum-197/newer-owners-some-cooling-tips-263153/)
     - [Mishimoto Radiator $288](https://www.mishimoto.com/mazda-rx8-performance-aluminum-radiator.html) or [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator).
