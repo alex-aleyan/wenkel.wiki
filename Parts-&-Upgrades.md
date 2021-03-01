@@ -1,5 +1,6 @@
 - References:
     - http://www.essexrotaryspecialists.com/technical/servicing-tips/
+    - https://www.rotaryengine.com/services/oilmods.html
 - Starting System
     - Check if starter has been upgraded to 2 KW Starter.
     - [N3R3](http://rotaryrevs.com/garage/help/102-starter-motor/)
