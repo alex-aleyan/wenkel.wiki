@@ -129,6 +129,7 @@
 - Cooling other $500:
     - cooler 78C thermostat $65
     - versatuner $440 (to adjust fan speed and to address the cat issues).
+    - [OBDLink® EX](https://www.obdlink.com/products/obdlink-ex/?ref=forscan)
 - Coolant, Manual Tranny Fluid, Diff fluid.
 - ACDelco D585 Coil Upgrade $310.
 - Exhaust:
