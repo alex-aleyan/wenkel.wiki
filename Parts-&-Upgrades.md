@@ -25,6 +25,10 @@
         - https://www.rx8club.com/series-i-tech-garage-22/omp-oil-metering-pump-output-modification-268559/
     - Oil Cooler Lines:
         - [mishimoto $147.95](https://www.mishimoto.com/mazda-rx8-stainless-steel-oil-lines-04-11.html)
+    - Oil Cooler Thermostat:
+        - [t-rexperts 180F $82](https://www.t-rexperts.com/product-page/oil-cooler-thermostat)
+        - [rotaryperformance 165F $89](https://rotaryperformance.com/products/oil-cooler-thermostat
+        - [irperformanc 180F $105](https://www.irperformance.com/product/180f-oil-cooler-thermostat-rx8/
     - OEM Engine Oil Filter: [B6Y1-14-302A](https://www.amazon.com/dp/B004HLDR3A/ref=au_as_r?_encoding=UTF8&Make=Mazda%7C80&Model=RX-8%7C1122&Year=2004%7C2004&ie=UTF8&vehicleId=10&vehicleType=automotive) is supposed to be the best.
     - Engine oil:
         - References:
