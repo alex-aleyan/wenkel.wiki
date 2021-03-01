@@ -31,6 +31,7 @@
         - [rotaryperformance 165F $89](https://rotaryperformance.com/products/oil-cooler-thermostat
         - [irperformanc 180F $105](https://www.irperformance.com/product/180f-oil-cooler-thermostat-rx8/
     - Eccentric Shaft Bypass Valve (Pellet Slug):
+        - http://www.racingbeat.com/RX7-1986-1992/Oil-System/11800.html?fbclid=IwAR05db5anAqAlxbHhsWNKZ2YxCu_MIoZj4Q1URK7Mvn0LaMuaqVKCmRE4Cg
         - https://www.atkinsrotary.com/store/86-11-Rx7-and-Rx8-Atkins-Thermal-Pellet-ARE50.html
         - http://essexrotarystore.com/product/essex-rotary-thermal-bypass-pellet-delete/
         - [Thermopellet Slug $12](https://www.rotaryengine.com/recstore/index.php?page=gears#openModal8011)
