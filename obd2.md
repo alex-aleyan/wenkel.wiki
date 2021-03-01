@@ -7,9 +7,12 @@
 - mazda: https://pinoutguide.com/CarElectronics/mazda_obd2_diagnostic_pinout.shtml
 - https://www.rx8club.com/series-ii-interior-audio-electronics-167/rxduino-development-chat-218257/
 - https://www.rx8club.com/series-ii-technical-trouble-shooting-160/any-canbus-gurus-house-217628/
-### Electrical Diagrams:
-- Pages:
-    - 142
+### Tools
+- FORScan:
+    - https://www.obdlink.com/products/obdlink-ex/?ref=forscan
+    - https://obdstation.com/obdlink-ex-detailed-review/
+    - https://forscan.org/howto.html
+    - https://forscan.org/download.html
 ### Pinout:
 - [CAN](https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml)
 - PIN 4, 5 are grounds
