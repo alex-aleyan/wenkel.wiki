@@ -30,6 +30,10 @@
         - [t-rexperts 180F $82](https://www.t-rexperts.com/product-page/oil-cooler-thermostat)
         - [rotaryperformance 165F $89](https://rotaryperformance.com/products/oil-cooler-thermostat
         - [irperformanc 180F $105](https://www.irperformance.com/product/180f-oil-cooler-thermostat-rx8/
+    - Eccentric Shaft Bypass Valve:
+        - https://www.atkinsrotary.com/store/86-11-Rx7-and-Rx8-Atkins-Thermal-Pellet-ARE50.html
+        - http://essexrotarystore.com/product/essex-rotary-thermal-bypass-pellet-delete/
+        - [Thermopellet Slug $12](https://www.rotaryengine.com/recstore/index.php?page=gears#openModal8011)
     - OEM Engine Oil Filter: [B6Y1-14-302A](https://www.amazon.com/dp/B004HLDR3A/ref=au_as_r?_encoding=UTF8&Make=Mazda%7C80&Model=RX-8%7C1122&Year=2004%7C2004&ie=UTF8&vehicleId=10&vehicleType=automotive) is supposed to be the best.
     - Engine oil:
         - References:
