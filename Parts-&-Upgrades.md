@@ -63,6 +63,8 @@
             - [Ignition wires $60](https://black-halo-racing.myshopify.com/products/black-halo-racing-spark-plug-wires-for-d-585-coils)
             - NGK Iridium Spark Plugs RE7CL RE9BT
     - [~~Condenser~~ $15](https://www.atkinsrotary.com/store/93-11-Rx7-and-Rx8-Radio-Frequency-Interference-Condenser-N3A1-66-991.html)
+- Fuel
+    - [Aeromotive 15120 Quick Connect, 5/16'' with AN-06 port and 1/8'' gauge port](https://www.amazon.com/Aeromotive-15120-Quick-Connect-gauge/dp/B001O06B4O)
 - Cooling System [link](https://www.rx8club.com/new-member-forum-197/newer-owners-some-cooling-tips-263153/)
     - [Mishimoto Radiator $288](https://www.mishimoto.com/mazda-rx8-performance-aluminum-radiator.html) or [Koyo Radiator $280](https://black-halo-racing.myshopify.com/products/koyo-performance-radiator).
     - Hoses:
