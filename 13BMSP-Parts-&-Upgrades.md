@@ -144,7 +144,7 @@
     - 2 mazda Keys for $25
 ### Next Purchases:
 - Used Struts $80
-- SOHN Adapter $230
+- SOHN Adapter $130 + $30 reservoir
 - Oil Injectors if current injectors fail all checks after cleaning $300.
 - Cooling TREX Performance coolant and vacuum hoses $300
 - Cooling other $500:
