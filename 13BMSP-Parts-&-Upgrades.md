@@ -10,6 +10,8 @@
         - [RX-8 Oil Metering Pump (Sohn) Adapter AND Installation Support Kit ($230)](https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-AND-Installation-Support-Kit/203238098632?hash=item2f51ef46c8:g:5zAAAOSwwbdWOvRi)
         - https://www.rotaryaviation.com/store/p6/Oil_Metering_Pump_Adapters.html
         - https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-Installation-Support-Kit/203257191940?hash=item2f53129e04:g:xMIAAMXQVT9S7XH1
+    - SOGN Tank:
+        - 2001 Yamaha WR250F coolant tank
     - Oil Injectors:
         - Try cleaning using this [syringe](https://www.amazon.com/dp/B07KY5K58W/?coliid=I3KF3HF9SZR0DA&colid=22HLDW1HTWCTE&psc=1&ref_=lv_ov_lig_dp_it)
         - [From Mazda $77x4=$308](https://www.mazdapartsoutlet.com/oem-parts/mazda-bolt-connector-n3h114631b)
