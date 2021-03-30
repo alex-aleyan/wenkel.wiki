@@ -11,6 +11,10 @@
         - https://www.rotaryaviation.com/store/p6/Oil_Metering_Pump_Adapters.html
         - https://www.ebay.com/itm/LHD-Mazda-RX-8-Oil-Metering-Pump-Sohn-Adapter-Installation-Support-Kit/203257191940?hash=item2f53129e04:g:xMIAAMXQVT9S7XH1
     - SOGN Tank:
+        - [U.S. Plastics Express Service Tank](https://www.rx8club.com/attachments/series-i-do-yourself-forum-73/219427d1501205791-diy-sohn-adapter-50036524-1c69-4059-845d-fc13884499d5_zpsiposvb4t.jpg)
+            - [U.S. Plastics 1 Quart Express Service Tank #:10028](https://www.usplastic.com/catalog/item.aspx?itemid=42934&catid=934)
+            - [U.S. Plastics 1.5 Quart Express Service Tank #:10040](https://www.usplastic.com/catalog/item.aspx?itemid=42934&catid=934)
+            - 1/8" x 3/4" aluminum stock
         - 2001 Yamaha WR250F coolant tank
         - Suzuki GT185 GT-185 GT 185 Oil Tank
     - Oil Injectors:
