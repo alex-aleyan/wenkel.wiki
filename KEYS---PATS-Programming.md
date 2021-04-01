@@ -4,3 +4,4 @@
     - https://forscan.org/howto.html
     - https://forscan.org/download.html
     - https://www.obdlink.com/products/obdlink-ex/?ref=forscan
+- [Ford PATS Incode Outcode Calculator](https://www.fordradio.codes/pats/)
