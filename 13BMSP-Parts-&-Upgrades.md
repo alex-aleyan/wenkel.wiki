@@ -143,6 +143,7 @@
 - Keys:
     - 2 mazda Keys for $25
 ### Next Purchases:
+- [Rx8Performance engine mounts](https://www.rx8performance.com/products/motor-mounts-1)
 - Used Struts $80
 - SOHN Adapter $130 + $10 coolant reservoir (homedepot, autozone)
 - Oil Injectors if current injectors fail all checks after cleaning $300.
