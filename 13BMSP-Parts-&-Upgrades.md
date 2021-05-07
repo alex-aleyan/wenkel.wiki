@@ -145,7 +145,7 @@
 - Keys:
     - 2 mazda Keys for $25
 - Cooling:
-    - Cooler 78C thermostat $65
+    - Mishimoto 169ºF Thermostat MMTS-RX8-04L $54.99
     - Thermopellet Slug $11.81
 ### Next Purchases:
 - [Rx8Performance engine mounts](https://www.rx8performance.com/products/motor-mounts-1)
