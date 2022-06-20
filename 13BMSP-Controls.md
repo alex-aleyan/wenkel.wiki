@@ -70,9 +70,7 @@ RESUME AT PAGE 169 (HO2S)
             - APV position sensor is built into the APV motor.
             - Hall element, used for the sensor, detects the APV fully-**CLOSED** position and sends a voltage signal to the PCM.
             - When the APV **CLOSES**, the APV position sensor outputs a voltage of **1.5 V** or more.
-            - 
-            - 
-    - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_yellow.PNG" width="25"> at **7250** rpm, the **Variable Dynamic Effect Intake-Air Valve (VDI)** opens up to lengthen the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it):
+    - <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/color_yellow.PNG" width="25"> at **7250** rpm, the **Variable Dynamic Effect Intake-Air Valve (VDI)** opens up to ~~lengthen~~ the intake manifold and for increased mid-range torque (I would expect the opposite - to reduce the intake manifold length or to widen it):
         - Solenoid switches from **OFF/De-energized/BARO** to **ON/Energized/Vacuum**.
 - Sensors:
     - Intake Air Temperature (IAT) Sensor:
