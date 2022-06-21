@@ -1,6 +1,7 @@
 RESUME AT PAGE 169 (HO2S)
 
 ### Table of Contents
+```
 * [Engine Overview](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#engine-overview)
 * [Intake](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#intake)
 * [Fuel](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#fuel)
@@ -15,7 +16,7 @@ RESUME AT PAGE 169 (HO2S)
 * [Starting](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Starting)
 * [Charging](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#Charging)
 * [Metering Oil Pump](https://github.com/alex-aleyan/wenkel/wiki/ENGINE-CONTROLS#metering-oil-pump)
-
+```
 ### Engine Overview: 
 <img src="https://github.com/alex-aleyan/wenkel/blob/master/images/engine_00.PNG" width="800">
 
